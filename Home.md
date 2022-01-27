@@ -5,9 +5,9 @@ Welcome to the Intelligence suite overview!  This repo serves as a starting poin
 * Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://ibm.com) _(partners only, coming soon)_
 
 # Learn the essentials
-* (Account-and-organization-overview)
-* [APIHub]
-* [API Security]
+* [Account-and-organization-overview](Account-and-organization-overview)
+* [APIHub](APIHub)
+* [API Security](API Security)
 
 # Additional Intelligence Suite repos
 * [Data import/export](https://github.com/IBM/intelligence-suite-data-import-export) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
