@@ -7,7 +7,8 @@ Welcome to the Intelligence suite overview!  This repo serves as a starting poin
 # Learn the essentials
 * [Account-and-organization-overview](Account-and-organization-overview)
 * [APIHub](APIHub)
-* [API Security](API-Security)
+* [API security](API-Security)
+* [Data model introduction](InfoHub-Data-Model-Introduction)
 
 # Additional Intelligence Suite repos
 * [Data import/export](https://github.com/IBM/intelligence-suite-data-import-export) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
