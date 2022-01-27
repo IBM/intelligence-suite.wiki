@@ -5,7 +5,7 @@ Welcome to the Intelligence suite overview!  This repo serves as a starting poin
 * Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://ibm.com) _(partners only, coming soon)_
 
 # Learn the essentials
-* (Account-and-organization-overview]
+* (Account-and-organization-overview)
 * [APIHub]
 * [API Security]
 
