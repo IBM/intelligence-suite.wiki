@@ -2,7 +2,7 @@ Welcome to the Intelligence suite overview!  This repo serves as a starting poin
 
 # Getting Started
 * Log into Supply Chain Intelligence Suite at https://www.supply-chain.ibm.com/
-* Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://ibm.com) _(partners only, coming soon)_
+* Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
 
 # Learn the essentials
 * [Account and organization overview](Account-and-organization-overview)
