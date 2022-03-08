@@ -9,7 +9,9 @@ In addition to the sample work queues provided to you with Supply Chain Intellig
 # Creating custom Work Queues
 The sample work queues that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom work queues from scratch.   Work queues can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#createWorkQueue), where you will see API documentation to view, create, update and delete your work queues.
 
-**Coming Soon!**  In addition to using the developer APIs to build your work queues you will soon also be able to build and maintain them through a new graphical user interface.
+<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to build your work queues you will soon also be able to build and maintain them through a new graphical user interface. 
+
+
 
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
@@ -18,7 +20,7 @@ The sample work queues that come with the suite are there to get you started.  Y
 
 The sample resolutions that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom resolutions from scratch.   Resolutions (also referred to as Action Definitions in the APIs) can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#addAction), where you will see API documentation to view, create, update and delete your resolutions.
 
-**Coming Soon!**  In addition to using the developer APIs to build your resolutions you will soon also be able to build and maintain them through a new graphical user interface.
+<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to build your resolutions you will soon also be able to build and maintain them through a new graphical user interface.
 
 <img width="1266" alt="image" src="https://user-images.githubusercontent.com/101208896/157302814-81af6d18-21af-49e2-a35a-4b2f500ad847.png">
 
@@ -74,7 +76,7 @@ Example field value for externalWorkflowDefinitionParams:
 ]
 ```
 
-**Coming Soon!**  In addition to using the developer APIs to enable actionable workflows, will soon also be able to enable them through a new graphical user interface.
+<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to enable actionable workflows, will soon also be able to enable them through a new graphical user interface.
 
 <img width="1146" alt="image" src="https://user-images.githubusercontent.com/101208896/157317133-c3d4d65e-2bf7-47ca-94d7-f185e84c2d6b.png">
 
