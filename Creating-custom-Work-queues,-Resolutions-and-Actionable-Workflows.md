@@ -25,7 +25,7 @@ The sample resolutions that come with the suite are there to get you started.  Y
 <img width="1266" alt="image" src="https://user-images.githubusercontent.com/101208896/157302814-81af6d18-21af-49e2-a35a-4b2f500ad847.png">
 
 
-## Creating custom Actionable Workflows
+# Creating custom Actionable Workflows
 
 The sample resolutions that come with the suite are "best practice documentation" resolutions that provide your general users step by step instructions on how to resolve an issue in the work queue.  Any resolution can also easily be enabled as an actionable workflow using [IBM Business Automation Workflow](https://www.ibm.com/products/business-automation-workflow).  
 
