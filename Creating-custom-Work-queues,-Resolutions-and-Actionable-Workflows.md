@@ -27,7 +27,7 @@ The sample resolutions that come with the suite are there to get you started.  Y
 
 The sample resolutions that come with the suite are "best practice documentation" resolutions that provide your general users step by step instructions on how to resolve an issue in the work queue.  Any resolution can also easily be enabled as an actionable workflow using [IBM Business Automation Workflow](https://www.ibm.com/products/business-automation-workflow).  
 
-Sample workflows are available to help you get started.  You can use these samples as is, or create your own custom workflows and automated any of your resolutions.
+Sample workflows are available to help you get started.  You can use these samples as is, or create your own custom workflows and automate any of your resolutions.
 
 Table 1. Sample actionable workflows
 
