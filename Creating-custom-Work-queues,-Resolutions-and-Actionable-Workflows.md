@@ -1,4 +1,4 @@
-## Overview
+# Overview
 A work queue consists of a list of potential issues that users can easily review, assign, and address. These issues are automatically identified and prioritized by the platform based on configuration by your organization administrator during onboarding, and can be updated as needed. When you star a work queue, it appears on the Overview tab of the Dashboard so that you can easily access it. 
 
 More information about how to use work queues as a general user can be found in the [knowledge center](https://www.ibm.com/docs/en/scis?topic=tower-work-queues).
@@ -6,7 +6,7 @@ More information about how to use work queues as a general user can be found in 
 In addition to the sample work queues provided to you with Supply Chain Intelligence Suite Control Tower and Transparent Supply applications, you **can also create your own custom** work queues, resolutions and actionable workflows.  Each section below will guide you through how to extend the suite to meet your custom business requirements.
 
 
-## Creating custom Work Queues
+# Creating custom Work Queues
 The sample work queues that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom work queues from scratch.   Work queues can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#createWorkQueue), where you will see API documentation to view, create, update and delete your work queues.
 
 **Coming Soon!**  In addition to using the developer APIs to build your work queues you will soon also be able to build and maintain them through a new graphical user interface.
@@ -14,7 +14,7 @@ The sample work queues that come with the suite are there to get you started.  Y
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
 
-## Creating custom Resolutions
+# Creating custom Resolutions
 
 The sample resolutions that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom resolutions from scratch.   Resolutions (also referred to as Action Definitions in the APIs) can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#addAction), where you will see API documentation to view, create, update and delete your resolutions.
 
@@ -80,5 +80,5 @@ Example field value for externalWorkflowDefinitionParams:
 
 
  
-## Creating custom Research Assistant experience
+# Creating custom Research Assistant experience
 Coming soon
