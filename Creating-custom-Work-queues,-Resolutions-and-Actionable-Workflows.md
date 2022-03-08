@@ -52,6 +52,28 @@ If you created your own custom resolution, this can be done use the following de
 If you instead want to use a custom workflow with one of the sample IBM resolutions, this can be done use the following developer APIs:
 * Set the externalWorkflowDefintion and externalWorkflowDefinitionParams fields using the [rule overrides](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-rules#createRuleOverride) API.
 
+Example value for externalWorkflowDefinition:
+```
+{
+  "id": "70c0ec9c-cd1f-459b-8a37-f5d52eb3784f",
+  "type": "ExternalWorkflowDefinition"
+}
+```
+
+Example field value for externalWorkflowDefinitionParams:
+```
+[
+  {
+    "name": "container",
+    "value": "container123"
+  },
+  {
+    "name": "model",
+    "value": "model123"
+  }
+]
+```
+
 **Coming Soon!**  In addition to using the developer APIs to enable actionable workflows, will soon also be able to enable them through a new graphical user interface.
 
 <img width="1146" alt="image" src="https://user-images.githubusercontent.com/101208896/157317133-c3d4d65e-2bf7-47ca-94d7-f185e84c2d6b.png">
