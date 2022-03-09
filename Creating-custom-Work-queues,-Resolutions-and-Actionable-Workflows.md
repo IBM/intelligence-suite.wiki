@@ -9,9 +9,9 @@ In addition to the sample work queues provided to you with Supply Chain Intellig
 # Creating custom Work Queues
 The sample work queues that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom work queues from scratch.   Work queues can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#createWorkQueue), where you will see API documentation to view, create, update and delete your work queues.
 
+---------
+
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to build your work queues you will soon also be able to build and maintain them through a new graphical user interface. 
-
-
 
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
@@ -19,6 +19,8 @@ The sample work queues that come with the suite are there to get you started.  Y
 # Creating custom Resolutions
 
 The sample resolutions that come with the suite are there to get you started.  You can customize the samples, copy them or create your own custom resolutions from scratch.   Resolutions (also referred to as Action Definitions in the APIs) can be customized using the [APIs in developer.ibm.com](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#addAction), where you will see API documentation to view, create, update and delete your resolutions.
+
+---------
 
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to build your resolutions you will soon also be able to build and maintain them through a new graphical user interface.
 
@@ -38,6 +40,7 @@ Sample asset | Project link | Description
 Transfer inventory | [supply-chain-workflow-transfer-inventory]() | This project contains the Transfer Inventory workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by transferring inventory from an alternative location.
 Place new order | [supply-chain-workflow-place-order]() | This project contains the Place New Order workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by placing a new order.
 
+---------
 A workflow toolkit is also available for you to download and install. This toolkit will allow your IBM Business Automation Workflow engine to communicate with your Supply Chain Intelligence Suite organization.
 
 Table 2. Supply Chain Workflow toolkit
@@ -46,6 +49,7 @@ Sample asset | Project link | Description
 ---------- | ----------- | ------------- 
 Supply Chain Workflow toolkit | [supply-chain-workflow-toolkit](https://www.ibm.com/links?url=https%3A%2F%2Fgithub.com%2FIBM%2Fsupply-chain-workflow-toolkit) | The Supply Chain Workflow toolkit is a library of components that you upload into IBM Business Automation Workflow that enables you to work with the sample assets.
 
+---------
 Once you create a workflow in [IBM Business Automation Workflow](https://www.ibm.com/products/business-automation-workflow), you can then select them as the actionable workflow in any of your resolutions.  
 
 If you created your own custom resolution, this can be done use the following developer APIs:
@@ -75,6 +79,8 @@ Example field value for externalWorkflowDefinitionParams:
   }
 ]
 ```
+
+---------
 
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to enable actionable workflows, will soon also be able to enable them through a new graphical user interface.
 
