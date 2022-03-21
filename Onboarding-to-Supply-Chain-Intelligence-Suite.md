@@ -1,0 +1,34 @@
+Welcome to the Supply Chain Intelligence Suite onboarding guide!  
+
+As a developer and implementer, you can leverage this guide to help you:
+- Add users to your account.
+- Onboard data into the suite.
+- Extend the suite to solve client business needs.
+- Earn a badge certifying you as a Supply Chain Intelligence Suite application developer.
+
+Information on how to use the application, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), can be found in the [knowledge center](https://www.ibm.com/docs/en/scis?topic=getting-started).
+
+## Getting Started
+* [Adding users to you account and organizations](Account-and-organization-overview)
+
+## Loading and managing data
+* [Data import/export](https://github.com/IBM/intelligence-suite-data-import-export/wiki) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
+* [Data platform](https://github.com/IBM/intelligence-suite-data-platform/wiki) - Explore a full set of documentation and tutorials regarding query, mutation, derived data, complex rules, and more!
+
+## Extending Supply Chain Intelligence Suite
+* [Extend and create custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki) - See real examples of how to customize and extend all aspects of the UI with these tutorials and samples.
+* [Extend and create custom work queues, resolutions and actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows)
+* [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
+
+
+## Explore sample solutions in the use-case library
+* [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki) - Explore this use-case library of sample intelligence suite dashboards work queue, action, and work flow configuration samples.  This is a menu of jump-start content for building customer demos, POC,s and solutions.
+
+## Training material and reference documentation
+* Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
+* [API documentation](APIHub)
+* [API security documentation](API-Security)
+
+## Get involved
+* Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
+* Requests access or demos (external) - Send a request to scisteam@ibm.com
