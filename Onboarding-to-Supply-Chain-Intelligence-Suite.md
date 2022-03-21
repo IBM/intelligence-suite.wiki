@@ -10,7 +10,7 @@ Information on how to use the application, including how to [login](https://www.
 
 ## Getting Started
 * [Adding users to you account and organizations](Account-and-organization-overview)
-* [Getting keys to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
+* [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
 ## Loading and managing data
 * [Data import/export tutorials](https://github.com/IBM/intelligence-suite-data-import-export/wiki) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
