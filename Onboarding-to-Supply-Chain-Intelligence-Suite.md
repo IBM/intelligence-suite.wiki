@@ -34,7 +34,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 * [Extend the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
 
 ## Explore sample solutions in the use-case library
-Learn about the art of what's possible by exploring sample solutions.  Explore numerous intelligence suite dashboards, a variety of work queues and resolutions and automated workflow examples.  
+Learn about the art of what's possible by exploring sample solutions.  Explore numerous intelligence suite dashboards, a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
 * [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
