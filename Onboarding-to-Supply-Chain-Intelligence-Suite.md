@@ -4,6 +4,10 @@ IBM Supply Chain Intelligence Suite combines the power of AI and the speed of au
 
 The cloud service ingests data from your supply chain and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your supply chain that reveals patterns and trends across multiple siloed data sources.
 
+_(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview))_
+
+--------
+
 This guide is for application developers looking to explore, implement or learn about any of the following:
 - Add users to your account.
 - Onboard data into the suite.
@@ -12,8 +16,6 @@ This guide is for application developers looking to explore, implement or learn 
 - Explore numerous sample solution extensions.
 - Earn a badge certifying you as a Supply Chain Intelligence Suite application developer.
 - Join our community. 
-
-_(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview))_
 
 ## Getting Started
 * [Adding users to you account and organizations](Account-and-organization-overview)
