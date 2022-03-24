@@ -22,12 +22,12 @@ This guide is for application developers and administrators looking to explore, 
 * [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
 ## Loading and managing data
-_Bring the data in from different siloed systems across your supply chain, into a centralized common framework_
+Bring data in from different siloed systems across your supply chain, into a centralized common framework
 * [Data import/export tutorials](https://github.com/IBM/intelligence-suite-data-import-export/wiki) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
 * [Explore the data model and GraphQL API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql)
 
 ## Extending Supply Chain Intelligence Suite
-_Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing._
+Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
 * [Extend and create custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki) - See real examples of how to customize and extend all aspects of the UI with these tutorials and samples.
 * [Extend and create custom work queues, resolutions and actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows)
 * [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
