@@ -7,7 +7,7 @@ The cloud service ingests data from your supply chain and visualizes it in dashb
 _(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview))_
 
 --------
-
+## Onboarding Guide Overview
 This guide is for application developers looking to explore, implement or learn about any of the following:
 - Add users to your account.
 - Onboard data into the suite.
