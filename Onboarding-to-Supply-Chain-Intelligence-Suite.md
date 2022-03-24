@@ -1,4 +1,4 @@
-Welcome to the Supply Chain Intelligence Suite onboarding guide!  
+## Welcome to the Supply Chain Intelligence Suite onboarding guide!  
 
 IBM Supply Chain Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
 
