@@ -12,7 +12,7 @@ This guide is for application developers and administrators looking to explore, 
 - Add users to your account.
 - Onboard data into the suite.
 - Export data from the suite.
-- Extend and customized the suite to solve client business needs.
+- Extend and customize the suite to solve evolving client business needs.
 - Explore numerous sample solution extensions.
 - Earn a badge certifying you as a Supply Chain Intelligence Suite application developer.
 - Join our community. 
