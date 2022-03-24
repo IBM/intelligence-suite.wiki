@@ -8,7 +8,7 @@ _(For more information about how to use the Intelligence Suite as a general user
 
 --------
 ## Onboarding Guide Overview
-This guide is for application developers looking to explore, implement or learn about any of the following:
+This guide is for application developers and administrators looking to explore, implement or learn about any of the following:
 - Add users to your account.
 - Onboard data into the suite.
 - Export data from the suite.
