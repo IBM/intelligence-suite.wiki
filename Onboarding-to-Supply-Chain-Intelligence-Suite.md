@@ -1,12 +1,19 @@
-Welcome to the [Supply Chain Intelligence Suite](https://www.ibm.com/docs/en/scis?topic=overview) onboarding guide!  
+Welcome to the Supply Chain Intelligence Suite onboarding guide!  
 
-As a developer and implementer, you can leverage this guide to help you:
+IBM Supply Chain Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
+
+The cloud service ingests data from your supply chain and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your supply chain that reveals patterns and trends across multiple siloed data sources.
+
+This guide is for application developers looking to implement any of the following:
 - Add users to your account.
 - Onboard data into the suite.
-- Extend the suite to solve client business needs.
+- Export data from the suite.
+- Extend and customized the suite to solve client business needs.
+- Explore numerous sample solution extensions.
 - Earn a badge certifying you as a Supply Chain Intelligence Suite application developer.
+- Join our community. 
 
-Information on how to use the application, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), can be found in the [knowledge center](https://www.ibm.com/docs/en/scis?topic=getting-started).
+_(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview))_
 
 ## Getting Started
 * [Adding users to you account and organizations](Account-and-organization-overview)
