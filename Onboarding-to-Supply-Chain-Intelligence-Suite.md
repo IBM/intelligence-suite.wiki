@@ -4,7 +4,7 @@ IBM Supply Chain Intelligence Suite combines the power of AI and the speed of au
 
 The cloud service ingests data from your supply chain and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your supply chain that reveals patterns and trends across multiple siloed data sources.
 
-This guide is for application developers looking to implement any of the following:
+This guide is for application developers looking to explore, implement or learn about any of the following:
 - Add users to your account.
 - Onboard data into the suite.
 - Export data from the suite.
