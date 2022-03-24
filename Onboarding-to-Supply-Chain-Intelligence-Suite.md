@@ -1,4 +1,4 @@
-Welcome to the Supply Chain Intelligence Suite onboarding guide!  
+Welcome to the [Supply Chain Intelligence Suite](https://www.ibm.com/docs/en/scis?topic=overview) onboarding guide!  
 
 As a developer and implementer, you can leverage this guide to help you:
 - Add users to your account.
