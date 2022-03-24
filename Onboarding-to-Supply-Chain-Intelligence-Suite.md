@@ -9,13 +9,13 @@ _(For more information about how to use the Intelligence Suite as a general user
 --------
 ## Onboarding Guide Overview
 This guide is for application developers and administrators looking to explore, implement or learn about any of the following:
-- Add users to your account.
-- Onboard data into the suite.
-- Export data from the suite.
-- Extend and customize the suite to solve evolving client business needs.
-- Explore numerous sample solution extensions.
-- Earn a badge certifying you as a Supply Chain Intelligence Suite application developer.
-- Join our community. 
+- Adding users to your account.
+- Onboarding data into the suite.
+- Exporting data from the suite.
+- Extending and customize the suite to solve evolving client business needs.
+- Exploring numerous sample solution extensions.
+- Earning a badge certifying you as a Supply Chain Intelligence Suite application developer.
+- Joining our community. 
 
 ## Getting Started
 * [Adding users to you account and organizations](Account-and-organization-overview)
