@@ -35,7 +35,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 ## Explore sample solutions in the use-case library
 Learn about the art of what's possible by exploring sample solutions.  Explore numerous intelligence suite dashboards, a variety of work queues and resolutions and automated workflow examples.  
-* [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki) - 
+* [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
 * Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
