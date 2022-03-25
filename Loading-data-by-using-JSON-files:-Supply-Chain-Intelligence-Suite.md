@@ -4,7 +4,7 @@ As an alternative to using CSV files, you can load your data by using JSON files
 > **Note**: The recommend approach is to [load data by using CSV files](#Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite), so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can be used to efficiently set up demo data, daily data integration, and automated data loads for production data.
 
 ## Before you begin
-1. Review the [Data model](#__Exploring-the-data-model:-Supply-Chain-Intelligence-Suite). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using Supply Chain Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
+1. Review the [Data model](#Exploring-the-data-model:-Supply-Chain-Intelligence-Suite). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using Supply Chain Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
 1. Put together your ingest data and then complete this task. As a developer, you will send data in batches from external data stores such as IBM Cloud Object Store (COS). In this task, you will learn how to write a rule to programmatically import events from a Cloud Object Store bucket into your tenant as BusinessObjectEvents, and then query those events.
 
 ## Create a data import rule
