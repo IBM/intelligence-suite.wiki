@@ -38,11 +38,11 @@ Identify new problems that you need to solve, automate actions and recommendatio
    Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
    - [Extend and create custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
      
-      Any resolution can also easily be converted to an actionable workflow using IBM Business Automation Workflow. Sample workflows are also available to help you get started. You can use these samples as is, or create your own custom workflows. 
+      Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
    - [Extend and create custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
      
-      Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+      Any resolution can also easily be converted to an actionable workflow using IBM Business Automation Workflow. Sample workflows are also available to help you get started. You can use these samples as is, or create your own custom workflows. 
 
 * ### [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
 * ### [Extend the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
