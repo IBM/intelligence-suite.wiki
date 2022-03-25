@@ -35,18 +35,14 @@ Sample CSV files | Description
 &nbsp; | * ShipmentLine
 &nbsp; | * SupplyPlan
 
-```
-Note: The object types are named without using spaces or plural forms, for reference, 
+> **Note**: The object types are named without using spaces or plural forms, for reference, 
 so that they can be correctly identified by the objectType tag in IBM Cloud Object Storage. 
 This tag is set when uploading the CSV files in a later step in this task.
-```
 
 For example, if you are loading inventory data, open the sample inventory CSV file and ensure that your inventory data conforms to the exact specifications of the sample file.
 
-```
-Important: Ensure that each column name in your CSV files exactly matches the fieldName defined in the data model for each data type. Use the sample CSV files as a reference, as they are formatted correctly.
+> **Important**: Ensure that each column name in your CSV files exactly matches the fieldName defined in the data model for each data type. Use the sample CSV files as a reference, as they are formatted correctly.
 
-```
 
 3. Save your CSV files. They will be uploaded to IBM Cloud Object Storage at a later step in this task. Ensure that the CSV file names do not contain any of the following restricted characters: /\":'?<>&*|.
 
@@ -130,9 +126,8 @@ Body | _see below_
 
 Ensure that you enter all the details required in the body's comments, such as the name of the storage bucket and your IBM Cloud Object Storage credentials, as noted in the previous step.
 
-```
-Important: When entering the IBM Cloud Object Storage prefixName, ensure that the value ends in a / to avoid path errors.
-```
+> **Important**: When entering the IBM Cloud Object Storage prefixName, ensure that the value ends in a / to avoid path errors.
+
 
 ## Upload your CSV files to IBM Cloud Object Storage
 Supply Chain Intelligence Suite monitors your storage bucket and processes the changes when you upload new data. This process transforms your CSV files into data that the system understands. That is, by creating well-formed upsert events that are structured with the relevant business objects, events, your data, and any other expected values.
