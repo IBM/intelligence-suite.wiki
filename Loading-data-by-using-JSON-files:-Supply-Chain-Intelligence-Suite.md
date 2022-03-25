@@ -1,4 +1,4 @@
-Developers load the supply chain data so that IBM Supply Chain Intelligence Suite can get up and running and display the relevant data on each dashboard.
+Developers load their supply chain data so that IBM Supply Chain Intelligence Suite can get up and running and display the relevant data on each dashboard.
 As an alternative to using CSV files, you can load your data by using JSON files.
 
 > **Note**: The recommend approach is to [load data by using CSV files](#Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite), so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can be used to efficiently set up demo data, daily data integration, and automated data loads for production data.
