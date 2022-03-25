@@ -168,7 +168,8 @@ If you see any errors posted in your status file, or your query does not return 
 ## What to do next
 Verify that your data has made its way into the system. Go to **Data explorer** and browse through your data to find the most relevant data objects that match your upload.
 
-
+#### Parent topic:  
+  -  [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
 
 
 
