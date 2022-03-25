@@ -6,7 +6,7 @@ Load and manage your IBM Supply Chain Intelligence Suite data by understanding t
 ### [Recommended: Loading data by using CSV files](#Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
 It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can used to efficiently set up demo data, daily data integration, and automated data loads for production data.
 
-### [Loading data by using JSON files]()
+### [Loading data by using JSON files](#Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
 As an alternative to using CSV files, you can load your data by using JSON files.
 
 ### [Exploring the data model]()
