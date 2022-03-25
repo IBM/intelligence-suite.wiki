@@ -25,8 +25,17 @@ This guide is for application developers and administrators looking to explore, 
 Bring data in from different siloed systems across your supply chain, into a centralized common framework
 * ### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
   - [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
+
+     It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load.
+
+
   - [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
+
+    As an alternative to using CSV files, you can load your data by using JSON files.
+
   - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
+
+    The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
 ## Extending Supply Chain Intelligence Suite
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
