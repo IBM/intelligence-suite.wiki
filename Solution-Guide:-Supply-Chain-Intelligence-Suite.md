@@ -24,9 +24,9 @@ This guide is for application developers and administrators looking to explore, 
 ## Onboarding your data into Supply Chain Intelligence Suite
 Bring data in from different siloed systems across your supply chain, into a centralized common framework
 * ### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
-  - #### [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
-  - #### [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
-  - #### [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
+  - [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
+  - [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
+  - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
 
 ## Extending Supply Chain Intelligence Suite
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
@@ -36,11 +36,11 @@ Identify new problems that you need to solve, automate actions and recommendatio
 * ### [Extend and create custom work queues](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-work-queues)
 
    Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
-   - #### [Extend and create custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
+   - [Extend and create custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
      
       Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
-   - #### [Extend and create custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
+   - [Extend and create custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
      
       Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
 
