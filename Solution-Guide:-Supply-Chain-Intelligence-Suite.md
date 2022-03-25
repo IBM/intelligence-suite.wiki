@@ -30,16 +30,22 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
 ## Extending Supply Chain Intelligence Suite
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
-* [Extend and create custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki)
+* ### [Extend and create custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki)
 
    Customize how and where data is displayed in IBM Supply Chain Intelligence Suite by managing dashboards and widgets. Dashboard and widget libraries can be leveraged in the platform and used on page layouts by calling REST APIs to suit your business needs.
-* [Extend and create custom work queues](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-work-queues)
+* ### [Extend and create custom work queues](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-work-queues)
 
    Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
-   - [Extend and create custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
-   - [Extend and create custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
-* [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
-* [Extend the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
+   - #### [Extend and create custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
+     
+      Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
+
+   - #### [Extend and create custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
+     
+      Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+
+* ### [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
+* ### [Extend the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
 
 ## Exploring sample solutions in the use-case library
 Learn about the art of what's possible by exploring sample solutions.  Explore numerous intelligence suite dashboard and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
