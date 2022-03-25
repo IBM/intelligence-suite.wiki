@@ -1,4 +1,3 @@
-## Connect your data within our centralized common framework
 Bring data in from different siloed systems across your supply chain. Once connected within our centralized common framework, you can then find insights never before possible.
 
 Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
