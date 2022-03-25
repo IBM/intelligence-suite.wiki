@@ -89,3 +89,6 @@ Example field value for externalWorkflowDefinitionParams:
  
 ## Creating custom research assistant experience
 Coming soon
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
