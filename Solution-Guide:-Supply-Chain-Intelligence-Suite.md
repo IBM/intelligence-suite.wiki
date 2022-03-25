@@ -23,7 +23,8 @@ This guide is for application developers and administrators looking to explore, 
 
 ## Onboarding your data into Supply Chain Intelligence Suite
 Bring data in from different siloed systems across your supply chain, into a centralized common framework
-* [Data import/export tutorials](https://github.com/IBM/intelligence-suite-data-import-export/wiki) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
+* [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
+* [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
 * [Explore the data model and GraphQL API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql)
 
 ## Extending Supply Chain Intelligence Suite
