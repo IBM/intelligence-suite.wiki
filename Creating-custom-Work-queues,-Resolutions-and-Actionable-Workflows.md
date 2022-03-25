@@ -1,11 +1,11 @@
-# Overview
+## Overview
 A work queue consists of a list of potential issues that users can easily review, assign, and address. These issues are automatically identified and prioritized by the platform based on configuration by your organization administrator during onboarding, and can be updated as needed. When you star a work queue, it appears on the Overview tab of the Dashboard so that you can easily access it. 
 
 For more information about how to use work queues as a general user, see the [Work queues](https://www.ibm.com/docs/en/scis?topic=tower-work-queues) topic in the IBM Documentation site.
 
 Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. Each of the following sections describes how to extend the suite to meet your custom business requirements.
 
-# Creating custom work queues
+## Creating custom work queues
 Sample work queues are provided as starting points for you to customize and build upon.  You can customize the samples, copy them or create your own custom work queues from scratch.   You can also create your own custom work queues. For more information about creating, updating, and deleting work queues via API, see [IBM API Hub](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#createWorkQueue).
 
 ---------
@@ -15,7 +15,7 @@ Sample work queues are provided as starting points for you to customize and buil
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
 
-# Creating custom resolutions
+## Creating custom resolutions
 
 Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. For more information about creating, updating, and deleting resolutions via API, see [IBM API Hub](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#addAction). Note: Resolutions are also referred to as Action Definitions in the APIs.
 
@@ -26,7 +26,7 @@ Sample resolutions are provided as starting points for you to customize and buil
 <img width="1266" alt="image" src="https://user-images.githubusercontent.com/101208896/157302814-81af6d18-21af-49e2-a35a-4b2f500ad847.png">
 
 
-# Creating custom actionable workflows
+## Creating custom actionable workflows
 
 There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
 
@@ -87,5 +87,5 @@ Example field value for externalWorkflowDefinitionParams:
 
 
  
-# Creating custom research assistant experience
+## Creating custom research assistant experience
 Coming soon
