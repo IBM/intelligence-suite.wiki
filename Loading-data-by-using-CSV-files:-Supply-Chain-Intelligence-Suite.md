@@ -156,4 +156,5 @@ The file will be uploaded to IBM Cloud Object Storage and appear under the **Buc
 After a brief period, verify that your data has made its way into the system. Go to **Data explorer** and browse through your data to find the most relevant data objects that match your upload.
 
 
-
+#### Parent topic:  
+  -  [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
