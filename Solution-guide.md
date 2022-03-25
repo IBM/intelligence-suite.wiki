@@ -7,7 +7,7 @@ The cloud service ingests data from your supply chain and visualizes it in dashb
 _(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview))_
 
 --------
-## Onboarding Guide Overview
+## Solution guide overview
 This guide is for application developers and administrators looking to explore, implement or learn about the following:
 - Adding users to your account.
 - Loading data into the suite.
@@ -17,11 +17,11 @@ This guide is for application developers and administrators looking to explore, 
 - Earning a badge certifying you as a Supply Chain Intelligence Suite application developer.
 - Joining our community. 
 
-## Getting Started
+## Getting started
 * [Adding users to you account and organizations](Account-and-organization-overview)
 * [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
-## Loading and managing data
+## Onboarding your data into Supply Chain Intelligence Suite
 Bring data in from different siloed systems across your supply chain, into a centralized common framework
 * [Data import/export tutorials](https://github.com/IBM/intelligence-suite-data-import-export/wiki) - Learn how to get data in and out of the intelligence suite using a variety of sample adapters, connector blueprints, and import/export rule samples.
 * [Explore the data model and GraphQL API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql)
@@ -35,7 +35,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 * [Extend the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
 * [Extend the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
 
-## Explore sample solutions in the use-case library
+## Exploring sample solutions in the use-case library
 Learn about the art of what's possible by exploring sample solutions.  Explore numerous intelligence suite dashboard and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
 * [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
@@ -44,6 +44,6 @@ Learn about the art of what's possible by exploring sample solutions.  Explore n
 * [API documentation](APIHub)
 * [API security documentation](API-Security)
 
-## Get involved
+## Getting involved
 * Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
 * Requests access or demos (external) - Send a request to scisteam@ibm.com
