@@ -1,4 +1,4 @@
-## Our solutions are as unique as your problems!
+## Our solutions are as unique as your problems
 
 IBM Supply Chain Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
 
