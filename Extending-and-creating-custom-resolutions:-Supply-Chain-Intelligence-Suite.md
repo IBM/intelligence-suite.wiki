@@ -9,7 +9,7 @@ Sample resolutions are provided as starting points for you to customize and buil
 
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your resolutions, you'll also soon be able to build and customize them directly in the Supply Chain Intelligence Suite.
 
-<img width="1266" alt="image" src="https://user-images.githubusercontent.com/101208896/157302814-81af6d18-21af-49e2-a35a-4b2f500ad847.png">
+<img width="1097" alt="image" src="https://user-images.githubusercontent.com/101208896/160241474-b61585d3-1927-433e-b975-be753a911573.png">
 
 
 ## Related Topics
