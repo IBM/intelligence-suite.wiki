@@ -55,11 +55,11 @@ Identify new problems that you need to solve, automate actions and recommendatio
      <details>
         <summary>view more ...</summary>
 
-   - [Extending and creating custom resolutions](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-resolutions)
+   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
      
       Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
-   - [Extending and creating custom actionable workflows](Creating-custom-Work-queues,-Resolutions-and-Actionable-Workflows#creating-custom-actionable-workflows)
+   - [Extending and creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
      
       Any resolution can also easily be converted to an actionable workflow using IBM Business Automation Workflow. Sample workflows are also available to help you get started. You can use these samples as is, or create your own custom workflows. 
 </details>
