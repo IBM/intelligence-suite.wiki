@@ -64,7 +64,10 @@ Identify new problems that you need to solve, automate actions and recommendatio
       Any resolution can also easily be converted to an actionable workflow using IBM Business Automation Workflow. Sample workflows are also available to help you get started. You can use these samples as is, or create your own custom workflows. 
 </details>
 
-* #### [Extending the Supply Chain Assistant](https://www.ibm.com/docs/en/scis?topic=skills-adding-supply-chain-business-assistant)
+    - [Extending and creating a custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-a-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
+
+      The Watson Research Assistant is a resource that can help you resolve work items in your work queues. You can build your own dialog skills and have the assistant support your skills, so that the assistant can answer questions or requests that are specific to your business needs.
+
 * #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
 
 ## Exploring sample solutions in the use-case library
