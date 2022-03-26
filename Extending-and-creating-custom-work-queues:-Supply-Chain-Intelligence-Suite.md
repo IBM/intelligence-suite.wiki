@@ -14,11 +14,11 @@ Sample work queues are provided as starting points for you to customize and buil
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
 ## Related Topics
-   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
 
       Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
-   - [Creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
 
      There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
 
