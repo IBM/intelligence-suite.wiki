@@ -70,7 +70,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 * #### [Extending the Supply Chain Assistant](https://github.com/IBM/intelligence-suite/wiki/Extending-the-supply-chain-assistant:-Supply-Chain-Intelligence-Suite)
 
-   The Supply Chain Assistant is a resource that can help you assess supply chain problems. Use the Supply Chain Assistant to quickly find data that can help you resolve problems. You can build your own dialog skills and have the assistant support your skills, so that the Supply Chain Assistant can answer questions or requests that are specific to your business needs.
+   Build your own dialog skills and have the assistant support your skills, so that the Supply Chain Assistant can answer questions or requests that are specific to your business needs.
 
 
 * #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
