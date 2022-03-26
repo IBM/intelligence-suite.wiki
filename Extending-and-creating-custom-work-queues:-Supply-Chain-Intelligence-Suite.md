@@ -4,16 +4,25 @@ For more information about how to use work queues as a general user, see the [Wo
 
 Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. Each of the following sections describes how to extend the suite to meet your custom business requirements.
 
-#### [Creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-work-queues:-Supply-Chain-Intelligence-Suite)
-Sample work queues are provided as starting points for you to customize and build upon.  You can customize the samples, copy them or create your own custom work queues from scratch.
+## Creating custom work queues
+Sample work queues are provided as starting points for you to customize and build upon.  You can customize the samples, copy them or create your own custom work queues from scratch.  For more information about creating, updating, and deleting work queues via API, see [IBM API Hub](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#createWorkQueue).
 
-#### [Creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
-Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
+---------
 
-#### [Creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
-There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your work queues, you'll also soon be able to build and customize them directly in the Supply Chain Intelligence Suite.
 
-#### [Creating custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
+<img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
+
+## Related Topics
+   - [Creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
+
+      Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
+
+   - [Creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
+
+     There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+
+   - [Creating custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
 
 #### Parent topic:  
   -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
