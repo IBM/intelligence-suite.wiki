@@ -76,6 +76,10 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 * #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite)
 
+   Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
+
+
+
 
 ## Exporting data to external systems
 
