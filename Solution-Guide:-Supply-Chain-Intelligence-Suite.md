@@ -15,7 +15,7 @@ This guide is for application developers and administrators looking to explore, 
 - [Extending and customizing the suite to solve evolving client business needs](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#extending-supply-chain-intelligence-suite)
 - [Exploring numerous sample solution extensions](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#exploring-sample-solutions-in-the-use-case-library)
 - [Earning a badge certifying you as a Supply Chain Intelligence Suite application developer](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#training-material-and-reference-documentation)
-- [Joining our community](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/t#getting-involved)
+- [Joining our community](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#getting-involved)
 
 ## Getting started
 * [Adding users to you account and organizations](Account-and-organization-overview)
