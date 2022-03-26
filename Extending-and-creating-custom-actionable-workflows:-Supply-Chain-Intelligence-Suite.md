@@ -66,7 +66,7 @@ Example field value for externalWorkflowDefinitionParams:
 
 ## Related Topics
 
-   - [Creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
 
      Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions.
 
