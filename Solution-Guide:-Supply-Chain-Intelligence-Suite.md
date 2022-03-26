@@ -50,7 +50,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
    Customize how and where data is displayed in IBM Supply Chain Intelligence Suite by managing dashboards and widgets. Dashboard and widget libraries can be leveraged in the platform and used on page layouts by calling REST APIs to suit your business needs.
 * #### [Extending and creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues:-Supply-Chain-Intelligence-Suite)
 
-   Sample work queues, resolutions, and **actionable workflows** are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
+   Sample work queues, resolutions, **actionable workflows** and **Watson research assistant** skills are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
 
      <details>
         <summary>view more ...</summary>
