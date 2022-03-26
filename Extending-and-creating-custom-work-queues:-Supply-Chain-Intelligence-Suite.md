@@ -22,7 +22,7 @@ Sample work queues are provided as starting points for you to customize and buil
 
      There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
 
-   - [Creating custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating a custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
 
 #### Parent topic:  
   -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
