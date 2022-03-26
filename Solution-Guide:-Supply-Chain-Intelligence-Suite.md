@@ -74,7 +74,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
    Build your own dialog skills and have the assistant support your skills, so that the Supply Chain Assistant can answer questions or requests that are specific to your business needs throughout the entire suite.
 
 
-* #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
+* #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite)
 
 
 ## Exporting data to external systems
