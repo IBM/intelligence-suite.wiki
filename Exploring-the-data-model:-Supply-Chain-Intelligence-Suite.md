@@ -3,6 +3,9 @@ The Supply Chain Intelligence Suite data model contains the following top-level 
 
 ## Exploring the data model
 
+The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
+
+
 #### [Understanding the data dictionary](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20data%20dictionary.xlsx)
 Download the data dictionary and review the types of business objects you can model out of the box.  Understand each objects attributes in detail and the relationships between different objects.
 
