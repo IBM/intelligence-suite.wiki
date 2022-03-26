@@ -44,7 +44,7 @@ Bring data in from different siloed systems across your supply chain, into a cen
     The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
      </details>
 
-## Integrating the Supply Chain Intelligence Suite with external systems
+## Exporting data from the Supply Chain Intelligence Suite to external systems
 
 * #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
    
