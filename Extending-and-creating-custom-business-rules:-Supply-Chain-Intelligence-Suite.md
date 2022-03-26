@@ -9,11 +9,25 @@ Sample rules are provided as starting points. You can extend and customize the s
 
 ## Overview
 There are three main types of data processing rules:
-* **Key Performance Indicator**
-* **Complex Event Processing**
-* **Derived Data**
+* **Key Performance Indicator Rules**
+* **Complex Event Processing (aka Pattern) Rules**
+* **Derived Data Rules**
 
 <img width="578" alt="image" src="https://user-images.githubusercontent.com/101208896/160249368-0b8c2dce-c71a-4277-ae9e-0d0e0971759c.png">
+
+## How the rules process data
+Business rules are applied to data as it is ingested into the suite.  Data processing rules specify a criteria that match against business objects being upserted (updated or inserted), and if there's a match, what to do as a result. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact
+
+<img width="1983" alt="image" src="https://user-images.githubusercontent.com/101208896/160249944-a743b313-a75d-49b7-a4fa-ac1390d497e6.png">
+
+## How the rules get deployed
+Business rules are deployed through the suite's advanced business logic deployment engine, which allows you to deploy custom business logic to the cloud in seconds.  All rules deployed by the deployment engine are:
+* Deployed in seconds
+* Auto-scaling
+* Highly efficient
+* Secured by IBM security best practices
+
+<img width="1812" alt="image" src="https://user-images.githubusercontent.com/101208896/160250193-5df3281d-327d-41e8-8a84-a48edc9430ce.png">
 
 
 ## Key Performance Indicator (KPI) rules
