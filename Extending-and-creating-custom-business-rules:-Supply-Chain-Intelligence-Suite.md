@@ -1,6 +1,8 @@
 Business Rules are applied to data as it is ingested into the suite. Unlike Business Object and Business Events, Business Rules have no reference to other types, but instead specify the criteria that match against business objects being upserted (updated or inserted), and if there's a match, what to do as a result. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
 
 
+<img width="1182" alt="image" src="https://user-images.githubusercontent.com/101208896/160249656-7b6dc65b-8314-42b3-9989-f8601342bf7d.png">
+
 
 Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs. 
 
