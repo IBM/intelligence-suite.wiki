@@ -14,7 +14,7 @@ Sample work queues are provided as starting points for you to customize and buil
 <img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
 
 ## Related Topics
-   - [Creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
 
       Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
