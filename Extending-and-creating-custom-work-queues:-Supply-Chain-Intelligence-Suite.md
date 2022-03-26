@@ -11,7 +11,7 @@ Sample work queues are provided as starting points for you to customize and buil
 
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your work queues, you'll also soon be able to build and customize them directly in the Supply Chain Intelligence Suite.
 
-<img width="1273" alt="image" src="https://user-images.githubusercontent.com/101208896/157302037-3b736766-76ef-4fc6-88c0-0c5c5eb11590.png">
+<img width="983" alt="image" src="https://user-images.githubusercontent.com/101208896/160241427-f83e4490-e91e-4ee7-be7d-6052731004ff.png">
 
 ## Related Topics
    - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
