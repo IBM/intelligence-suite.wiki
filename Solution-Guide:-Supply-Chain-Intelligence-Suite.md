@@ -80,7 +80,10 @@ Learn about the art of the possible by exploring sample solutions.  Explore nume
 * [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
-* Earn a badge by completing the [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
+* [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
+ 
+  Earn a badge by completing the training.
+
 * [API documentation](APIHub)
 * [API security documentation](API-Security)
 
