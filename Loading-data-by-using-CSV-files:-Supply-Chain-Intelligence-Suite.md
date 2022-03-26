@@ -12,7 +12,7 @@ This process involves the following high-level flow:
 1. Verify your changes in Supply Chain Intelligence Suite. After a brief period, go to Data explorer and browse through your data to find the most relevant data objects that match your upload.
 
 ## Review the data model and create your CSV files
-1. Review the [Data model](). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using Supply Chain Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
+1. Review the [Data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using Supply Chain Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
 2. Put together your ingest data. In this task, CSV files are used, which are then transformed into data that the system understands by using automated processes.
 
 Download the sample CSV files for reference to ensure that your data is well-formed:
