@@ -77,7 +77,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 * #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
 
 
-## Exporting data from the Supply Chain Intelligence Suite to external systems
+## Exporting data to external systems
 
 * #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
    
