@@ -59,8 +59,7 @@ Example field value for externalWorkflowDefinitionParams:
 
 <img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to enable actionable workflows, you'll also soon be able to build and customize them directly in the Supply Chain Intelligence Suite.
 
-<img width="1146" alt="image" src="https://user-images.githubusercontent.com/101208896/157317133-c3d4d65e-2bf7-47ca-94d7-f185e84c2d6b.png">
-
+<img width="1097" alt="image" src="https://user-images.githubusercontent.com/101208896/160241643-e6467b60-be02-45df-ac9e-def296f1b63a.png">
 
  
 
