@@ -11,8 +11,8 @@ _(For more information about how to use the Intelligence Suite as a general user
 This guide is for application developers and administrators looking to explore, implement or learn about the following:
 - [Adding users to your account](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#getting-started)
 - [Loading data into the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#onboarding-your-data-into-supply-chain-intelligence-suite)
-- [Exporting data from the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#exporting-data-from-the-supply-chain-intelligence-suite-to-external-systems)
 - [Extending and customizing the suite to solve evolving client business needs](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#extending-supply-chain-intelligence-suite)
+- [Exporting data from the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#exporting-data-from-the-supply-chain-intelligence-suite-to-external-systems)
 - [Exploring numerous sample solution extensions](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#exploring-sample-solutions-in-the-use-case-library)
 - [Earning a badge certifying you as a Supply Chain Intelligence Suite application developer](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#training-material-and-reference-documentation)
 - [Joining our community](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#getting-involved)
@@ -43,12 +43,6 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
     The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
      </details>
-
-## Exporting data from the Supply Chain Intelligence Suite to external systems
-
-* #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
-   
-   Data within the suite can be easily exported to the [IBM Cloud](https://cloud.ibm.com/) with custom rules.  This data can then be easily integrated with external systems.
 
 ## Extending Supply Chain Intelligence Suite
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
@@ -81,6 +75,13 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 
 * #### [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite-data-platform/wiki)
+
+
+## Exporting data from the Supply Chain Intelligence Suite to external systems
+
+* #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
+   
+   Data within the suite can be easily exported to the [IBM Cloud](https://cloud.ibm.com/) with custom rules.  This data can then be easily integrated with external systems.
 
 ## Exploring sample solutions in the use-case library
 Learn about the art of the possible by exploring sample solutions.  Explore numerous intelligence suite dashboard and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
