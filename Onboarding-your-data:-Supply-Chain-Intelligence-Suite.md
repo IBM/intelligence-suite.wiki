@@ -2,6 +2,7 @@ Bring data in from different siloed systems across your supply chain. Once conne
 
 Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
 
+## Loading and managing data
 
 #### [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
 It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can be used to efficiently set up demo data, daily data integration, and automated data loads for production data.
