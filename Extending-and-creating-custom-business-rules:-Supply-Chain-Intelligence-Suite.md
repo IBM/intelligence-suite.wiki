@@ -1,0 +1,67 @@
+Business Rules are applied to data as it is ingested into the suite. Unlike Business Object and Business Events, Business Rules have no reference to other types, but instead specify the criteria that match against business objects being upserted (updated or inserted), and if there's a match, what to do as a result. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
+
+
+
+Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs. 
+
+
+## Overview
+There are three main types of data process rules:
+* **Key Performance Indicator**
+* **Complex Event Processing**
+* **Derived Data**
+
+<img width="578" alt="image" src="https://user-images.githubusercontent.com/101208896/160249368-0b8c2dce-c71a-4277-ae9e-0d0e0971759c.png">
+
+
+## Key Performance Indicator (KPI) rules
+Key Performance Indicator (KPI) rules calculate a value across all Business Events in a specified window of time. KPIs are typically values tracked to understand and monitor trends across all events and/or business objects of similar types. For example, a KPI rule could calculate the total value of Order business objects updated within an hour to gauge the trends in Order total values over time.
+
+KPI rules have five attributes:
+
+* Query - allows you to query for additional data in the Business Object not present in the business event itself, to aid in the KPI calculation.
+* Window - the time window over which the calculation is to computed. A window can be expressed as a second, minute, hour, day, month or year.
+* Dimension - a list of business object attributes for each of which a unique KPI is calculated for every unique value of each dimension. For instance, if the dimension is the EDI transaction type (eventDetails.eventSource.EDI.transactionType), then a separate KPI is calculated for every type of EDI transaction observed in the same window (e.g. 850, 856, etc).
+* Map - a mathematical operation to transform one or more existing attributes on the event and/or associated business object to a new value. This new value is transitory and exists only to assist in the completion of the KPI metric calculation, as specified by the Reduce function.
+* Reduce - a mathematical operation to calculate the new KPI metric value based on the values of all events and/or business objects being updated in the specified Window. The final value isn't calculated until the window is over.
+
+
+#### See also:
+  - KPI 101 Tutorial - Register a KPI metric rule and query for the results.
+  - KPI 102 Tutorial - Register a KPI metric rule that uses additional rule features like maps and filters.
+
+## Complex Event Processing (CEP) rules
+Complex Event Processing (CEP) business rules look for complex patterns that typically span a sequence of business events over a period of time. A common use for complex event processing is anomaly detection - looking for an event that is an outlier within the trends among similar events.
+
+CEP rules have three attributes:
+
+* Dimension - a list of business object attributes for each of which a unique KPI is calculated for every unique value of each dimension.
+* Pattern - a compound predicate indicating in logical form the events, attributes and values to observe in matching the complex event. Patterns may optionally specify a window of time in which the observation is to be done.
+* thenOutput - at a minimum the output includes a result alias which is a label that indicates the rule fired (matched a complex event). It can also optionally include values from a business object or event for further context.
+
+#### See also:
+  - Complex Event Processing 101 Tutorial - Register a CEP rule and consume the results.
+
+## Derived Data Processing rules
+Derived Data (DD) business rules will update a business object with additional data derived from observing the event and/or business object's current data. For example, a DD rule could add a field to an Order business object that provides the order data size in kilobytes if it is normally provided at ingest in bytes. In this case, the DD rule would match to Order business events that provide a business object size, then divide the size by 1000 and add a new field with the result.
+
+When a Derived Data rule is triggered, it results in the ingesting of a new Business Event.
+
+Derived Data rules have three attributes:
+
+* Event match - the pattern matching logic that identifies the target events and/or business objects for the rule.
+* Upsert event - the new event resulting from matching an event and/or business object, which contains two main attributes:
+   * Object - the business object being updated.
+   * Map - the instructions for computing the new derived field.
+
+#### See also:
+  - Derived Data 101 Tutorial - Register a simple Derived Data rule that looks for simple field values, calculates a new field value and then stores the new value on the object by issuing an Object Upsert event.
+
+
+## Related Topics
+
+   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite#extending-supply-chain-intelligence-suite)
+
+
+#### Parent topic:  
+  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
