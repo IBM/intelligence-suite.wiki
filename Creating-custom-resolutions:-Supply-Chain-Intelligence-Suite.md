@@ -20,5 +20,5 @@ Sample resolutions are provided as starting points for you to customize and buil
 
 
 #### Parent topic:  
-  -  [Creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
+  -  [Extending and Creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues:-Supply-Chain-Intelligence-Suite)
 
