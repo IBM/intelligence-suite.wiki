@@ -3,6 +3,8 @@ The Supply Chain Intelligence Suite data model contains the following top-level 
 
 #### [Download and review the data dictionary](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20data%20dictionary.xlsx)
 
+#### [Review and download sample CSV files to understand the file structure](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/Sample%20data.zip)
+
 #### [Explore the data model inside the live GraphQL API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql)
 
 
