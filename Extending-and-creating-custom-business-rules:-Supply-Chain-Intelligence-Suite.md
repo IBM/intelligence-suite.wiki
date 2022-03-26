@@ -27,7 +27,7 @@ Business rules are deployed through the suite's advanced business logic deployme
 * Highly efficient
 * Secured by IBM security best practices
 
-<img width="1812" alt="image" src="https://user-images.githubusercontent.com/101208896/160250193-5df3281d-327d-41e8-8a84-a48edc9430ce.png">
+<img width="1981" alt="image" src="https://user-images.githubusercontent.com/101208896/160250367-7b628f78-e9b5-4335-b872-1170db7cb523.png">
 
 
 ## Key Performance Indicator (KPI) rules
