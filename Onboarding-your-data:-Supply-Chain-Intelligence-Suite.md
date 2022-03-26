@@ -17,8 +17,8 @@ The data model demonstrates the relationships between the data objects used by S
 ## Related Topics
 
    - [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
-
-Data within the suite can be easily exported to the Cloud with custom rules.  This data can then be easily integrated with external systems.
+   
+      Data within the suite can be easily exported to the Cloud with custom rules.  This data can then be easily integrated with external systems.
 
 
 #### Parent topic:  
