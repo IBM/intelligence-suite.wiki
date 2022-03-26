@@ -13,6 +13,14 @@ As an alternative to using CSV files, you can load your data by using JSON files
 #### [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
 The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 
+
+## Related Topics
+
+   - [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
+
+Data within the suite can be easily exported to the Cloud with custom rules.  This data can then be easily integrated with external systems.
+
+
 #### Parent topic:  
   -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
 
