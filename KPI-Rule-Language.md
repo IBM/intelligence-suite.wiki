@@ -668,6 +668,22 @@ Note: Currently, if it only has one "tenantId" dimension and the 'sendEventsWhen
 ```
 
 
+## Related Topics
+   - [CEP (Pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
+   - [Derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
+
+
+#### Parent topics:  
+  - [Extending and creating custom business rules](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite)
+
+      Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
+
+
+  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/)
+
+      An implementation guide for application developers and administrators
+
+
 
 
 
