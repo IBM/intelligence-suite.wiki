@@ -101,7 +101,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
    Data within the suite can be easily exported to the [IBM Cloud](https://cloud.ibm.com/) with custom rules.  This data can then be easily integrated with external systems.
 
 ## Exploring sample solutions in the use-case library
-Learn about the art of the possible by exploring sample solutions.  Explore numerous intelligence suite dashboard and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
+Learn about the art of the possible by exploring sample solutions.  Explore numerous intelligence suite dashboards and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
 * [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
