@@ -27,5 +27,5 @@ The business object data model can also be extended to support custom attributes
 
 
 #### Parent topic:  
-  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
 
