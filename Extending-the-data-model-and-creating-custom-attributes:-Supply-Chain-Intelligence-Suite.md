@@ -3,6 +3,10 @@ A deep and extensive data model is provided as a starting point. This data model
 ## Creating custom attributes
 Each business object in the data model can easily be extended to support custom attributes, specific to your organization.  Attributes can be added using APIs in seconds. For more information about creating, updating, and deleting custom attributes via API, see [IBM API Hub](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#createAndSaveAttribute). 
 
+The following tutorial guides you through the process of creating a new custom attribute:
+
+* #### [Custom attribute 101](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Custom-Attributes-101)
+
 ---------
 
 
