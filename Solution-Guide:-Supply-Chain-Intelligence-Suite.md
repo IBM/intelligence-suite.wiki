@@ -45,7 +45,7 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
   
 
-  - [Extending the data model and create custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
+  - [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
 
     The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
