@@ -49,6 +49,40 @@ KPI rules have five attributes:
 * Map - a mathematical operation to transform one or more existing attributes on the event and/or associated business object to a new value. This new value is transitory and exists only to assist in the completion of the KPI metric calculation, as specified by the Reduce function.
 * Reduce - a mathematical operation to calculate the new KPI metric value based on the values of all events and/or business objects being updated in the specified Window. The final value isn't calculated until the window is over.
 
+<details>
+   <summary>view an example KPI rule...</summary>
+<pre><code>
+{
+    "name":"Document volume by transaction type",
+    "instructions":{
+        "dimension":[
+            {
+                "fieldPath":"eventDetails.transactionType",
+                "type":"String"
+            }
+        ],
+        "window":{
+            "timeWindows":[
+                "day"
+            ],
+            "fieldPath":"timestampEventOccurred"
+        },
+        "sendEventsWhenNoData":"yes",
+        "reduce":{
+            "expression":{
+                "operator":"sum",
+                "fieldPath":"eventDetails.docVolume",
+                "type":"long"
+            },
+            "output":{
+                "resultAlias":"documentVolume",
+                "resultType":"long"
+            }
+        }
+    }
+}
+</pre></code>
+</details>
 For more information on everything you can do with a KPI rule, see the [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
 
 #### See also:
