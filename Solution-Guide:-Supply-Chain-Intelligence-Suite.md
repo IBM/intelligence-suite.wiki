@@ -43,15 +43,11 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
     The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
-      <details>
-        <summary>view more ...</summary>
+  
 
+  - [Extending the data model and create custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
 
-      - [Extend the data model and create custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
-
-     The business object data model can also be extended to support custom attributes specific to your organization's needs.
-
-     </details>
+    The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
      </details>
 
