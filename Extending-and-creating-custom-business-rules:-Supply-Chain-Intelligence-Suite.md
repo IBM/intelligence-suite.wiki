@@ -85,6 +85,210 @@ Derived Data rules have three attributes:
 
 Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
 
+<details>
+<summary>view example geo spatial correlation rule...</summary>
+<pre><code>
+{
+    "name": "location weather advisories",
+    "instructions": {
+        "ifEvent": {
+            "OR": [
+                {
+                    "AND": [
+                        {
+                            "EQUALS": [
+                                {
+                                    "SELECT": "eventCode",
+                                    "TYPE": "STRING"
+                                },
+                                {
+                                    "VALUE": "objectAdhocUpsertedEvent",
+                                    "TYPE": "STRING"
+                                }
+                            ]
+                        },
+                        {
+                            "EQUALS": [
+                                {
+                                    "SELECT": "eventDetails.businessObject.type",
+                                    "TYPE": "STRING"
+                                },
+                                {
+                                    "VALUE": "Location",
+                                    "TYPE": "STRING"
+                                }
+                            ]
+                        },
+                        {
+                            "AND": [
+                                {
+                                    "OR": [
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.coordinates",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.includeInCorrelation",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "AND": [
+                        {
+                            "EQUALS": [
+                                {
+                                    "SELECT": "eventCode",
+                                    "TYPE": "STRING"
+                                },
+                                {
+                                    "VALUE": "objectAdhocUpsertedEvent",
+                                    "TYPE": "STRING"
+                                }
+                            ]
+                        },
+                        {
+                            "EQUALS": [
+                                {
+                                    "SELECT": "eventDetails.businessObject.type",
+                                    "TYPE": "STRING"
+                                },
+                                {
+                                    "VALUE": "ExternalEvent",
+                                    "TYPE": "STRING"
+                                }
+                            ]
+                        },
+                        {
+                            "AND": [
+                                {
+                                    "OR": [
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.locationCoordinates",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.radius",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.radiusUnit",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.forecastedEnd",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.start",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "EXISTS": [
+                                                {
+                                                    "SELECT": "eventDetails.changedFieldPaths.actualEnd",
+                                                    "TYPE": "STRING"
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "sendObjectUpsertEvents": {
+            "objects": {
+                "type": {
+                    "value": "CorrelationIssue"
+                }
+            },
+            "map": [
+                {
+                    "sequence": "1.0",
+                    "if": {
+                        "POINTS_IN_CIRCLES": {
+                            "circle": {
+                                "objectType": "ExternalEvent",
+                                "origin": "SELECT(locationCoordinates)",
+                                "radius": "SELECT(radius)",
+                                "radiusUnit": "SELECT(radiusUnit)"
+                            },
+                            "point": {
+                                "objectType": "Location",
+                                "businessObjectCoordinatesFieldPath": "coordinates",
+                                "criteria": {
+                                    "AND": [
+                                        {
+                                            "EQUALS": {
+                                                "SELECT": "type",
+                                                "VALUE": "Location"
+                                            }
+                                        },
+                                        {
+                                            "EQUALS": {
+                                                "SELECT": "includeInCorrelation",
+                                                "VALUE": "true"
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            "pointsInCirclesBatchInterval": "3.minutes"
+                        }
+                    },
+                    "outputManyIfNotNull": {
+                        "globalIdentifiers[name=id].value": "CONCATENATE(SELECT_LOCAL(point.id),SELECT_LOCAL(circle.id))",
+                        "externalEventRadius": "SELECT_LOCAL(circle.radius)",
+                        "externalEventRadiusUnit": "SELECT_LOCAL(circle.radiusUnit)",
+                        "externalEventLocationCoordinates": "SELECT_LOCAL(circle.locationCoordinates)",
+                        "startDate": "SELECT_LOCAL(circle.start)",
+                        "expirationDate": "SELECT_LOCAL(circle.forecastedEnd)",
+                        "businessObjectCoordinatesFieldPath": "VALUE(coordinates)",
+                        "businessObjectCoordinates": "SELECT_LOCAL(point.coordinates)"
+                    }
+                }
+            ]
+        }
+    }
+}
+</pre></code>
+</details>
+
 For more information on everything you can do with a derived data rule, see the [derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
 
 #### See also:
