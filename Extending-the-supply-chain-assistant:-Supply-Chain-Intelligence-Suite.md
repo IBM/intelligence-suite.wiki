@@ -36,4 +36,4 @@ For details on how to extend the assistant, please view the [Adding skills to th
 
 
 #### Parent topic:  
-  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
+  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki)
