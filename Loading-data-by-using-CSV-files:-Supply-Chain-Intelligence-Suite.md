@@ -158,10 +158,12 @@ After a brief period, verify that your data has made its way into the system. Go
 ## Related Topics
 
    - [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
-As an alternative to using CSV files, you can load your data by using JSON files.
+
+      As an alternative to using CSV files, you can load your data by using JSON files.
 
    - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
-The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
+
+      The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 
 #### Parent topic:  
   -  [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
