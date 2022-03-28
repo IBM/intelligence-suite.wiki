@@ -3,10 +3,9 @@
 <summary>view example...</summary>
 <pre><code> 
 "name":"This followed by that",                      // required; unique in tenant
-"tenantId": "6ae993ba-b735-44db-80a5-217d00ab9e3d",  // optional; default=global
 "createdAt": "2020-01-08T21:09:10Z",                 // generated; readonly
 "updatedAt": "2020-01-08T21:09:10Z",                 // generated; readonly
-"ruleId": "2a3ad919-fd09-4667-8dfc-da1e552f8e44",    // generated; readonly
+"ruleId": "2a3ad91---xxx-xxx-xxxxxx-----xxxx-xxx,    // generated; readonly
 "version": 1.0,                                      // generated; readonly
 "status": {                                          // generated; readonly
         "code": "live",
