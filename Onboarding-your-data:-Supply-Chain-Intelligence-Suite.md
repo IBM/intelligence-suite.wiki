@@ -16,7 +16,7 @@ The data model demonstrates the relationships between the data objects used by S
 
 #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
 
-     The business object data model can also be extended to support custom attributes specific to your organization's needs.
+The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
 
 ## Related Topics
