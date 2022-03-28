@@ -8,7 +8,7 @@ The data model is divided into two data warehouses: a data warehouse and an even
 
 * **Business Objects** - Business objects model data that is exchanged between businesses, systems, networks, applications and people. There are many types of business objects based on the context, and most of which are supply chain related. But the system is designed to model any kind of business object, supply chain related or not.
 * **Business Object Events**- Business object events signify when something happens to a business object (create, update, delete, for instance). Almost every reason a business object is created or updated is due to a business object event, and so business object events form a way to track the history of what has happened to a business object and why. Unlike business objects, business object events can't be modified or deleted once created; they represent an indelible history for the effected business object.
-* **Business Rules** - One of the suite's many strengths is its ability to pre-process data as it is being ingested, to make queries later against the outcomes of that processing much faster. A business rule is a combination of matching criteria and resulting action, which is applied to data on the way in. If the business rule's criteria matches a new business object or event upsert (update or insert), then the resulting action is played. That action could be the creation of another business object event, an upsert of another business object, or adding addition derived data to the business object affected.
+* **Business Rules** - One of the suite's many strengths is its ability to pre-process data as it is being ingested, to make queries later against the outcomes of that processing much faster. A [business rule](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite) is a combination of matching criteria and resulting action, which is applied to data on the way in. If the business rule's criteria matches a new business object or event upsert (update or insert), then the resulting action is played. That action could be the creation of another business object event, an upsert of another business object, or adding addition derived data to the business object affected.
 
 ## Understanding the _Business Object_ data model
 The most basic building block data type in the data model is the Business Object. In most cases, business objects model business data exchanged between systems as part of a business transaction, but a business object could be used to model any business data. All business objects implement two interface definitions: BusinessObject and CursoredObject.
@@ -81,6 +81,10 @@ An Error Event points to Error Event Details, which is actually an interface tha
    - [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
 
       The business object data model can also be extended to support custom attributes specific to your organization's needs.
+
+   - [Extending the business logic with custom data processing rules](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite)
+
+      Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
 
 
 #### Parent topic:  
