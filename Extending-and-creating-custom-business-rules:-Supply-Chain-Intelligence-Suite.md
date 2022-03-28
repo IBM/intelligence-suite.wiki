@@ -53,7 +53,7 @@ KPI rules have five attributes:
    <summary>view an example KPI rule...</summary>
 <pre><code>
 {
-    "name":"Document volume by transaction type",
+    "name":"Daily document volume by transaction type",
     "instructions":{
         "dimension":[
             {
@@ -75,7 +75,7 @@ KPI rules have five attributes:
                 "type":"long"
             },
             "output":{
-                "resultAlias":"documentVolume",
+                "resultAlias":"dailyDocumentVolume",
                 "resultType":"long"
             }
         }
