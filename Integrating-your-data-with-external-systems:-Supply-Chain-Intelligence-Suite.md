@@ -11,10 +11,8 @@ There are three main approaches to exports:
 
 You can also mix and match one time exports with streaming exports to allow you to first get an initial export and then keep that export up to date with changes as they stream in.
 
-Below are various tutorials to help guide you in setting up export rules.
-
-
-## Related Topics
+## Tutorials
+Below are various tutorials to help guide you in setting up export rules:
 
    - [Data Export 101](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Export-101)
 
@@ -27,6 +25,9 @@ Below are various tutorials to help guide you in setting up export rules.
    - [Data Export 103](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Export-103)
 
       Create a rule that both exports a subset of historical object data as well as exports future data to a COS bucket of your choosing.
+
+
+## Related Topics
 
    - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite#extending-supply-chain-intelligence-suite)
 
