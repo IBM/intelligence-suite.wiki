@@ -212,7 +212,7 @@ Derived Data rules have three attributes:
 Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
 
 <details>
-  <summary>view an example geo spatial correlation rule...</summary>
+  <summary>view an example geo spatial correlation derived data rule...</summary>
 
 <pre><code>
 {
