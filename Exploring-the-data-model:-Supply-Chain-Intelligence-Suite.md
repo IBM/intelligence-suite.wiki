@@ -1,4 +1,4 @@
-The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
+The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 The Supply Chain Intelligence Suite data model contains the following top-level objects and their records. Each data object contains fields that fall under the following categories:
 
 ## Basic types
