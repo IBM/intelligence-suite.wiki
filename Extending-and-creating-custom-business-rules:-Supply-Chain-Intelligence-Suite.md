@@ -1,7 +1,5 @@
 A business rule allows implementors to extend the business logic to solve complex custom problems.  While some problems can be detected and analyzed with simple data queries, other (more complex) problems require advanced analysis and computation such as **geospatial correlations** , **reoccurring patterns** of events over rolling time windows and **complex aggregations** across related data.
 
-Business rules are applied to data as it is ingested into the suite. Implementors can specify the rule criteria to match against and what to do when that occurs. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
-
 
 <img width="1182" alt="image" src="https://user-images.githubusercontent.com/101208896/160249656-7b6dc65b-8314-42b3-9989-f8601342bf7d.png">
 
@@ -18,7 +16,7 @@ There are three main types of data processing rules:
 <img width="566" alt="image" src="https://user-images.githubusercontent.com/101208896/160434005-089d6e9a-36d8-4063-8f17-60650255ea74.png">
 
 ## How the rules process data
-Business rules are applied to data as it is ingested into the suite.  Data processing rules specify a criteria that match against business objects being upserted (updated or inserted), and if there's a match, what to do as a result. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact
+Business rules are applied to data as it is ingested into the suite. Implementors can specify the rule criteria to match against and what to do when that occurs. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
 
 <img width="1983" alt="image" src="https://user-images.githubusercontent.com/101208896/160250411-59d9748e-6461-4065-a4be-9261d30dbbe0.png">
 
