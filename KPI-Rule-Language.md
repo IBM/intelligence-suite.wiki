@@ -38,7 +38,6 @@
 <details>	
 <summary>view structure overview...</summary>
 <pre><code> 
-
 {    
     "name":"my KPI rule",
     "instructions":{ // required
