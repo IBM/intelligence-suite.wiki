@@ -70,6 +70,8 @@ Derived Data rules have three attributes:
    * Object - the business object being updated.
    * Map - the instructions for computing the new derived field.
 
+Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
+
 #### See also:
   - Derived Data 101 Tutorial - Register a simple Derived Data rule that looks for simple field values, calculates a new field value and then stores the new value on the object by issuing an Object Upsert event.
 
