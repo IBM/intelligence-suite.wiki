@@ -90,7 +90,7 @@ For more information on everything you can do with a KPI rule, see the [KPI rule
   - KPI 101 Tutorial - Register a KPI metric rule and query for the results.
   - KPI 102 Tutorial - Register a KPI metric rule that uses additional rule features like maps and filters.
 
-## Complex Event Processing (CEP) rules
+## Complex Event Processing (CEP) pattern detection rules
 Complex Event Processing (CEP) business rules look for complex patterns that typically span a sequence of business events over a period of time. A common use for complex event processing is anomaly detection - looking for an event that is an outlier within the trends among similar events.
 
 CEP rules have three attributes:
