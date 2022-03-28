@@ -57,7 +57,10 @@ CEP rules have three attributes:
 * Pattern - a compound predicate indicating in logical form the events, attributes and values to observe in matching the complex event. Patterns may optionally specify a window of time in which the observation is to be done.
 * thenOutput - at a minimum the output includes a result alias which is a label that indicates the rule fired (matched a complex event). It can also optionally include values from a business object or event for further context.
 
+For more information on everything you can do with a CEP pattern rule, see the [CEP (pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
+
 #### See also:
+  - [CEP (pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
   - Complex Event Processing 101 Tutorial - Register a CEP rule and consume the results.
 
 ## Derived Data Processing rules
