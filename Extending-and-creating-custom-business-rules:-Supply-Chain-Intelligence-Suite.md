@@ -13,7 +13,7 @@ There are three main types of data processing rules:
 * **Complex Event Processing (aka Pattern) Rules**
 * **Derived Data Rules**
 
-<img width="578" alt="image" src="https://user-images.githubusercontent.com/101208896/160249368-0b8c2dce-c71a-4277-ae9e-0d0e0971759c.png">
+<img width="566" alt="image" src="https://user-images.githubusercontent.com/101208896/160434005-089d6e9a-36d8-4063-8f17-60650255ea74.png">
 
 ## How the rules process data
 Business rules are applied to data as it is ingested into the suite.  Data processing rules specify a criteria that match against business objects being upserted (updated or inserted), and if there's a match, what to do as a result. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact
