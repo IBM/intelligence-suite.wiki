@@ -25,6 +25,13 @@ The business object data model can also be extended to support custom attributes
    
       Data within the suite can be easily exported to the Cloud with custom rules.  This data can then be easily integrated with external systems.
 
+   - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-101)
+
+      Learn to import bulk data by creating import rules and by uploading object files to IBM Cloud Object Storage.
+
+  - [Data Import 102 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-102)
+
+      Learn to import bulk CSV data by creating import rules with transform and by uploading CSV object files to IBM Cloud Object Storage.
 
 #### Parent topic:  
   -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
