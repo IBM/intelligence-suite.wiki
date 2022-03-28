@@ -102,6 +102,13 @@ For more information on everything you can do with a derived data rule, see the 
 
       The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
+   - [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
+
+   - [CEP (Pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
+
+   - [Derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
+
+
 
 #### Parent topic:  
   -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/)
