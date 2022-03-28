@@ -39,6 +39,8 @@ The Business Object Event model type points to a Business Object Event Details t
 
 Optionally, the Business Object Event Details could also point to a Business Rule type, when if present (not null) signifies the event originated from the firing of a business rule, and what rule that was.
 
+> NOTE: The business object data model can also be extended to support [custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite) specific to your organization's needs.
+
 
 ## Understanding the _Business Rule Events_ data model
 Business Rule Events are created by a Business Rule acting on ingested data. If a Business Rule matches to data being ingested in InfoHub, the action of the rule is executed, normally resulting in a new Business Event being created, and the Business Rule Event signifies that this happened.
