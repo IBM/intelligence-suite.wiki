@@ -7,6 +7,8 @@ The following tutorial guides you through the process of creating a new custom a
 
 * #### [Custom attribute 101](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Custom-Attributes-101)
 
+   A step by step guide on how to add a custom attribute and then use it in the suite.
+
 ---------
 
 
