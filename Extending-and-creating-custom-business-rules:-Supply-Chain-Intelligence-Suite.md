@@ -11,7 +11,7 @@ Sample rules are provided as starting points. You can extend and customize the s
 There are three main types of data processing rules:
 * **Key Performance Indicator Rules** 
 
-   Pre-compute critical metrics so your dashboards load fast.
+   Pre-compute critical metrics for your mission critical dashboards.
 
 * **Complex Event Processing (aka Pattern) Rules**
 
