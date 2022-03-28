@@ -1,6 +1,6 @@
 A business rule allows implementors to extend the business logic to solve complex custom problems.  While some problems can be detected and analyzed with simple data queries, other (more complex) problems require advanced analysis and computation such as **geospatial correlations** , **reoccurring patterns** of events over rolling time windows and **complex aggregations** across related data.
 
-Business rules are applied to data as it is ingested into the suite. Within the rule implementors can specify the criteria to match against and what to do when that occurs. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
+Business rules are applied to data as it is ingested into the suite. Implementors can specify the rule criteria to match against and what to do when that occurs. The benefit of applying rules during data ingest is the efficiency of processing data per event at ingest instead of in batch asynchronously later. It also guarantees that the results of the rules are queryable at any point after data ingest without having to wait for asynchronous batch processing to occur after the fact.
 
 
 <img width="1182" alt="image" src="https://user-images.githubusercontent.com/101208896/160249656-7b6dc65b-8314-42b3-9989-f8601342bf7d.png">
