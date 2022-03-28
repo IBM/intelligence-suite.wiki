@@ -98,4 +98,4 @@ For more information on everything you can do with a derived data rule, see the 
 
 
 #### Parent topic:  
-  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite)
+  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/)
