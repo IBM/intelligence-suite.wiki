@@ -74,7 +74,10 @@ Derived Data rules have three attributes:
 
 Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
 
+For more information on everything you can do with a derived data rule, see the [derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
+
 #### See also:
+  - [Derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
   - Derived Data 101 Tutorial - Register a simple Derived Data rule that looks for simple field values, calculates a new field value and then stores the new value on the object by issuing an Object Upsert event.
 
 
