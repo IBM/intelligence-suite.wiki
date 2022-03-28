@@ -9,9 +9,17 @@ Sample rules are provided as starting points. You can extend and customize the s
 
 ## Overview
 There are three main types of data processing rules:
-* **Key Performance Indicator Rules**
+* **Key Performance Indicator Rules** 
+
+   Pre-compute critical metrics so your dashboards load fast.
+
 * **Complex Event Processing (aka Pattern) Rules**
+
+   Discover sequences of events over rolling time windows, in real-time.
+
 * **Derived Data Rules**
+
+   Transform multiple data sources into new forms of data.
 
 <img width="566" alt="image" src="https://user-images.githubusercontent.com/101208896/160434005-089d6e9a-36d8-4063-8f17-60650255ea74.png">
 
