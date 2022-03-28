@@ -102,16 +102,16 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 ## Exploring sample solutions in the use-case library
 Learn about the art of the possible by exploring sample solutions.  Explore numerous intelligence suite dashboards and a variety of work queues to solve a spectrum of problems.  Utilize example resolutions and automated workflow examples.  
-* [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
+*  #### [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
-* [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
+* #### [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
  
   Earn a badge by completing the training.
 
-* [API documentation](APIHub)
-* [API security documentation](API-Security)
+* #### [API documentation](APIHub)
+* #### [API security documentation](API-Security)
 
 ## Getting involved
-* Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
-* Requests access or demos (external) - Send a request to scisteam@ibm.com
+* #### Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
+* #### Requests access or demos (external) - Send a request to scisteam@ibm.com
