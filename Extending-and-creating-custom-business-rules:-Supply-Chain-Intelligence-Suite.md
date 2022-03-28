@@ -65,6 +65,98 @@ CEP rules have three attributes:
 * Pattern - a compound predicate indicating in logical form the events, attributes and values to observe in matching the complex event. Patterns may optionally specify a window of time in which the observation is to be done.
 * thenOutput - at a minimum the output includes a result alias which is a label that indicates the rule fired (matched a complex event). It can also optionally include values from a business object or event for further context.
 
+ <details>
+   <summary>view an example pattern rule...</summary>
+
+<pre><code>
+{
+    "name": "Repeated spikes in demand",
+    "ruleType": "CEP",
+    "status": {
+      "code": "live",
+      "details": "Version 1.0 of this rule is live and processing"
+    }
+    "instructions": {
+      "pattern": {
+        "within": {
+          "timeWindow": 120,
+          "fieldPath": "eventDetails.businessObject.customAttributes.timeOfLastDemandPlanSpikeString"
+        },
+        "ifEvent": {
+          "condition": {
+            "and": [
+              {
+                "equals": [
+                  {
+                    "select": [
+                      "eventDetails.rule.logicalName",
+                      "string"
+                    ]
+                  },
+                  {
+                    "value": [
+                      "SingleSpikeInDemand",
+                      "string"
+                    ]
+                  }
+                ]
+              },
+              {
+                "equals": [
+                  {
+                    "select": [
+                      "eventCode",
+                      "string"
+                    ]
+                  },
+                  {
+                    "value": [
+                      "objectUpsertEvent",
+                      "string"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "repeated": {
+            "maxOccurrences": 3,
+            "minOccurrences": 3
+          }
+        }
+      },
+      "dimension": [
+        {
+          "fieldPath": "eventDetails.businessObject.id",
+          "type": "String"
+        }
+      ]
+    },
+    "thenOutput": {
+      "resultAlias": "repeatedProductDemandSpikes",
+      "resultContext": [
+        {
+          "fieldPath": "eventDetails.businessObject.id",
+          "type": "string"
+        },
+        {
+          "fieldPath": "eventDetails.businessObject.type",
+          "type": "string"
+        },
+        {
+          "fieldPath": "eventDetails.businessObject.customAttributes.timeOfLastDemandPlanSpikeString",
+          "type": "string"
+        }
+      ]
+    },
+    "createdAt": "2021-04-23T09:03:27Z",
+    "version": 1,
+    "isGloballyVisible": false,
+    "updatedAt": "2021-04-23T09:03:27Z"
+  }
+</pre></code>
+</details>
+
 For more information on everything you can do with a CEP pattern rule, see the [CEP (pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
 
 #### See also:
@@ -86,7 +178,7 @@ Derived Data rules have three attributes:
 Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
 
 <details>
-  <summary>view example geo spatial correlation rule...</summary>
+  <summary>view an example geo spatial correlation rule...</summary>
 
 <pre><code>
 {
