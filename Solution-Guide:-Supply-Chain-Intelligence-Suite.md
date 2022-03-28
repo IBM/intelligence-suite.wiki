@@ -85,6 +85,10 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
    Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
 
+* #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
+
+    The business object data model can also be extended to support custom attributes specific to your organization's needs.
+
 
 
 
