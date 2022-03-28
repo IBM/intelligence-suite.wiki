@@ -83,6 +83,7 @@ KPI rules have five attributes:
 }
 </pre></code>
 </details>
+
 For more information on everything you can do with a KPI rule, see the [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
 
 #### See also:
