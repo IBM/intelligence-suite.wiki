@@ -18,7 +18,11 @@ The most basic building block data type in the data model is the Business Object
 * **BusinessObject** - This interface models the metadata that all business objects must have, such as a unique identifier and timestamps for when the business object was created and last updated.
 * **CursoredObject** - A cursor is a unique ID that points to a business object. Cursors are useful in listing or paginated queries to specify "after" which object the next page of objects should contain, for example. More information on GraphQL cursors can be found [here](https://graphql.org/learn/pagination/#pagination-and-edges).
 
-<img width="1979" alt="image" src="https://user-images.githubusercontent.com/101208896/160249833-ec922fd3-176b-452d-b201-e42514d73290.png">
+<br/>
+       
+   **Diagram 1:** The business object data model
+
+   <img width="1979" alt="image" src="https://user-images.githubusercontent.com/101208896/160249833-ec922fd3-176b-452d-b201-e42514d73290.png">
 
 #### See also:
   - #### [Understanding the data dictionary](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20data%20dictionary.xlsx)
