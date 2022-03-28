@@ -18,7 +18,7 @@ This guide is for application developers and administrators looking to explore, 
 - [Joining our community](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide%3A-Supply-Chain-Intelligence-Suite/#getting-involved)
 
 ## Getting started
-* [Adding users to you account and organizations](Account-and-organization-overview)
+* [Adding users to your account and organizations](Account-and-organization-overview)
 * [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
 ## Onboarding your data into Supply Chain Intelligence Suite
