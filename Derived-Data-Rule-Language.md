@@ -1096,3 +1096,20 @@ Optional object specifying filter conditions. The definition of **operator** is 
 }
   </code></pre>
   </details>
+
+
+## Related Topics
+   - [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
+   - [CEP (Pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
+
+
+#### Parent topics:  
+  - [Extending and creating custom business rules](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-business-rules:-Supply-Chain-Intelligence-Suite)
+
+      Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
+
+
+  -  [Solution guide](https://github.com/IBM/intelligence-suite/wiki/)
+
+      An implementation guide for application developers and administrators
+
