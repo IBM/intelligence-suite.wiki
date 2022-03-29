@@ -24,7 +24,7 @@ This guide is for application developers and administrators looking to explore, 
 * #### [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
 ## Onboarding your data into Supply Chain Intelligence Suite
-Bring data in from different siloed systems across your supply chain, into a centralized common framework
+Bring data in from different siloed systems across your supply chain, into a centralized common framework.
 * #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
 
    Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
