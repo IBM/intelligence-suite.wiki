@@ -109,8 +109,8 @@ Learn about the art of the possible by exploring sample solutions.  Explore nume
  
   Earn a badge by completing the training.
 
-* #### [API documentation](APIHub)
-* #### [API security documentation](API-Security)
+* #### [API documentation](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Introduction)
+* #### [API security documentation](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--platform-authentication-retrieve#get44848312)
 
 ## Getting involved
 * #### Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
