@@ -88,8 +88,16 @@ For more information on everything you can do with a KPI rule, see the [KPI rule
 
 #### See also:
   - [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
-  - KPI 101 Tutorial - Register a KPI metric rule and query for the results.
-  - KPI 102 Tutorial - Register a KPI metric rule that uses additional rule features like maps and filters.
+
+    Reference documentation for all the features of a KPI rule.
+
+  - [KPI 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-KPI-101)
+
+    Register a KPI metric rule and query for the results.
+
+  - [KPI 102 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-KPI-102)
+
+    Register a KPI metric rule that uses additional rule features like maps and filters.
 
 ## Complex Event Processing (CEP) pattern detection rules
 Complex Event Processing (CEP) business rules look for complex patterns that typically span a sequence of business events over a period of time. A common use for complex event processing is anomaly detection - looking for an event that is an outlier within the trends among similar events.
@@ -196,7 +204,12 @@ For more information on everything you can do with a CEP pattern rule, see the [
 
 #### See also:
   - [CEP (pattern) rule language](https://github.com/IBM/intelligence-suite/wiki/CEP-Rule-Language)
-  - Complex Event Processing 101 Tutorial - Register a CEP rule and consume the results.
+
+    Reference documentation for all the features of a Complex Event Processing (pattern) rule.
+
+  - [Complex Event Processing 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-CEP-101)
+     
+     Create a new Complex Event Processing (pattern) rule and query the sample results.
 
 ## Derived Data Processing rules
 Derived Data (DD) business rules will update a business object with additional data derived from observing the event and/or business object's current data. For example, a DD rule could add a field to an Order business object that provides the order data size in kilobytes if it is normally provided at ingest in bytes. In this case, the DD rule would match to Order business events that provide a business object size, then divide the size by 1000 and add a new field with the result.
@@ -421,7 +434,12 @@ For more information on everything you can do with a derived data rule, see the 
 
 #### See also:
   - [Derived data rule language](https://github.com/IBM/intelligence-suite/wiki/Derived-Data-Rule-Language)
-  - Derived Data 101 Tutorial - Register a simple Derived Data rule that looks for simple field values, calculates a new field value and then stores the new value on the object by issuing an Object Upsert event.
+
+    Reference documentation for all the features of a derived data rule.
+
+  - [Derived Data 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Derived-Data-101)
+    
+     Register a simple Derived Data rule that looks for simple field values, calculates a new field value and then stores the new value on the object by issuing an Object Upsert event.
 
 
 ## Related Topics
