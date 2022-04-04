@@ -1,6 +1,9 @@
 A work queue consists of a list of potential issues that users can easily review, assign, and address. These issues are automatically identified and prioritized by the platform based on configuration by your organization administrator during onboarding, and can be updated as needed. 
 
 Resolutions are provided to guide users in bringing issues to closure. There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+
+For more information about how to use work queues as a general user, see the [Actionable workflows](https://www.ibm.com/docs/en/scis?topic=tower-work-queues#workqueues__actionable_workflows) topic in the IBM Documentation site.
+
  
 
 ## Creating custom actionable workflows
