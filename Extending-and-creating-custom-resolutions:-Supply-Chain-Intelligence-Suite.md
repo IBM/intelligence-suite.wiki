@@ -2,6 +2,9 @@ A work queue consists of a list of potential issues that users can easily review
 
 Resolutions are provided to guide users in bringing issues to closure. Sample work queues, resolutions, and actionable workflows are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
 
+For more information about how to use resolutions as a general user, see the [Resolutions](https://www.ibm.com/docs/en/scis?topic=tower-work-queues#workqueues__resolutions) topic in the IBM Documentation site.
+
+
 ## Creating custom resolutions
 Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. For more information about creating, updating, and deleting resolutions via API, see [IBM API Hub](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management#addAction). Note: Resolutions are also referred to as Action Definitions in the APIs.
 
