@@ -444,7 +444,7 @@ For more information on everything you can do with a derived data rule, see the 
 
 ## Related Topics
 
-   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/#extending-supply-chain-intelligence-suite)
+   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki#extending-the-intelligence-suite)
  
       Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
 
