@@ -19,7 +19,7 @@ The following tutorial guides you through the process of creating a new custom a
      The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
 #### Parent topics:  
- - [Extending the intelligence suite](https://github.com/IBM/intelligence-suite/wiki/#extending-supply-chain-intelligence-suite)
+ - [Extending the intelligence suite](https://github.com/IBM/intelligence-suite/wiki#extending-the-intelligence-suite)
 
       Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
 
