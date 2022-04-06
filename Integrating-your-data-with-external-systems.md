@@ -29,7 +29,7 @@ Below are various tutorials to help guide you in setting up export rules:
 
 ## Related Topics
 
-   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/#extending-supply-chain-intelligence-suite)
+   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki#extending-the-intelligence-suite)
 
 
 #### Parent topic:  
