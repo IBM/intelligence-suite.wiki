@@ -2,11 +2,11 @@
 
 ## Our solutions are as unique as your problems
 
-IBM Supply Chain Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
+IBM Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
 
 The cloud service ingests data from your supply chain and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your supply chain that reveals patterns and trends across multiple siloed data sources.
 
-_(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Supply Chain Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview).)_
+_(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview).)_
 
 --------
 ## Solution guide overview
@@ -16,7 +16,7 @@ This guide is for application developers and administrators looking to explore, 
 - Extending and customizing the suite to solve evolving client business needs
 - Exporting data from the suite
 - Exploring numerous sample solution extensions
-- Earning a badge certifying you as a Supply Chain Intelligence Suite application developer
+- Earning a badge certifying you as a Intelligence Suite application developer
 - Joining our community
 
 ## Getting started
@@ -27,7 +27,7 @@ This guide is for application developers and administrators looking to explore, 
 Bring data in from different siloed systems across your supply chain, into a centralized common framework.
 * #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
 
-   Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
 
      <details>
         <summary>view more ...</summary>
@@ -43,7 +43,7 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
   - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model)
 
-    The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
+    The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
   
 
@@ -57,7 +57,7 @@ Bring data in from different siloed systems across your supply chain, into a cen
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
 * #### [Extending and creating custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki)
 
-   Customize how and where data is displayed in IBM Supply Chain Intelligence Suite by managing dashboards and widgets. Dashboard and widget libraries can be leveraged in the platform and used on page layouts by calling REST APIs to suit your business needs.
+   Customize how and where data is displayed in IBM Intelligence Suite by managing dashboards and widgets. Dashboard and widget libraries can be leveraged in the platform and used on page layouts by calling REST APIs to suit your business needs.
 * #### [Extending and creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)
 
    Sample work queues, resolutions, **actionable workflows** and **Watson research assistant** skills are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
@@ -105,7 +105,7 @@ Learn about the art of the possible by exploring sample solutions.  Explore nume
 *  #### [Supply chain solutions](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)
 
 ## Training material and reference documentation
-* #### [Supply Chain Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
+* #### [Intelligence Suite Training](https://learn.ibm.com/course/view.php?id=10560)
  
   Earn a badge by completing the training.
 
@@ -113,5 +113,5 @@ Learn about the art of the possible by exploring sample solutions.  Explore nume
 * #### [API security documentation](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--platform-authentication-retrieve#get44848312)
 
 ## Getting involved
-* #### Join the [IBM Supply Chain community - Supply Chain Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
+* #### Join the [IBM Community - Intelligence Suite](https://community.ibm.com/community/user/supplychain/communities/community-home?CommunityKey=3bbd1e78-d1d0-4884-b4da-867a24f3bc81)
 * #### Requests access or demos (external) - Send a request to scisteam@ibm.com
