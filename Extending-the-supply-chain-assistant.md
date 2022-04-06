@@ -32,7 +32,7 @@ For details on how to extend the assistant, please view the [Adding skills to th
 
 ## Related Topics
 
-   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide:-Supply-Chain-Intelligence-Suite#extending-supply-chain-intelligence-suite)
+   - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki/Solution-Guide#extending-supply-chain-intelligence-suite)
 
 
 #### Parent topic:  
