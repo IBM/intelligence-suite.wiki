@@ -450,7 +450,7 @@ For more information on everything you can do with a derived data rule, see the 
 
    - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model)
 
-      The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
+      The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
    - [KPI rule language](https://github.com/IBM/intelligence-suite/wiki/KPI-Rule-Language)
 
