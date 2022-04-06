@@ -1,6 +1,6 @@
 Bring data in from different siloed systems across your supply chain. Once connected within our centralized common framework, you can then find insights never before possible.
 
-Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
 
 ## Loading and managing data
 
@@ -11,7 +11,7 @@ It is recommended that you use a flat file simple canonical CSV format for your 
 As an alternative to using CSV files, you can load your data by using JSON files.
 
 #### [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model)
-The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
+The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 
 
 #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes)
