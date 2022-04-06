@@ -1,5 +1,5 @@
-The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
-The Supply Chain Intelligence Suite data model contains the following top-level objects and their records. Each data object contains fields that fall under the following categories:
+The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
+The Intelligence Suite data model contains the following top-level objects and their records. Each data object contains fields that fall under the following categories:
 
 ## Basic types
 The data model is divided into two data warehouses: a data warehouse and an event warehouse. While there are data cross references across both warehouses, they are kept physically separated because objects and events have vastly different lifecycles, operations and query patterns. Thus there are two basic types of data represented in the data model: business objects and business events. There is also a metadata model, which includes types that act on or decorate the main data model. All processing of data inbound and outbound is predicated on operating on these three types. 
