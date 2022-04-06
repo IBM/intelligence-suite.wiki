@@ -23,7 +23,7 @@ This guide is for application developers and administrators looking to explore, 
 * #### [Adding users to your account and organizations](Account-and-organization-overview)
 * #### [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
-## Onboarding your data into Supply Chain Intelligence Suite
+## Onboarding your data into the Intelligence Suite
 Bring data in from different siloed systems across your supply chain, into a centralized common framework.
 * #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
 
@@ -53,7 +53,7 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
      </details>
 
-## Extending Supply Chain Intelligence Suite
+## Extending the Intelligence Suite
 Identify new problems that you need to solve, automate actions and recommendations and gain insight into your data through advanced analytics and rule processing
 * #### [Extending and creating custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki)
 
