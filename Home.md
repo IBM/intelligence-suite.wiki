@@ -25,29 +25,29 @@ This guide is for application developers and administrators looking to explore, 
 
 ## Onboarding your data into Supply Chain Intelligence Suite
 Bring data in from different siloed systems across your supply chain, into a centralized common framework.
-* #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data:-Supply-Chain-Intelligence-Suite)
+* #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
 
    Load and manage your IBM Supply Chain Intelligence Suite data by understanding the data model and how to upload your own data into the system.
 
      <details>
         <summary>view more ...</summary>
 
-  - [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files:-Supply-Chain-Intelligence-Suite)
+  - [Recommended: Loading data by using CSV files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-CSV-files)
 
      It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load.
 
 
-  - [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files:-Supply-Chain-Intelligence-Suite)
+  - [Loading data by using JSON files](https://github.com/IBM/intelligence-suite/wiki/Loading-data-by-using-JSON-files)
 
     As an alternative to using CSV files, you can load your data by using JSON files.
 
-  - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model:-Supply-Chain-Intelligence-Suite)
+  - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model)
 
     The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
   
 
-  - [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
+  - [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes)
 
     The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
@@ -58,27 +58,27 @@ Identify new problems that you need to solve, automate actions and recommendatio
 * #### [Extending and creating custom dashboards](https://github.com/IBM/intelligence-suite-user-interface/wiki)
 
    Customize how and where data is displayed in IBM Supply Chain Intelligence Suite by managing dashboards and widgets. Dashboard and widget libraries can be leveraged in the platform and used on page layouts by calling REST APIs to suit your business needs.
-* #### [Extending and creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues:-Supply-Chain-Intelligence-Suite)
+* #### [Extending and creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)
 
    Sample work queues, resolutions, **actionable workflows** and **Watson research assistant** skills are provided as starting points. You can extend and customize the samples or create new ones to pinpoint and address custom business needs. 
 
      <details>
         <summary>view more ...</summary>
 
-   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions)
      
       Sample resolutions are provided as starting points for you to customize and build upon. You can also create your own custom resolutions. 
 
-   - [Extending and creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows:-Supply-Chain-Intelligence-Suite)
+   - [Extending and creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows)
      
       Any resolution can also easily be converted to an actionable workflow using IBM Business Automation Workflow. Sample workflows are also available to help you get started. You can use these samples as is, or create your own custom workflows. 
 
-    - [Extending and creating a custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-a-custom-research-assistant-experience:-Supply-Chain-Intelligence-Suite)
+    - [Extending and creating a custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-a-custom-research-assistant-experience)
 
       The Watson Research Assistant is a resource that can help you resolve work items in your work queues. You can build your own dialog skills and have the assistant support your skills, so that the assistant can answer questions or requests that are specific to your business needs.
  </details>
 
-* #### [Extending the Supply Chain Assistant](https://github.com/IBM/intelligence-suite/wiki/Extending-the-supply-chain-assistant:-Supply-Chain-Intelligence-Suite)
+* #### [Extending the Supply Chain Assistant](https://github.com/IBM/intelligence-suite/wiki/Extending-the-supply-chain-assistant)
 
    Build your own dialog skills and have the assistant support your skills, so that the Supply Chain Assistant can answer questions or requests that are specific to your business needs throughout the entire suite.
 
@@ -87,7 +87,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
    Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
 
-* #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes:-Supply-Chain-Intelligence-Suite)
+* #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes)
 
     The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
@@ -96,7 +96,7 @@ Identify new problems that you need to solve, automate actions and recommendatio
 
 ## Exporting data to external systems
 
-* #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems:-Supply-Chain-Intelligence-Suite)
+* #### [Integrating your data with external systems](https://github.com/IBM/intelligence-suite/wiki/Integrating-your-data-with-external-systems)
    
    Data within the suite can be easily exported to the [IBM Cloud](https://cloud.ibm.com/) with custom rules.  This data can then be easily integrated with external systems.
 
