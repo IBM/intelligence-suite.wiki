@@ -9,7 +9,7 @@ Sample work queues are provided as starting points for you to customize and buil
 
 ---------
 
-<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your work queues, you'll also soon be able to build and customize them directly in the Supply Chain Intelligence Suite.
+<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your work queues, you'll also soon be able to build and customize them directly in the Intelligence Suite.
 
 <img width="983" alt="image" src="https://user-images.githubusercontent.com/101208896/160241427-f83e4490-e91e-4ee7-be7d-6052731004ff.png">
 
@@ -20,7 +20,7 @@ Sample work queues are provided as starting points for you to customize and buil
 
    - [Extending and creating custom actionable workflows](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-actionable-workflows)
 
-     There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Supply Chain Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
+     There are two types of resolutions: best practice recommendations and actionable workflows. Both resolution types contain information about each step that is required to complete a resolution, but actionable workflows allow you and other users in your organization to take action directly within the Intelligence Suite. Sample best practice resolutions are provided as starting points. You can extend and customize the samples or create new resolutions to address custom business needs. 
 
    - [Extending and creating a custom research assistant experience](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-a-custom-research-assistant-experience)
 
