@@ -1,18 +1,18 @@
-Developers load the supply chain data so that IBM Supply Chain Intelligence Suite can get up and running and display the relevant data on each dashboard. It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can used to efficiently set up demo data, daily data integration, and automated data loads for production data.
+Developers load the supply chain data so that IBM Intelligence Suite can get up and running and display the relevant data on each dashboard. It is recommended that you use a flat file simple canonical CSV format for your data loads, so that your data is easy to build, consume, and initially load. CSV files are the recommended method because they can used to efficiently set up demo data, daily data integration, and automated data loads for production data.
 
 ## About this task
-During this task, you will put together your ingest data as CSV files and upload it to IBM Cloud Object Storage. Then, Supply Chain Intelligence Suite will read, process, and transform your data for use in control tower dashboards, work queues, and other supply chain applications.
+During this task, you will put together your ingest data as CSV files and upload it to IBM Cloud Object Storage. Then, the Intelligence Suite will read, process, and transform your data for use in control tower dashboards, work queues, and other supply chain applications.
 
 This process involves the following high-level flow:
 1. Review the data model and create your CSV files. Samples are provided for you to ensure that your data is well-formed.
 1. Provision your IBM Cloud Object Storage bucket. Your account information is used when creating your data import rule.
-1. Create and upload your IBM Cloud Object Storage credentials. Your credentials are used for communication between IBM Cloud Object Storage and IBM Supply Chain Intelligence Suite.
-1. Create your data import rule for your CSV files. The data import rule registers your IBM Cloud Object Storage details so that Supply Chain Intelligence Suite can monitor your storage bucket for changes. After the data import rule is created, you do not have to repeat this step unless your IBM Cloud Object Storage details change.
-1. Upload your CSV files to IBM Cloud Object Storage. Supply Chain Intelligence Suite monitors your storage bucket and processes the changes when you upload new data. This process transforms your CSV files into data that the system understands. That is, by creating well-formed upsert events that are structured with the relevant object types, events, your data, and any other expected values.
-1. Verify your changes in Supply Chain Intelligence Suite. After a brief period, go to Data explorer and browse through your data to find the most relevant data objects that match your upload.
+1. Create and upload your IBM Cloud Object Storage credentials. Your credentials are used for communication between IBM Cloud Object Storage and IBM Intelligence Suite.
+1. Create your data import rule for your CSV files. The data import rule registers your IBM Cloud Object Storage details so that the Intelligence Suite can monitor your storage bucket for changes. After the data import rule is created, you do not have to repeat this step unless your IBM Cloud Object Storage details change.
+1. Upload your CSV files to IBM Cloud Object Storage. Intelligence Suite monitors your storage bucket and processes the changes when you upload new data. This process transforms your CSV files into data that the system understands. That is, by creating well-formed upsert events that are structured with the relevant object types, events, your data, and any other expected values.
+1. Verify your changes in the Intelligence Suite. After a brief period, go to Data explorer and browse through your data to find the most relevant data objects that match your upload.
 
 ## Review the data model and create your CSV files
-1. Review the [Data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using Supply Chain Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
+1. Review the [Data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using the Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
 2. Put together your ingest data. In this task, CSV files are used, which are then transformed into data that the system understands by using automated processes.
 
 Download the sample CSV files for reference to ensure that your data is well-formed:
@@ -58,7 +58,7 @@ Your account information is used when creating your data import rule.
 For more information about IBM Cloud Object Storage general usage, see [Getting started with IBM Cloud Object Storage](https://cloud.ibm.com/docs/cloud-object-storage?topic=cloud-object-storage-getting-started-cloud-object-storage).
 
 ## Create and upload your IBM Cloud Object Storage credentials
-Your credentials are used for communication between IBM Cloud Object Storage and IBM Supply Chain Intelligence Suite.
+Your credentials are used for communication between IBM Cloud Object Storage and IBM Intelligence Suite.
 
 Create your IBM Cloud Object Storage credentials:
 1. Log in to your [IBM Cloud](https://cloud.ibm.com/) account.
@@ -81,7 +81,7 @@ Content-Type | application/json
 Body | `{  "value":"{{APIkey}}"}`
 
 ## Create your data import rule for your CSV files
-The data import rule registers your IBM Cloud Object Storage details so that Supply Chain Intelligence Suite can monitor your storage bucket for changes. After the data import rule is created, you do not have to repeat this step unless your IBM Cloud Object Storage details change.
+The data import rule registers your IBM Cloud Object Storage details so that the Intelligence Suite can monitor your storage bucket for changes. After the data import rule is created, you do not have to repeat this step unless your IBM Cloud Object Storage details change.
 1. Using an HTTP tool such as [Postman](https://www.ibm.com/links?url=https%3A%2F%2Flearning.getpostman.com%2Fdocs%2Fpostman%2Flaunching_postman%2Finstallation_and_updates%2F), make the following API call:
 
 Table 3. API call
@@ -130,7 +130,7 @@ Ensure that you enter all the details required in the body's comments, such as t
 
 
 ## Upload your CSV files to IBM Cloud Object Storage
-Supply Chain Intelligence Suite monitors your storage bucket and processes the changes when you upload new data. This process transforms your CSV files into data that the system understands. That is, by creating well-formed upsert events that are structured with the relevant business objects, events, your data, and any other expected values.
+The Intelligence Suite monitors your storage bucket and processes the changes when you upload new data. This process transforms your CSV files into data that the system understands. That is, by creating well-formed upsert events that are structured with the relevant business objects, events, your data, and any other expected values.
 1. Log in to your [IBM Cloud](https://cloud.ibm.com/) account.
 1. Expand the left menu and click **Resource list**.
 1. From the resource list, expand **Storage** and click your IBM Cloud Object Storage name.
@@ -149,9 +149,9 @@ objectType | _ObjectTypeName_
 Where the _ObjectTypeName_ is the name of the high-level object in the data model, without using spaces or plural forms. For example, Inventory or DemandPlan.
 
 1. Click **Upload**.
-The file will be uploaded to IBM Cloud Object Storage and appear under the **Buckets > Objects** view, so that you can confirm that the upload was successful. Then, the CSV files will be processed, transformed, and reflected in Supply Chain Intelligence Suite.
+The file will be uploaded to IBM Cloud Object Storage and appear under the **Buckets > Objects** view, so that you can confirm that the upload was successful. Then, the CSV files will be processed, transformed, and reflected in the Intelligence Suite.
 
-## Verify your changes in Supply Chain Intelligence Suite
+## Verify your changes in the Intelligence Suite
 
 After a brief period, verify that your data has made its way into the system. Go to **Data explorer** and browse through your data to find the most relevant data objects that match your upload.
 
@@ -163,7 +163,7 @@ After a brief period, verify that your data has made its way into the system. Go
 
    - [Exploring the data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model)
 
-      The data model demonstrates the relationships between the data objects used by Supply Chain Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
+      The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 
   - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-101)
 
