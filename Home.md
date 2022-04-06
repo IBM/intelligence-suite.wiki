@@ -16,7 +16,7 @@ This guide is for application developers and administrators looking to explore, 
 - Extending and customizing the suite to solve evolving client business needs
 - Exporting data from the suite
 - Exploring numerous sample solution extensions
-- Earning a badge certifying you as a Intelligence Suite application developer
+- Earning a badge certifying you as an Intelligence Suite application developer
 - Joining our community
 
 ## Getting started
