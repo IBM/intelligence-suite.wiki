@@ -17,7 +17,7 @@ The work queue library contains a list of all your organization's work queues.  
    _Diagram 1: Listing your organization's work queues_
    <img width="1494" alt="image" src="https://user-images.githubusercontent.com/101208896/162286262-bb19c657-dcca-4f86-a890-0315b29179a9.png">
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/_edit#customizing-existing-work-queues)
+   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#customizing-existing-work-queues)
 
 ## Customizing existing work queues
 
