@@ -68,7 +68,7 @@ To get started, click **New work queue** from the work queue library.
 
 1. Determine how the items in the work queue will be populated, either by:
   * Specifying criteria for IBM Intelligence Suite to process. Or,
-  * Using an external source and uploading the items by using an API.
+  * Using an external source and uploading the items by [using an API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#addWorkItem).
 
       _Diagram 9: How do you want to populate items in the queue_
       <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162287363-a7d7df44-cdc7-4427-98c6-f5987e3b169f.png">
