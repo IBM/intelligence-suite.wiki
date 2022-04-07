@@ -69,7 +69,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
 
 
 #### Configuring the criteria:
-
+roe
 1. Determine how the items in the work queue will be populated, either by:
   * Specifying criteria for IBM Intelligence Suite to process. Or,
   * Using an external source and uploading the items by [using an API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#addWorkItem).
@@ -90,8 +90,9 @@ To create a work queue, you must define the work queue, configure its criteria, 
    _NOTE: database views are used when you find that the criteria you specified is complex and you find you want to optimize the corresponding query run by the Intelligence Suite when your users access your work queues lists of items.  This is an advanced topic and the default graph view will suffice for most situations.  Should you find the need to optimized the query, this setting can help you select a database view that is tailored to your needs._
 
 4. If you chose to have IBM Supply Chain Intelligence Suite identify work items, specify criteria either by:
-  * Using the **Criteria editor** tab, which is a tool that lets you add criteria based on your intended fields and values. Or,
-  * Using the **Criteria source** tab, which is a source view that lets you add expressions that are not supported by the criteria editor.
+
+  * Using the **Criteria editor** tab, which is an easy to use tool that lets you build your criteria by entering conditions that are based on the fields available for each type of Business Object. Or,
+  * Using the **Criteria source** tab, which is an advanced source view that lets you fine-tune and define your criteria by using operators and expressions that are not available to the criteria editor.
 
       _Diagram 12: Input your criteria_
       <img width="1501" alt="image" src="https://user-images.githubusercontent.com/101208896/162287616-20ac03ce-594a-49b6-acc1-617bbe1841d4.png">
