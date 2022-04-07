@@ -41,7 +41,7 @@ To get started, click **New work queue** from the work queue library.
    _Diagram 4:  Give your new work queue a name_
    <img width="1488" alt="image" src="https://user-images.githubusercontent.com/101208896/162286907-a6421dea-f3f1-4d67-972d-670ef279ce25.png">
 
-* Review the logical name for reference. The logical name of the work queue uniquely identifies it in the system. This value is automatically generated based on the text that you enter in the name field.
+* Review the logical name for reference. The logical name of the work queue uniquely identifies it in the system. This value is automatically generated based on the text that you enter in the name field, but you can change the logical name up until you save the work queue for the first time. The logical name must be a unique name.  It is used as a way to consistently identify your work queue.
 
    _Diagram 5: Give your work queue a logical name_
    <img width="1493" alt="image" src="https://user-images.githubusercontent.com/101208896/162287082-1c26bca2-78c2-4fd0-8a1a-3f964a5d5592.png">
