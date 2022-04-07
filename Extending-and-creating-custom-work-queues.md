@@ -121,6 +121,8 @@ Select the columns that will be visible in the work queue table and position the
    _Diagram 16: Save your queue_
    <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162288022-66d0060f-c320-4c77-8b4b-37e47808fe53.png">
 
+You work is now ready to be activated.  Once activated you can go to the **Work Queues** section of the Intelligence Suite and test your work as a general user would use it.
+
 
 ## Related Topics
    - [Extending and creating custom resolutions](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions)
