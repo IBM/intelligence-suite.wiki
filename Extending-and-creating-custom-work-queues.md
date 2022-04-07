@@ -46,7 +46,7 @@ To get started, click **New work queue** from the work queue library.
    _Diagram 5: Give your work queue a logical name_
    <img width="1493" alt="image" src="https://user-images.githubusercontent.com/101208896/162287082-1c26bca2-78c2-4fd0-8a1a-3f964a5d5592.png">
 
-* Enter a description for the work queue to help supply chain analysts understand the issue that it is addressing. This text displays next to the work queue name in the work queue library.
+* Enter a description for the work queue to help your users understand the issue that it is addressing. This text displays next to the work queue name in the work queue list and starred queues list for your general users.
 
    _Diagram 6: Describe your work queue to your users_
    <img width="1496" alt="image" src="https://user-images.githubusercontent.com/101208896/162287138-92e0b92a-0945-45d0-85f2-946432b455ce.png">
