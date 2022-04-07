@@ -26,6 +26,7 @@ Click the name of an existing work queue to view its contents.  If your organiza
    _Diagram 2: Customizing or viewing existing work queues_
    <img width="1493" alt="image" src="https://user-images.githubusercontent.com/101208896/162286576-4a95ca20-2bc6-41ba-bb53-b5837cb6996d.png">
 
+   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#creating-work-queues)
 
 ## Creating work queues
 
