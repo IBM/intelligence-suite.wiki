@@ -112,6 +112,14 @@ Select the columns that will be visible in the work queue table and position the
    _Diagram 14: Select resolution options_
    <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162287869-6f10b675-169c-4711-a127-f7f15d540ec9.png">
 
+   Once resolutions are selected they can also easily be reordered.
+
+   <img width="1112" alt="image" src="https://user-images.githubusercontent.com/101208896/162330482-6adedef2-1aff-44a7-9fc5-a8af438da8c5.png">
+
+   Drag the <img width="24" alt="image" src="https://user-images.githubusercontent.com/101208896/162330534-e9c10472-4461-470c-ab76-1b9e2a32485f.png"> icon to change the order.
+
+
+
 2. Define the work item title by selecting which elements will compose the title of the work item on the resolution page. For example, a selection of product ID and location ID would result in a title of Resolutions for ProductID - LocationID.
   
    _Diagram 15: Define the work item title_
