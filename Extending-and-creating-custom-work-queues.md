@@ -69,7 +69,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
 
 
 #### Configuring the criteria:
-roe
+
 1. Determine how the items in the work queue will be populated, either by:
   * Specifying criteria for IBM Intelligence Suite to process. Or,
   * Using an external source and uploading the items by [using an API](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-management/#addWorkItem).
