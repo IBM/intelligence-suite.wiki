@@ -17,7 +17,7 @@ The work queue library contains a list of all your organization's work queues.  
    _Diagram 1: Listing your organization's work queues_
    <img width="1494" alt="image" src="https://user-images.githubusercontent.com/101208896/162286262-bb19c657-dcca-4f86-a890-0315b29179a9.png">
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#customizing-existing-work-queues)
+   [> Next step (customizing existing work queues)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#customizing-existing-work-queues)
 
 ## Customizing existing work queues
 
@@ -26,7 +26,7 @@ Click the name of an existing work queue to view its contents.  If your organiza
    _Diagram 2: Customizing or viewing existing work queues_
    <img width="1493" alt="image" src="https://user-images.githubusercontent.com/101208896/162286576-4a95ca20-2bc6-41ba-bb53-b5837cb6996d.png">
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#creating-work-queues)
+   [> Next step (creating new work queues)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#creating-work-queues)
 
 ## Creating work queues
 
@@ -37,7 +37,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
    _Diagram 3: Creating a new work queue_
    <img width="1498" alt="image" src="https://user-images.githubusercontent.com/101208896/162286680-0ec43730-0c42-4e73-b5ef-8e728b055e95.png">
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#defining-a-work-queue)
+   [> Next step (defining the queue)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#defining-a-work-queue)
 
 #### Defining a work queue:
 
@@ -68,7 +68,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
    _Diagram 8: Activate your work queue_
    <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162287265-8b51103a-d96b-452a-8859-174b89ff8b3a.png">
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#configuring-the-criteria)
+   [> Next step (configuring the criteria)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#configuring-the-criteria)
 
 
 #### Configuring the criteria:
@@ -100,6 +100,8 @@ To create a work queue, you must define the work queue, configure its criteria, 
       _Diagram 12: Input your criteria_
       <img width="1501" alt="image" src="https://user-images.githubusercontent.com/101208896/162287616-20ac03ce-594a-49b6-acc1-617bbe1841d4.png">
 
+[> Next step (previewing the queue)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#previewing-the-work-queue:)
+
 #### Previewing the work queue:
 Select the columns that will be visible in the work queue table and position them in the order that you want them to appear.
 
@@ -107,7 +109,7 @@ Select the columns that will be visible in the work queue table and position the
    <img width="1501" alt="image" src="https://user-images.githubusercontent.com/101208896/162287727-5aabf3db-a3fe-41f0-a310-c2d3809508cb.png">
 
 
-   [> Next step](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#configuring-the-resolution-page)
+   [> Next step (configuring the resolution page)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#configuring-the-resolution-page)
 
 #### Configuring the resolution page:
 
