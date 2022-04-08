@@ -100,7 +100,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
       _Diagram 12: Input your criteria_
       <img width="1501" alt="image" src="https://user-images.githubusercontent.com/101208896/162287616-20ac03ce-594a-49b6-acc1-617bbe1841d4.png">
 
-[> Next step (previewing the queue)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#previewing-the-work-queue:)
+[> Next step (previewing the queue)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues/#previewing-the-work-queue)
 
 #### Previewing the work queue:
 Select the columns that will be visible in the work queue table and position them in the order that you want them to appear.
