@@ -15,7 +15,8 @@ Sample resolutions are provided as starting points for you to customize and buil
 The resolution library contains a list of all your organization's resolutions. Resolutions with an **Active** status are visible to all members of your organization. Resolutions with a status of **Incomplete** or **Inactive** are only visible to organization administrators within the library.
 
    _Diagram 1: Listing your organization's resolutions_
-   <img width="1506" alt="image" src="https://user-images.githubusercontent.com/101208896/162342282-3c6b60e5-8be8-44a7-807c-5d44e35f6a38.png">
+   <img width="1499" alt="image" src="https://user-images.githubusercontent.com/101208896/162343192-261a95b4-33e3-41cd-adf1-5ae856b6133c.png">
+
 
 
    [> Next step (customizing existing resolutions)](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions/#customizing-existing-resolutions)
