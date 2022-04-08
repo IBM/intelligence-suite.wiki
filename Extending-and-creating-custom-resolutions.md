@@ -50,7 +50,7 @@ To get started, click **New resolution** from the resolution library.
 
    <img width="1496" alt="image" src="https://user-images.githubusercontent.com/101208896/162342452-3748c97f-a73d-4c04-9ebe-76a497f151d0.png">
 
-* Review the logical name for reference. The logical name of the resolution uniquely identifies it in the system. This value is automatically generated based on the text that you enter in the name field.  You can change the logical name up until you save it for the first time.
+* Review the logical name for reference. The logical name of the resolution uniquely identifies it in the system. This value is automatically generated based on the text that you enter in the name field.  You can change the logical name up until you save it for the first time. The logical name must be unique.
 
    _Diagram 5: Give your resolution a logical name_
    <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162342502-d97fddcc-022f-40c6-8909-01c304da014a.png">
