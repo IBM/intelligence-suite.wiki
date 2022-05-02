@@ -51,6 +51,10 @@ Bring data in from different siloed systems across your supply chain, into a cen
 
     The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
+  - [Deleting data using bulk delete jobs](https://github.com/IBM/intelligence-suite/wiki/Deleting-data-using-bulk-delete-jobs)
+
+    From time to time you may find the need to purge portions of your data from your organization.
+
      </details>
 
 ## Extending the Intelligence Suite
