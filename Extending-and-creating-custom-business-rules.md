@@ -226,6 +226,336 @@ Derived Data rules have three attributes:
 Derived Data rules support many complex operators such as **geo spatial correlation**, mathematical operators and **complex aggregations** such as `count`, `sum` and `standard deviation`.
 
 <details>
+    <summary>view the basic example derived data rule from tutorial 101 ...</summary>
+    <pre><code> 
+ {
+      "instructions": {
+          "ifEvent": {
+              "AND": [
+                  {
+                      "EQUALS": [
+                          {
+                              "SELECT": "eventCode",
+                              "TYPE": "STRING"
+                          },
+                          {
+                              "VALUE": "objectUpsertEvent",
+                              "TYPE": "STRING"
+                          }
+                      ]
+                  },
+                  {
+                      "EQUALS": [
+                          {
+                              "SELECT": "objectType",
+                              "TYPE": "STRING"
+                          },
+                          {
+                              "VALUE": "Shipment",
+                              "TYPE": "STRING"
+                          }
+                      ]
+                  },
+                  {
+                      "EXISTS": [
+                          {
+                              "SELECT": "eventDetails.businessObject.actualTimeOfArrival",
+                              "type": "STRING"
+                          }
+                      ]
+                  },
+                  {
+                    "EXISTS":[
+                        {
+                            "SELECT":"eventDetails.businessObject.requestedTimeOfArrival",
+                            "type":"STRING"
+                        }
+                    ]
+                  }
+              ]
+          },
+          "sendObjectUpsertEvents": {
+              "objects": {
+                  "id": {
+                      "SELECT": "eventDetails.businessObject.id"
+                  },
+                  "type": {
+                      "SELECT": "eventDetails.businessObject.type"
+                  }
+              },
+              "map": [
+                  {
+                      "sequence": 1,
+                      "output": {
+                          "resultFieldPath": "status",
+                          "resultType": "STRING"
+                      },
+                      "if": {
+                          "GREATER_THAN": [
+                              {
+                                  "SELECT": "eventDetails.businessObject.actualTimeOfArrival",
+                                  "type": "STRING"
+                              },
+                              {
+                                  "SELECT": "eventDetails.businessObject.requestedTimeOfArrival",
+                                  "type": "STRING"
+                              }
+                          ]
+                      },
+                      "expression": {
+                          "VALUE": "SHIPPED_LATE"
+                      },
+                      "breakOnMatch": true
+                  }
+              ]
+          }
+      }
+  }
+    </code></pre>
+</details>
+
+ <details>
+    <summary>view an example derived data rule that uses an aggregate query of sub objects to compute an overall status...</summary>
+    <pre><code> 
+  {
+      "instructions": {
+          "ifEvent": {
+              "AND": [
+                  {
+                      "EQUALS": [
+                          {
+                              "SELECT": "eventCode",
+                              "type": "STRING"
+                          },
+                          {
+                              "VALUE": "objectUpsertedEvent",
+                              "type": "STRING"
+                          }
+                      ]
+                  },
+                  {
+                      "EQUALS": [
+                          {
+                              "SELECT": "objectType",
+                              "type": "STRING"
+                          },
+                          {
+                              "VALUE": "Order",
+                              "type": "STRING"
+                          }
+                      ]
+                  },
+                  {
+                      "EXISTS": [
+                          {
+                              "SELECT": "eventDetails.changedFieldPaths.orderLines.shipmentStatus",
+                              "type": "STRING"
+                          }
+                      ]
+                  }
+              ]
+          },
+          "sendObjectUpsertEvents": {
+              "objects": {
+                  "id": {
+                      "SELECT": "eventDetails.businessObject.id"
+                  },
+                  "type": {
+                      "SELECT": "eventDetails.businessObject.type"
+                  }
+              },
+              "map": [
+                  {
+                      "sequence": 1,
+                      "expression": {
+                          "QUERY": {
+                              "dimension": "orderLines.shipmentStatus",
+                              "hint": "orderflow",
+                              "reduce": {
+                                  "expression": {
+                                      "fieldPath": "orderLines.type",
+                                      "operator": "COUNT"
+                                  },
+                                  "output_local": {
+                                      "resultAlias": "lineCountsByShipmentStatus"
+                                  }
+                              },
+                              "output_local": {
+                                  "fields": [
+                                      "totalLineCount"
+                                  ],
+                                  "resultAlias": "current_order"
+                              }
+                          }
+                      }
+                  },
+                  {
+                      "sequence": 2,
+                      "output": {
+                          "resultFieldPath": "shipmentStatus",
+                          "resultType": "string"
+                      },
+                      "if": {
+                          "OR": [
+                              {
+                                  "GREATER_EQUALS": [
+                                      {
+                                          "ADD": [
+                                              {
+                                                  "SELECT_LOCAL": "lineCountsByShipmentStatus.OVER_SHIPPED",
+                                                  "TYPE": "INT"
+                                              },
+                                              {
+                                                  "SELECT_LOCAL": "lineCountsByShipmentStatus.FULLY_SHIPPED",
+                                                  "TYPE": "INT"
+                                              }
+                                          ]
+                                      },
+                                      {
+                                          "SELECT_LOCAL": "current_order.totalLineCount",
+                                          "TYPE": "INT"
+                                      }
+                                  ]
+                              },
+                              {
+                                  "GREATER_EQUALS": [
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.OVER_SHIPPED",
+                                          "TYPE": "INT"
+                                      },
+                                      {
+                                          "SELECT_LOCAL": "current_order.totalLineCount",
+                                          "TYPE": "INT"
+                                      }
+                                  ]
+                              }
+                          ]
+                      },
+                      "expression": {
+                          "VALUE": "OVER_SHIPPED",
+                          "TYPE": "STRING"
+                      }
+                  },
+                  {
+                      "sequence": 3,
+                      "output": {
+                          "resultFieldPath": "shipmentStatus",
+                          "resultType": "string"
+                      },
+                      "if": {
+                          "GREATER_EQUALS": [
+                              {
+                                  "SELECT_LOCAL": "lineCountsByShipmentStatus.FULLY_SHIPPED",
+                                  "TYPE": "INT"
+                              },
+                              {
+                                  "SELECT_LOCAL": "current_order.totalLineCount",
+                                  "TYPE": "INT"
+                              }
+                          ]
+                      },
+                      "expression": {
+                          "VALUE": "FULLY_SHIPPED",
+                          "TYPE": "STRING"
+                      },
+                      "breakOnMatch": true
+                  },
+                  {
+                      "sequence": 4,
+                      "output": {
+                          "resultFieldPath": "shipmentStatus",
+                          "resultType": "string"
+                      },
+                      "if": {
+                          "LESS_THAN": [
+                              {
+                                  "ADD": [
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.OVER_SHIPPED",
+                                          "TYPE": "INT"
+                                      },
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.FULLY_SHIPPED",
+                                          "TYPE": "INT"
+                                      }
+                                  ]
+                              },
+                              {
+                                  "SELECT_LOCAL": "current_order.totalLineCount",
+                                  "TYPE": "INT"
+                              }
+                          ]
+                      },
+                      "expression": {
+                          "VALUE": "PARTIALLY_SHIPPED",
+                          "TYPE": "STRING"
+                      }
+                  },
+                  {
+                      "sequence": 5,
+                      "output": {
+                          "resultFieldPath": "shipmentStatus",
+                          "resultType": "string"
+                      },
+                      "if": {
+                          "AND": [
+                              {
+                                  "EQUALS": [
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.FULLY_SHIPPED",
+                                          "type": "int"
+                                      },
+                                      {
+                                          "VALUE": 0,
+                                          "type": "int"
+                                      }
+                                  ]
+                              },
+                              {
+                                  "EQUALS": [
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.PARTIALLY_SHIPPED",
+                                          "type": "int"
+                                      },
+                                      {
+                                          "VALUE": 0,
+                                          "type": "int"
+                                      }
+                                  ]
+                              },
+                              {
+                                  "EQUALS": [
+                                      {
+                                          "SELECT_LOCAL": "lineCountsByShipmentStatus.OVER_SHIPPED",
+                                          "type": "int"
+                                      },
+                                      {
+                                          "VALUE": 0,
+                                          "type": "int"
+                                      }
+                                  ]
+                              }
+                          ]
+                      },
+                      "expression": {
+                          "VALUE": "NOT_SHIPPED",
+                          "TYPE": "STRING"
+                      },
+                      "breakOnMatch": true
+                  }
+              ]
+          }
+      },
+      "name": "shipmentStatus_order_20200413",
+      "ruleType": "derived"
+  }
+  </code></pre>
+  </details>
+
+
+
+
+<details>
   <summary>view an example geo spatial correlation derived data rule...</summary>
 
 <pre><code>
