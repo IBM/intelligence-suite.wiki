@@ -8,7 +8,7 @@ Sample resolutions are provided as starting points for you to customize and buil
 
 ---------
 
-<img width="53" alt="image" src="https://user-images.githubusercontent.com/101208896/157319704-af1925cb-38ff-41ef-8783-e29b08aaf915.png"> In addition to using the developer APIs to create and maintain your resolutions, you'll also soon be able to build and customize them directly in the Intelligence Suite.
+In addition to using the developer APIs to create and maintain your resolutions, you'll also soon be able to build and customize them directly in the Intelligence Suite.
 
 ## Resolution Library
 
