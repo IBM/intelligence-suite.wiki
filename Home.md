@@ -46,7 +46,6 @@ Bring data in from different siloed systems across your supply chain, into a cen
     The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load are used to populate the Control Tower dashboards and details pages.
 
   
-
   - [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes)
 
     The business object data model can also be extended to support custom attributes specific to your organization's needs.
