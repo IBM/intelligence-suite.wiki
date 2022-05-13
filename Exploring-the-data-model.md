@@ -86,7 +86,7 @@ An Error Event points to Error Event Details, which is actually an interface tha
 
       Sample rules are provided as starting points. You can extend and customize the samples or create new data processing rules to pinpoint and address custom business needs.
 
-   - [Inspecting the graphql schema Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-GraphQL-Introspection)
+   - [Inspecting the graphql schema Tutorial](https://github.com/IBM/intelligence-suite/wiki/Tutorial-GraphQL-Introspection)
 
       A step by step tutorial that will show you how to inspect the schema both through the UI and through APIs.
 
