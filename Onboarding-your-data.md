@@ -17,6 +17,9 @@ The data model demonstrates the relationships between the data objects used by t
 #### [Extending the data model and creating custom attributes](https://github.com/IBM/intelligence-suite/wiki/Extending-the-data-model-and-creating-custom-attributes)
 The business object data model can also be extended to support custom attributes specific to your organization's needs.
 
+#### [Querying data in your organization](https://github.com/IBM/intelligence-suite/wiki/Querying-data-in-your-organization)
+Data is foundational to everything you do within the Intelligence Suite. The data you import into your organization can be inspected using graphql queries. 
+
 #### [Deleting data using bulk delete jobs](https://github.com/IBM/intelligence-suite/wiki/Deleting-data-using-bulk-delete-jobs)
 From time to time you may find the need to purge portions of your data from your organization.
 
