@@ -183,5 +183,10 @@ The file can be downloaded from COS.
   `{"message":"rule {{YOUR RULE ID HERE}} does not exist"}`
 
 ## Related topics
- - [Solution guide](https://github.com/IBM/intelligence-suite/wiki)
-   An implementation guide for application developers and administrators
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
+
+
