@@ -10,7 +10,7 @@ In this exercise, you will learn to query for Error Events to help debug a probl
 ## What you will learn
 At the end of this tutorial, you will have learned how to:
 * Create a KPI rule that reproduces a runtime error.
-* How to [query](https://github.com/IBM/intelligence-suite/wiki/Querying-data-in-your-organization) for [error events](Data-Model#business-rule-events) issued by your KPI rule.
+* How to [query](https://github.com/IBM/intelligence-suite/wiki/Querying-data-in-your-organization) for [error events](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model#understanding-the-error-events-data-model) issued by your KPI rule.
 * How to refine your query by adding filters to narrow the set of results.
 
 ## Pre-reqs
