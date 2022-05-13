@@ -14,7 +14,7 @@ At the end of this tutorial, you will have learned how to:
 * How to refine your query by adding filters to narrow the set of results.
 
 ## Pre-reqs
-* Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorizationn) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from Intelligence Suite APIs.**
+* Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from Intelligence Suite APIs.**
 * Complete [Tutorial KPI 101](Tutorial-KPI-101) so that you are familiar with the basics of how to create a KPI rule.  You will need to create a new rule here. The instructions below for creating the rule are abbreviated and assume you are familiar with the process.
 
 ## Steps
