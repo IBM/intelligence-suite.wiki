@@ -11,7 +11,7 @@ At the end of this tutorial, you will have learned:
 1. If you are new to GraphQL, please complete the [graphql.com tutorials](https://www.graphql.com/tutorials/) until you feel comfortable with GraphQL api basics.
 _(Some of these apis will likely have public apis at a later date)_
 3. For more information on how to send an [Business Object Event](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model#understanding-the-business-object-events-data-model) to the Intelligence Suite's GraphQL [data API](https://api.ibm.com/infohub/run/graph/na) refer [Tutorial-Ingest-102](Tutorial-Ingest-102)
-5. Read through how to add [JWT-Authentication](JWT-Authentication) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
+5. Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
 
 ## Steps
 1. Complete all pre-reqs.
