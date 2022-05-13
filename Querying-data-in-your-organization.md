@@ -1,7 +1,7 @@
 Data is foundational to everything you do within the Intelligence Suite.  The data you import into your organization can be inspected using graphql queries.  You can run queries manually, automate your queries or even run queries through automated rules. These queries come with demanding latency and throughput requirements which make execution on large data-sets a difficult problem to solve efficiently and cost effectively. The Intelligence Suite is designed to make all these problems easy for you.
 
 # GraphQL Queries
-Querying Intelligence Suite data uses [GraphQL](https://www.graphql.com/tutorials/) query instructions. The format of the query instruction includes the query type, input parameters enclosed in parentheses, followed by the output format for the returned object enclosed in curly brackets. The query type indicates what type of data is being queried (business events or business objects) and thus what data warehouse is being targeted (event warehouse or object warehouse). The [input parameters](#Query-Input-Parameters) indicate WHAT is being queried and the [output format](#Query-Output-Format) indicates HOW the resulting object should be displayed.
+Querying Intelligence Suite data uses [GraphQL](https://graphql.org/learn/) query instructions. The format of the query instruction includes the query type, input parameters enclosed in parentheses, followed by the output format for the returned object enclosed in curly brackets. The query type indicates what type of data is being queried (business events or business objects) and thus what data warehouse is being targeted (event warehouse or object warehouse). The [input parameters](#Query-Input-Parameters) indicate WHAT is being queried and the [output format](#Query-Output-Format) indicates HOW the resulting object should be displayed.
 
 
 ![Query format](https://user-images.githubusercontent.com/101208896/168272794-3cbca0b1-c320-4db6-b8ce-d09f95114f1e.png)
@@ -9,11 +9,11 @@ Querying Intelligence Suite data uses [GraphQL](https://www.graphql.com/tutorial
 
 Currently there are four main types of queries that are possible, grouped by data warehouse:
 * **Event Warehouse**
-  * [errorEvents](#errorEvents) - returns a list of error events based on error event details, which specifies the type of error to query: ingestion or processing. Returns an [ErrorEventsCursor](#ErrorEventsCursor).
-  * [businessObjectEvents](#businessObjectEvents) - returns a list of business object events based on detail input from events affecting business objects. Returns a [BusinessEventsCursor](#BusinessEventsCursor).
+  * [errorEvents](#errorEvents) - returns a list of error events based on error event details, which specifies the type of error to query: ingestion or processing. Returns an [ErrorEventsCursor](#Cursors).
+  * [businessObjectEvents](#businessObjectEvents) - returns a list of business object events based on detail input from events affecting business objects. Returns a [BusinessEventsCursor](#Cursors).
   * [businessRuleEvents](#businessRuleEvents) - returns a list of business rule events based on detail input from events stemming from the firing of a rule. Returns a [BusinessRulesCursor](#BusinessRulesCursor).
 * **Object Warehouse**
-  * [businessObjects](#businessObjects) - returns a list of business objects based on business object identification information as well as the name of a serialized view which is used behind the scenes to perform the query. Returns a [BusinessObjectsCursor](#BusinessObjectsCursor).
+  * [businessObjects](#businessObjects) - returns a list of business objects based on business object identification information as well as the name of a serialized view which is used behind the scenes to perform the query. Returns a [BusinessObjectsCursor](#Cursors).
 
 Here is a sample query which returns a single business object by a specific ID:
 ```
@@ -189,13 +189,13 @@ Each of the returned types implement the **Cursor** interface, which is to mean 
 
 ![Cursor format](https://user-images.githubusercontent.com/101208896/168273465-ebe18af3-bb40-470e-9110-1e58526b4ec8.png)
 
-
+### Cursors
 The Cursor interface has three base attributes:
 * edges - an array of object types implementing the [<Edge>](#Edge) interface.
 * pageInfo - details of the current page's worth of data, including the cursor value (pointer) of the last data object in **edges** array (**endCursor**) and whether or not there is a next page (**hasNextPage**).
 * totalCount - the total number of data objects matching the query.
 
-Three of the four query results cursors (ErrorEventsCursor, BusinessEventsCursor and BusinessObjectsCursor) resemble closely the **Cursor** interface definition and vary only on the object implemented in the [Edge](#Edge) object. [BusinessRulesCursor](#BusinessRulesCursor), however, differs by including additional attributes in the Cursor implementation dealing with rending aggregation results.
+Three of the four query results cursors (**ErrorEventsCursor**, **BusinessEventsCursor** and **BusinessObjectsCursor**) resemble closely the **Cursor** interface definition and vary only on the object implemented in the [Edge](#Edge) object. [BusinessRulesCursor](#BusinessRulesCursor), however, differs by including additional attributes in the Cursor implementation dealing with rending aggregation results.
 
 **Note**: Because of the wide variety of implementations of the object in the **Edge** type, according the various types of business object and events implemented by the Intelligence Suite, the best way to learn more about their options is to introspect the Intelligence Suite data model as described in the [GraphQL Introspection Tutorial](Tutorial-GraphQL-Introspection).
 
@@ -204,10 +204,13 @@ The Edge interface represents a cursored (indexed) data object matching the quer
 * cursor - the unique index ID of the business object or event represented by this edge.
 * object - points to a business object or event that implements the **<CursoredObject>** interface. The interface only contains the **id** attribute. Implementations vary widely depending on the type of data being returned by the query.
 
+
 ### BusinessRulesCursor
 In addition to implementing the three attributes of the **Cursor** interface (edges, pageInfo, and totalCount), the BusinessRulesCursor also implements two additional attributes for rendering aggregation results from the business rule:
 * aggregationResults - points to an [AggregationResult](#AggregationResult).
 * aggregationResultsTotalCount - the total number of returned aggregation results, according to matched dimensions.
+
+
 
 ### AggregationResult
 ![Aggregation results](https://user-images.githubusercontent.com/101208896/168273524-b230d3d8-baee-4213-a38c-2d8c66b4b2d8.png)
