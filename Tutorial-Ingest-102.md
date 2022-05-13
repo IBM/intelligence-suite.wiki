@@ -7,13 +7,42 @@ At the end of this tutorial, you will have learned:
 
 ## Pre-reqs
 
-* [Tutorial-Data-Transformation-101](Tutorial-Data-Transformation-101)
+* Familiarize yourself with the [data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model) and sample data.
 * Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
 
 ## Steps
 #### 1. Perform all prerequisite tasks. 
-#### 2. Obtain data that is in the canonical format. 
-Use the [Tutorial-Data-Transformation-101](Tutorial-Data-Transformation-101) for an example of how to convert data to the canonical format.
+#### 2. Get familiar with the data model.
+If not already familar with the [data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model) structure, browse the schema to help you understand what the data format should be.  You can use the following sample data in the instructions below:
+
+```
+{
+  "eventCode": "objectUpsertEvent",
+  "type": "Order",
+  "tentantId": "e2_aRj_3np92C2Tl9uWIyh0vQP8N8",
+  "timestampEventOccurred": "2019-08-29T09:08:39.489Z",
+  "sourceId": "com.demo.transform101",
+  "eventDetails": {
+    "eventSource": {
+      "EDI": {
+        "transactionType": "850"
+      },
+      "type": "EDI"
+    },
+    "businessObject": {
+      "orderStatus": "NEW",
+      "createdDate": "2019-08-29T09:08:39.489Z",
+      "orderIdentifier": "PO\u0026random",
+      "orderValueCurrency": "USD",
+      "totalValue": "128.54",
+      "quantity": "26",
+      "lineCount": "1",
+      "sourceLink": "com.demo.transform"
+    }
+  }
+}
+```
+
 #### 3. Navigate to the [GraphiQL visual editor](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql).
 A visual GraphiQL IDE will appear on the screen.
 
