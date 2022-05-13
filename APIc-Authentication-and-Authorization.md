@@ -40,3 +40,12 @@ The IBM API Hub catalog entry for Supply Chain Intelligence Suite now includes a
 The Intelligence Suite will return an error response code of **401** if it is unable to authenticate the caller (i.e. the token is invalid).
 
 The Intelligence Suite will return an error response code of **403** if the caller is authenticated but not authorized to perform the action.
+
+-----
+
+## Related topics
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
