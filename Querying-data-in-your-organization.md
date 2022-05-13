@@ -197,7 +197,7 @@ The Cursor interface has three base attributes:
 
 Three of the four query results cursors (**ErrorEventsCursor**, **BusinessEventsCursor** and **BusinessObjectsCursor**) resemble closely the **Cursor** interface definition and vary only on the object implemented in the [Edge](#Edge) object. [BusinessRulesCursor](#BusinessRulesCursor), however, differs by including additional attributes in the Cursor implementation dealing with rending aggregation results.
 
-**Note**: Because of the wide variety of implementations of the object in the **Edge** type, according the various types of business object and events implemented by the Intelligence Suite, the best way to learn more about their options is to introspect the Intelligence Suite data model as described in the [GraphQL Introspection Tutorial](Tutorial-GraphQL-Introspection).
+**Note**: Because of the wide variety of implementations of the object in the **Edge** type, according the various types of business object and events implemented by the Intelligence Suite, the best way to learn more about their options is to introspect the Intelligence Suite data model as described in the [GraphQL Introspection Tutorial](https://github.com/IBM/intelligence-suite/wiki/Tutorial-GraphQL-Introspection).
 
 ### Edge
 The Edge interface represents a cursored (indexed) data object matching the query criteria specified as input parameters to the query. The actual implementation depends on the type of data returned by the query. A minimum, all implementations have the two attributes defined by the interface:
