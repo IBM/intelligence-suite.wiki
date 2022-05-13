@@ -7,7 +7,7 @@ At the end of this tutorial, you will have learned:
 
 ## Pre-reqs
 _(Some of these apis will likely have public apis at a later date)_
-* Read through how to add [JWT-Authentication](JWT-Authentication) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
+* Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) to your http requests to the Intelligence Suite REST and Graph apis, and be sure pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
 
 ## Steps
 #### 1. Complete all pre-reqs logon to the P2PaaS Rex VPN.
