@@ -18,7 +18,7 @@ At the end of this tutorial, you will have learned how to:
 * Complete [Tutorial KPI 101](Tutorial-KPI-101) so that you are familiar with the basics of how to create a KPI rule.  You will need to create a new rule here. The instructions below for creating the rule are abbreviated and assume you are familiar with the process.
 
 ## Steps
-#### 1. Complete all pre-reqs and logon to the P2PaaS Rex VPN.
+#### 1. Complete all pre-reqs.
 
 #### 2. Register a new rule (as you did in [Tutorial KPI 101](Tutorial-KPI-101), but this time intentionally introduce a bug by trying to cast a String field to a long:
 * Using an HTTP tool such as [Postman](https://learning.getpostman.com/docs/postman/launching_postman/installation_and_updates/), set the URL to ```https://api.ibm.com/infohub/run/metadata/api/v1/na/kpi/rules```
