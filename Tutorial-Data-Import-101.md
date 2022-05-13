@@ -12,7 +12,7 @@ _(Some of these APIs will likely have public APIs at a later date)_
 * Before you start, [retrieve the **private** endpoint and region for your COS bucket](Tutorial-Retrieve-COS-Bucket-Configuration). Also make note of your bucket's name.
 * [Tutorial-Query-102](Tutorial-Query-102) for verifying the data imported.
 * [Tutorial-Query-106](Tutorial-Query-106) for learning how to query for error events.
-* Read through how to add [JWT-Authentication](JWT-Authentication) to your HTTP requests to Intelligence Suite REST and Graph APIs, and be sure to pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
+* Read through how to add [JWT-Authentication](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) to your HTTP requests to Intelligence Suite REST and Graph APIs, and be sure to pass this auth header in each API in this tutorial.  **NOTE:  If you fail to pass this auth header you will get a 401 from the Intelligence Suite APIs.**
 
 ## Steps
 #### 1. Create a data Import Rule
