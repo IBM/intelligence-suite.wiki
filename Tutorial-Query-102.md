@@ -67,7 +67,7 @@ _(Some of these apis will likely have public apis at a later date)_
 ```
 
 #### 5. Click the run button on the left-top side of the editor. This will run the query and retrieve the business object events already stored for this tenant, id and type. 
-![Query for rule results](images/Tutorials/Query102/query_102_new.png) 
+![Query for rule results](https://user-images.githubusercontent.com/101208896/168306226-0c2d9a97-638a-4e4b-8b69-29bd949f9f6f.png)
 
 The response shows the following result on the right side of the editor:
 ```JSON
