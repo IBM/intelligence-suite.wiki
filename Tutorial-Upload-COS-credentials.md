@@ -38,3 +38,11 @@ _(Some of these apis will likely have public apis at a later date)_
 
 #### 4. Make note of your `secretName` as you will likely need it when setting up and import or export rule.
 
+
+## Related topics
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
+
