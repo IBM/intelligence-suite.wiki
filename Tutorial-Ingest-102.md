@@ -163,3 +163,14 @@ mutation {
  
 NOTE: the id returned by the call to the mutation is the *event's* id, not the order's id.  When you query for the object in the Query 102 tutorial you may want to remove the businessObject simpleFilter so that you can easily find all your events, and then use that to find your order's id.
 
+
+
+
+------
+
+## Related topics
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
