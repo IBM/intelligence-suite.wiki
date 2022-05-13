@@ -105,7 +105,8 @@ The response shows the following result on the right side of the editor:
 ```
 _**Note:**_ this is a live system.  The exact response you see may vary from the above screenshot as new events are constantly being fired.
 
-6. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. 
+
+#### 6. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. 
 
 
 
