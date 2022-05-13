@@ -242,6 +242,10 @@ The data model demonstrates the relationships between the data objects used by t
 
       Learn to import bulk CSV data by creating import rules with transform and by uploading CSV object files to IBM Cloud Object Storage.
 
+  - [Graphql Introspection Tutorial](https://github.com/IBM/intelligence-suite/wiki/Tutorial-GraphQL-Introspection)
+
+      Learn the Intelligence Suite data model by programmatically exploring it.
+
 #### Parent topic:  
   -  [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
 
