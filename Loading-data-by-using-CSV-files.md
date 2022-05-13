@@ -165,7 +165,7 @@ After a brief period, verify that your data has made its way into the system. Go
 
       The data model demonstrates the relationships between the data objects used by the Intelligence Suite. The data that you load is used to populate the Control Tower dashboards and details pages.
 
-  - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-101)
+  - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101)
 
       Learn to import bulk data by creating import rules and by uploading object files to IBM Cloud Object Storage.
 
