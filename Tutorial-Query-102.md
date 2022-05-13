@@ -16,7 +16,7 @@ _(Some of these apis will likely have public apis at a later date)_
 ## Steps
 1. Complete all pre-reqs.
 2. Navigate to the [GraphiQL visual editor](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/api/API--scintellsuite--data-platform#graphql).
-3. To send the sample canonical business object to the [Canonical-Data-Ingest-Service's](Canonical-Data-Ingest-Service) GraphQL data API refer [Tutorial-Ingest-102](Tutorial-Ingest-102).
+3. To send the sample canonical business object to the GraphQL data API refer [Tutorial-Ingest-102](Tutorial-Ingest-102).
 ```GraphQL
 {
   businessObjectEvents(
