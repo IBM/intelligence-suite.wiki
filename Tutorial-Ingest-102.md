@@ -59,7 +59,7 @@ mutation {
 }
 ```
 
-![Object Upsert using GraphiQL Web Interface](https://github.ibm.com/SC-Shared-Services/infohub-document/blob/master/images/dataIngest/DataIngest102/data-ingest-102-graphiql.png)
+<img width="888" alt="image" src="https://user-images.githubusercontent.com/101208896/168339930-83c6499e-4c30-4397-8bcc-fcb995e48797.png">
 
 <details>
   <summary>NOTE: Your Canonical Data can also be ingested to the GraphQL data API endpoint using Postman or cURL as shown below.(click to expand)</summary>  
@@ -112,7 +112,6 @@ mutation {
     }})}
     ```
 
-<img width="890" alt="image" src="https://user-images.githubusercontent.com/101208896/168339756-6c8ae60e-807f-454a-970d-d2e35a8be084.png">
 
   
 
@@ -153,7 +152,9 @@ mutation {
       }
     }})}'
      ```
-     ![Object Upsert using cURL](https://github.ibm.com/SC-Shared-Services/infohub-document/blob/master/images/dataIngest/DataIngest102/data-ingest-102-curl.png)
+     
+    ![image](https://user-images.githubusercontent.com/101208896/168340313-90a9865b-a175-4cb0-8353-47c821997fbb.png)
+
 
 </details>
 
