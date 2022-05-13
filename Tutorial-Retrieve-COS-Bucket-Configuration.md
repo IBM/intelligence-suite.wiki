@@ -24,6 +24,6 @@ At the end of this tutorial, you will have learned:
 
 
 #### Parent topics:  
-  - [Tutorial Data Import 101](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101
+  -  [Tutorial Data Import 101](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101)
 
   -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
