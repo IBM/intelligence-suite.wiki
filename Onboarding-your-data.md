@@ -26,7 +26,7 @@ From time to time you may find the need to purge portions of your data from your
    
       Data within the suite can be easily exported to the Cloud with custom rules.  This data can then be easily integrated with external systems.
 
-   - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Import-101)
+   - [Data Import 101 Tutorial](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101)
 
       Learn to import bulk data by creating import rules and by uploading object files to IBM Cloud Object Storage.
 
