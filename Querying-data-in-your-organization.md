@@ -15,7 +15,7 @@ Currently there are four main types of queries that are possible, grouped by dat
 * **Object Warehouse**
   * [businessObjects](#businessObjects) - returns a list of business objects based on business object identification information as well as the name of a serialized view which is used behind the scenes to perform the query. Returns a [BusinessObjectsCursor](#Cursors).
 
-Here is a sample query which returns a single business object by a specific ID:
+Here is a sample query which returns a single business object event by a specific ID:
 ```
 {
   businessObjectEvents(
