@@ -278,4 +278,12 @@ If there are too many error events issued by your rule to manage, you can also m
     }
 ```
 
+----------
+
+## Related topics
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+#### Parent topic:  
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
 
