@@ -16,3 +16,14 @@ At the end of this tutorial, you will have learned:
 * Choosing `Configuration` in the left menu.
 ![Click configuration](https://user-images.githubusercontent.com/101208896/168291698-f9f19df8-d87b-4037-9bbe-42231e6c9b82.png)#### 3. Copy the endpoint marked as private.
 ![Bucket private endpoint](https://user-images.githubusercontent.com/101208896/168291756-af31e0dd-7367-4685-842c-5022800a69b3.png)#### 4. Copy the value next to `Location`
+
+
+## Related topics
+ - [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
+   Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
+
+
+#### Parent topics:  
+  - [Tutorial Data Import 101](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101
+
+  -  [Solution Guide](https://github.com/IBM/intelligence-suite/wiki)
