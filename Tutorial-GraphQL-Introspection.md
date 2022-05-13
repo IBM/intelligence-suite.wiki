@@ -18,7 +18,7 @@ At the end of this tutorial, you will learn:
 
 * If you are new to GraphQL, please complete the [graphql.org tutorial](https://graphql.org/learn/) until you feel comfortable with GraphQL API basics.
 * It is recommended to have HTTP tool such as [Postman](https://learning.postman.com/docs/postman/launching-postman/installation-and-updates/) installed, so you can save the work you do in this tutorial, and reuse them later to help with other tutorials.
-* Ensure your browser is [properly configured](GraphiQL-Setup) for the GraphiQL tool.
+* Ensure your browser is [properly configured](https://github.com/IBM/intelligence-suite/wiki/APIc-Authentication-and-Authorization) for the GraphiQL tool.
 
 ## Using documentation explorer in GraphiQL
 The GraphiQL tool that you will use in this tutorial uses the very same introspection logic described in the tutorial steps below to build an interactive schema explorer right within the UI. Navigate to the GraphiQL interface by pasting this URL in your browser:
