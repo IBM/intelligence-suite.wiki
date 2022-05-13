@@ -122,7 +122,7 @@ _Note: If a **private** endpoint is not used you will get the following rule loa
 * Choose `Buckets` in the left menu, and find your `BucketName`, which in this example was set to 'infohub-cos-bulk-import-tutorial'.
 * Click the `Upload` button.
 * Upload the file to your bucket. If you specified a prefixName (eg 'importdemo' in the sample above), be sure to specify that prefix. There is a special text box labeled `Prefix for objects (optional)` in the COS `Upload` UI where you can enter your prefix. Be sure to end the prefix with a `/` at the end. **Do not** add the prefix name to name of the file that your will upload or the COS UI will escape the backslash and your import will not proceed as expected.
-* Optionally you can add tenantId as tag as described [here](https://github.ibm.com/SC-Shared-Services/planning/wiki/Tutorial-Data-Import-101#adding-tenantid-as-a-tag)
+* Optionally you can add tenantId as tag as described [here](https://github.com/IBM/intelligence-suite/wiki/Tutorial-Data-Import-101#adding-tenantid-as-a-tag)
 #### 5. Monitor the status of your upload:
 
 The status will be uploaded into a file in your COS bucket by the Intelligence Suite for every batch of records uploaded. The progress file will be in the following format/location:
