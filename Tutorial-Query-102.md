@@ -105,7 +105,7 @@ The response shows the following result on the right side of the editor:
 ```
 _**Note:**_ this is a live system.  The exact response you see may vary from the above screenshot as new events are constantly being fired.
 
-6. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. Additional details about how to build a valid query is in [this wiki page](Query-for-business-events-for-KPI#demo).
+6. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. 
 
 
 
