@@ -75,7 +75,8 @@ The response shows the following result on the right side of the editor:
 ```
 _NOTE: this is a live system.  The exact response you see may vary from the above screenshot as new events are constantly being fired._
 
-#### 5. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. Additional details about how to build a valid query is in [this wiki page](Query-for-business-events-for-KPI#demo).
+#### 5. You can modify the criteria and/or the attributes to return and re-run the query as many times as you like. 
+
 #### 6. Extract the metric from the returned json and use as needed.
 
 
