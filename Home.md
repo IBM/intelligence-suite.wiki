@@ -2,7 +2,7 @@
 
 ## Our solutions are as unique as your problems
 
-IBM Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your sustainability and supply chain assets and take action when disruptions occur.
+IBM Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your sustainability and supply chain assets and take action to mitigate operational risk and avoid disruptions.
 
 The cloud service ingests data from your sustainability and supply chain assets and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your sustainability and supply chain assets that reveals patterns and trends across multiple siloed data sources.
 
