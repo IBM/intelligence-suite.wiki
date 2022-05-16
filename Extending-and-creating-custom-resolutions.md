@@ -60,7 +60,7 @@ To get started, click **New resolution** from the resolution library.
    _Diagram 6: Give a description that estimates the time, cost or supplies for the resolution_
    <img width="1500" alt="image" src="https://user-images.githubusercontent.com/101208896/162342572-6c1bc465-faba-46e4-a358-7a3baef7980c.png">
 
-* Enter a description for the resolution to help supply chain analysts understand what it can be used for.
+* Enter a description for the resolution to help business analysts understand what it can be used for.
 
    _Diagram 7: _Describe the resolution to your users_
   
