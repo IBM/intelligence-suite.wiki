@@ -2,9 +2,9 @@
 
 ## Our solutions are as unique as your problems
 
-IBM Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your supply chain and take action when disruptions occur.
+IBM Intelligence Suite combines the power of AI and the speed of automation to help you quickly gauge the status of your sustainability and supply chain assets and take action when disruptions occur.
 
-The cloud service ingests data from your supply chain and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your supply chain that reveals patterns and trends across multiple siloed data sources.
+The cloud service ingests data from your sustainability and supply chain assets and visualizes it in dashboards, widgets, and list views. The result is an aggregated, unified view of your sustainability and supply chain assets that reveals patterns and trends across multiple siloed data sources.
 
 _(For more information about how to use the Intelligence Suite as a general user, including how to [login](https://www.ibm.com/docs/en/SSS9AV2/topics/q_first_steps_login.html), please visit the [IBM Intelligence Suite overview](https://www.ibm.com/docs/en/scis?topic=overview).)_
 
@@ -24,7 +24,7 @@ This guide is for application developers and administrators looking to explore, 
 * #### [Getting access to the APIs](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/Getting%20Started)
 
 ## Onboarding your data into the Intelligence Suite
-Bring data in from different siloed systems across your supply chain, into a centralized common framework.
+Bring data in from different siloed systems across your business, into a centralized common framework.
 * #### [Onboarding your data](https://github.com/IBM/intelligence-suite/wiki/Onboarding-your-data)
 
    Load and manage your IBM Intelligence Suite data by understanding the data model and how to upload your own data into the system.
