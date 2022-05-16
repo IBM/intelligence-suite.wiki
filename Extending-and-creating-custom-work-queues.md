@@ -92,7 +92,7 @@ To create a work queue, you must define the work queue, configure its criteria, 
 
    _NOTE: database views are used when you find that the criteria you specified is complex and you find you want to optimize the corresponding query run by the Intelligence Suite when your users access your work queues lists of items.  This is an advanced topic and the default graph view will suffice for most situations.  Should you find the need to optimized the query, this setting can help you select a database view that is tailored to your needs._
 
-4. If you chose to have IBM Supply Chain Intelligence Suite identify work items, specify criteria either by:
+4. If you chosen to have the Intelligence Suite identify work items, specify criteria either by:
 
   * Using the **Criteria editor** tab, which is an easy to use tool that lets you build your criteria by entering conditions that are based on the fields available for each type of Business Object. Or,
   * Using the **Criteria source** tab, which is an advanced source view that lets you fine-tune and define your criteria by using operators and expressions that are not available to the criteria editor.
