@@ -37,6 +37,7 @@ As an alternative to using CSV files, you can load your data by using JSON files
   }
 }
 ```
+> Note: To obtain the endpoint and region values above, obtain these values by clicking on  Configuration for your bucket definition in COS.  Make note of the private endpoint and location. 
 
 > Note: If you receive the following error, ensure that you are using a private endpoint in your import rule.
 ```
