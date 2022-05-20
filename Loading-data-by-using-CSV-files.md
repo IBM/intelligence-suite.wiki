@@ -53,7 +53,7 @@ Your account information is used when creating your data import rule.
 1. If you do not yet have an object storage service, click **Create resource**. Then, from the services list, click **Object Storage** and **Create** and follow the steps to create your storage service. Once created, go back to the resource list.
 1. From the resource list, expand **Storage** and click your IBM Cloud Object Storage name.
 1. If you do not yet have a storage bucket, click **Create bucket** and follow the steps to create your storage bucket. These values will be used in the next step in this task.
-1. Click **Endpoints** and review your account information. These values will be used in the next step in this task.
+1. Within your bucket click **Configuration** and review your bucket details information. Make note of the **private** endpoint and **location**. These values will be used in the next step in this task.
 
 For more information about IBM Cloud Object Storage general usage, see [Getting started with IBM Cloud Object Storage](https://cloud.ibm.com/docs/cloud-object-storage?topic=cloud-object-storage-getting-started-cloud-object-storage).
 
