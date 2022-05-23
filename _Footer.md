@@ -1,0 +1,1 @@
+[Solution guide home](https://github.com/IBM/intelligence-suite/wiki/)
