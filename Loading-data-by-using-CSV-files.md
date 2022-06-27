@@ -4,7 +4,7 @@ Developers load the supply chain data so that IBM Intelligence Suite can get up 
 During this task, you will put together your ingest data as CSV files and upload it to IBM Cloud Object Storage. Then, the Intelligence Suite will read, process, and transform your data for use in control tower dashboards, work queues, and other supply chain applications.
 
 This process involves the following high-level flow:
-1. Review the data model and create your CSV files. Samples are provided for you to ensure that your data is well-formed.
+1. Review the [CSV data model](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20CSV%20data%20model.xlsx) and create your CSV files. Samples are provided for you to ensure that your data is well-formed.
 1. Provision your IBM Cloud Object Storage bucket. Your account information is used when creating your data import rule.
 1. Create and upload your IBM Cloud Object Storage credentials. Your credentials are used for communication between IBM Cloud Object Storage and IBM Intelligence Suite.
 1. Create your data import rule for your CSV files. The data import rule registers your IBM Cloud Object Storage details so that the Intelligence Suite can monitor your storage bucket for changes. After the data import rule is created, you do not have to repeat this step unless your IBM Cloud Object Storage details change.
@@ -12,7 +12,7 @@ This process involves the following high-level flow:
 1. Verify your changes in the Intelligence Suite. After a brief period, go to Data explorer and browse through your data to find the most relevant data objects that match your upload.
 
 ## Review the data model and create your CSV files
-1. Review the [Data model](https://github.com/IBM/intelligence-suite/wiki/Exploring-the-data-model). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, where a value of 1 indicates must-haves to get started using the Intelligence Suite, and values of 2 or 3 indicate nice-to-haves such as details on widgets and other pages.
+1. Review the [CSV data model](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/SCIS%20CSV%20data%20model.xlsx). If you are loading data for the first time, the initial data that you load are typically the records that contain a high data ingest priority in the data model, note that priority values 1 and 2 are required.  CSV does not currently support priority value 3 attributes.  See the sample data csv file below for tested examples.
 2. Put together your ingest data. In this task, CSV files are used, which are then transformed into data that the system understands by using automated processes.
 
 Download the sample CSV files for reference to ensure that your data is well-formed:
