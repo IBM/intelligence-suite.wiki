@@ -20,7 +20,7 @@ Download the sample CSV files for reference to ensure that your data is well-for
 Table 1. Sample CSV files
 Sample CSV files | Description
 ---------- | ------------- 
-[sample_data.zip](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/Sample%20data.zip) | An archive of the sample CSV files for the following object types:
+[sample_data.zip](https://github.com/IBM/intelligence-suite-data-import-export/blob/main/Sample%20data%20v2.zip) | An archive of the sample CSV files for the following object types:
 &nbsp; | * Catalog
 &nbsp; | * DemandPlan
 &nbsp; | * Inventory
