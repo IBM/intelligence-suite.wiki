@@ -24,6 +24,7 @@ Sample CSV files | Description
 &nbsp; | * Catalog
 &nbsp; | * DemandPlan
 &nbsp; | * Inventory
+&nbsp; | * InventoryLot
 &nbsp; | * Location
 &nbsp; | * LocationGroup
 &nbsp; | * Order
