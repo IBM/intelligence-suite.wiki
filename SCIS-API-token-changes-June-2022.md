@@ -29,11 +29,15 @@
 
 ## Step 2 - MODIFY YOUR SCRIPTS AND COLLECTIONS
 - Create a short-lived IAM token
-```curl --location --request POST 'https://iam.cloud.ibm.com/identity/token' \
+```
+curl --location --request POST 'https://iam.cloud.ibm.com/identity/token' \
 --data-urlencode 'grant_type=urn:ibm:params:oauth:grant-type:apikey' \
---data-urlencode 'apikey=<key>'```
+--data-urlencode 'apikey=<key>'
+```
 
 - Modify authentication on saascore JWT calls to use this token instead of BASIC auth
-```curl --location --request GET 'https://api.ibm.com/saascore/bluerun/authentication-retrieve?orgId=<<YOUR_ORGID>>\
+```
+curl --location --request GET 'https://api.ibm.com/saascore/bluerun/authentication-retrieve?orgId=<<YOUR_ORGID>>\
 --header 'X-IBM-Client-Id: saascore-<<YOUR_TENANTID>>' \
---header 'Authorization: Bearer <<YOUR_IAM_TOKEN>>'```
+--header 'Authorization: Bearer <<YOUR_IAM_TOKEN>>'
+```
