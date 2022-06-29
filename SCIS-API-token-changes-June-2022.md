@@ -42,3 +42,7 @@ curl --location --request GET 'https://api.ibm.com/saascore/bluerun/authenticati
 --header 'X-IBM-Client-Id: saascore-<<YOUR_TENANTID>>' \
 --header 'Authorization: Bearer <<YOUR_IAM_TOKEN>>'
 ```
+
+## Tips and tricks
+
+- Using Postman, `data-urlencode` is generated using type `x-www-form-urlencode` in the body message:
