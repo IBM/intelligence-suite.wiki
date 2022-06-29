@@ -33,7 +33,7 @@
 ```
 curl --location --request POST 'https://iam.cloud.ibm.com/identity/token' \
 --data-urlencode 'grant_type=urn:ibm:params:oauth:grant-type:apikey' \
---data-urlencode 'apikey=<key>'
+--data-urlencode 'apikey=<<YOUR_IAM_APIKEY>>'
 ```
 
 - Modify authentication on saascore JWT calls to use this token instead of BASIC auth
