@@ -15,8 +15,8 @@ Table 1. Sample actionable workflows
 
 Sample asset | Project link | Description
 ---------- | ----------- | ------------- 
-Transfer inventory | [supply-chain-workflow-transfer-inventory]() | This project contains the Transfer Inventory workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by transferring inventory from an alternative location.
-Place new order | [supply-chain-workflow-place-order]() | This project contains the Place New Order workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by placing a new order.
+Transfer inventory | [supply-chain-workflow-transfer-inventory](https://github.com/IBM/supply-chain-workflow-transfer-inventory) | This project contains the Transfer Inventory workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by transferring inventory from an alternative location.
+Place new order | [supply-chain-workflow-place-order](https://github.com/IBM/supply-chain-workflow-place-order) | This project contains the Place New Order workflow sample. The sample guides your supply chain through an at-risk inventory replenishment by placing a new order.
 
 ---------
 A workflow toolkit is also available for you to download and install. This toolkit will allow your IBM Business Automation Workflow engine to communicate with your Intelligence Suite organization.
