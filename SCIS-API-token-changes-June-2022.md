@@ -1,0 +1,37 @@
+### NOTICE for all SCIS adopters using APIs
+
+# What changed?
+
+BASIC authentication is no longer supported for federated IBMIDs to fetch a JWT using https://api.ibm.com/saascore/run/authentication-retrieve
+
+# What is the impact?
+Any user with a federated IBMID (this includes ALL IBM w3 IDs) will get a 401 error when trying to retrieve a JWT token from this endpoint using BASIC authentication
+This is the JWT required for all subsequent data or UI API calls used when developing solutions in SCIS
+What happened and when?
+IBM API Connect changed security policy several days ago
+What do I need to do?
+All internal IBM users of SCIS APIs must change to IAM authentication in your scripts, postman collections, etc.
+How do I do this?
+See details below.  Summary:
+Create a one-time IAM API key at https://cloud.ibm.com/login and store it
+Modify your scripts.  Previously you needed only one call to get an Org specific JWT, now you will need two steps
+(1) Add a global API call to your script or postman to retrieve a short-lived IAM token based on your API key
+(2) Change all calls to https://api.ibm.com/saascore/run/authentication-retrieve from BASIC auth to Bearer token using the IAM token
+No other changes are needed.  All subsequent API calls will use the saascore JWT as before
+
+
+Step 1 - PREREQUISITE - ONE TIME ONLY
+Create a long-lived IAM API key
+log in to https://cloud.ibm.com/login  -> Manage -> Access(IAM) -> API Keys (left nav) -> Create an IBM Cloud API Key
+This API key does not expire.   Store it locally and keep it safe.
+
+
+Step 2 - MODIFY YOUR SCRIPTS AND COLLECTIONS
+Create a short-lived IAM token
+curl --location --request POST 'https://iam.cloud.ibm.com/identity/token' \
+--data-urlencode 'grant_type=urn:ibm:params:oauth:grant-type:apikey' \
+--data-urlencode 'apikey=<key>'
+Modify authentication on saascore JWT calls to use this token instead of BASIC auth
+curl --location --request GET '[https://api.ibm.com/saascore/bluerun/authentication-retrieve?orgId=<OrgIdd>'](https://api.ibm.com/saascore/bluerun/authentication-retrieve?orgId=%3COrgIdd%3E%27) \
+--header 'X-IBM-Client-Id: saascore-<<YOUR_TENANTID>>' \
+--header 'Authorization: Bearer <<YOUR_IAM_TOKEN>>'
