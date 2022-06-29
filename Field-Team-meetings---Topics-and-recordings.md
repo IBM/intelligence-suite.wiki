@@ -3,6 +3,9 @@
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
 | Intro | [Overview](http://) | Lori Brofford | n/a |
+| Tech Resource | [Reference Architecture](http://) | Mike Whitney | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) 
+| Experience | [TWC Severe weather & dashboard](http://) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
+| Feature | [Dashboard builder](http://) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) |
 
 
 ## FT1 - 2002-06-16
