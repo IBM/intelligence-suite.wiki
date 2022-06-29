@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | General | Roadmap Update | Wiggs Civitillo | [PPT](https://ibm.box.com/s/5acdtzl06h3i2korhglwnn95m9a20wuw)<br>[Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) |
 | Experience | WBCSD and Product Carbon Footprint | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint)
-| Tech resource | [API authentication update](http://) | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
+| Tech resource | API authentication update | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
 
 ## Meeting 2 - 2002-06-23
 
