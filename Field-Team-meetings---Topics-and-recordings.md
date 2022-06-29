@@ -3,8 +3,8 @@
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
 | General | Roadmap Update | Wiggs Civitillo | [PPT](https://ibm.box.com/s/5acdtzl06h3i2korhglwnn95m9a20wuw)<br>[Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) |
-| Experience | TWC Severe weather & dashboard | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
-| Feature | [Dashboard builder](http://) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched)
+| Experience | WBCSD and Product Carbon Footprint | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint)
+| Tech resource | [API authentication update](http://) | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
 
 ## Meeting 2 - 2002-06-23
 
