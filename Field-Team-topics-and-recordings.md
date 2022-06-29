@@ -20,7 +20,7 @@
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
 | Intro | [Welcome to the Field Team](http://)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) |
-| Tech Resource | [Public github and solutions wiki](http://) | Mike Whitney | [Technical implementer public Github](https://github.com/IBM/intelligence-suite/wiki)<br>[Use case tutorials](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)<br>[Gallery of solution screenshots](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Gallery) |
-| Feature | [Work queue builder and Resolution builder](http://) | Mike Whitney | [Work queue builder guide](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder guide](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions) |
+| Tech Resource | [Public github and solutions wiki](http://) | Mike Whitney | [Main Github wiki](https://github.com/IBM/intelligence-suite/wiki)<br>[Tutorials](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)<br>[Gallery](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Gallery) |
+| Feature | [Work queue builder and Resolution builder](http://) | Mike Whitney | [Work queue builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions) |
 | General | [Activaton kit & Demo access](https://) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences) |
 
