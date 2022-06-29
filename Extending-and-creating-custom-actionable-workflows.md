@@ -25,7 +25,7 @@ Table 2. Supply Chain Workflow toolkit
 
 Sample asset | Project link | Description
 ---------- | ----------- | ------------- 
-Supply Chain Workflow toolkit | [supply-chain-workflow-toolkit](https://www.ibm.com/links?url=https%3A%2F%2Fgithub.com%2FIBM%2Fsupply-chain-workflow-toolkit) | The Supply Chain Workflow toolkit is a library of components that you upload into IBM Business Automation Workflow that enables you to work with the sample assets.
+Supply Chain Workflow toolkit | [supply-chain-workflow-toolkit](https://github.com/IBM/supply-chain-workflow-toolkit) | The Supply Chain Workflow toolkit is a library of components that you upload into IBM Business Automation Workflow that enables you to work with the sample assets.
 
 ---------
 Once you create a workflow in [IBM Business Automation Workflow](https://www.ibm.com/products/business-automation-workflow), you can then select them as the actionable workflow in any of your resolutions.  
