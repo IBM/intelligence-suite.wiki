@@ -18,14 +18,15 @@
 - See details below.  Summary:
   - Create a one-time IAM API key at https://cloud.ibm.com/login and store it
   - Modify your scripts.  Previously you needed only one call to get an Org specific JWT, now you will need two steps
-  - (1) Add a global API call to your script or postman to retrieve a short-lived IAM token based on your API key
-  - (2) Change all calls to https://api.ibm.com/saascore/run/authentication-retrieve from BASIC auth to Bearer token using the IAM token
+    - Add a global API call to your script or postman to retrieve a short-lived IAM token based on your API key
+    - Change all calls to https://api.ibm.com/saascore/run/authentication-retrieve from BASIC auth to Bearer token using the IAM token
   - No other changes are needed.  All subsequent API calls will use the saascore JWT as before
 
 ## Step 1 - PREREQUISITE - ONE TIME ONLY
 - Create a long-lived IAM API key
-  - Log in to https://cloud.ibm.com/login  -> Manage -> Access(IAM) -> API Keys (left nav) -> Create an IBM Cloud API Key
-  - This API key does not expire.   Store it locally and keep it safe.
+  - Log in to https://cloud.ibm.com/login  
+  - Select "Manage" (top) -> "Access(IAM)" -> "API Keys" (left nav) -> "Create an IBM Cloud API Key"
+  - This API key does not expire. Store it locally and keep it safe.
 
 ## Step 2 - MODIFY YOUR SCRIPTS AND COLLECTIONS
 - Create a short-lived IAM token
