@@ -1,4 +1,4 @@
-## FT2 - 2002-06-23
+## FT Meeting 2 - 2002-06-23
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
@@ -8,7 +8,7 @@
 | Feature | [Dashboard builder](http://) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) |
 
 
-## FT1 - 2002-06-16
+## FT Meeting 1 - 2002-06-16
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
