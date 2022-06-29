@@ -5,7 +5,7 @@
 - BASIC authentication is no longer supported for federated IBMIDs to fetch a JWT using https://api.ibm.com/saascore/run/authentication-retrieve
 
 ### What is the impact?
-- Any user with a federated IBMID (this includes ALL IBM w3 IDs) will get a 401 error when trying to retrieve a JWT token from this endpoint using BASIC authentication
+- Any user with a federated IBMID **(this includes ALL IBM w3 IDs)** will get a 401 error when trying to retrieve a JWT token from this endpoint using BASIC authentication
 - This is the JWT required for all subsequent data or UI API calls used when developing solutions in SCIS
 
 ### What happened and when?
