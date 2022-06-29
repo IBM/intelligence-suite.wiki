@@ -46,3 +46,22 @@ curl --location --request GET 'https://api.ibm.com/saascore/bluerun/authenticati
 ## Tips and tricks
 
 - Using Postman, `data-urlencode` is generated using type `x-www-form-urlencode` in the body message:
+![image](https://user-images.githubusercontent.com/91155826/176490240-07c4d55f-00b5-4b14-8f9e-4dc366afdebd.png)
+
+- Using Postman, you can automate passing the IAM token to your subsequent saascore JWT by creating a simple javascript snippet in `Tests` to define a global variable:
+```
+var response = pm.response.json();
+pm.globals.set("iamJWT", response.access_token); 
+```
+
+- This global variable can be used in all subsequent saascore JWTs automatically:
+![image](https://user-images.githubusercontent.com/91155826/176490709-770b1f67-d74e-41b4-b01f-d215755ef0d4.png)
+
+- Similarly, the saascore JWT can be created as a collection variable by defining a script in `Tests`:
+```
+var response = responseBody;
+pm.collectionVariables.set("saascoreJWT", response); 
+```
+
+- Then pass the value to all API calls in your collection using this variable
+![image](https://user-images.githubusercontent.com/91155826/176491087-f7cd475d-6856-432b-a3e9-0c3d88e5a2a1.png)
