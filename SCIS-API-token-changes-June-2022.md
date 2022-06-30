@@ -24,7 +24,7 @@
 
 ## Step 1 - PREREQUISITE - ONE TIME ONLY
 - Create a long-lived IAM API key
-  - Log in to https://cloud.ibm.com/login  
+  - Log in to https://cloud.ibm.com/login
   - Select "Manage" (top) -> "Access(IAM)" -> "API Keys" (left nav) -> "Create an IBM Cloud API Key"
   - This API key does not expire. Store it locally and keep it safe.
 
