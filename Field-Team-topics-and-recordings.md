@@ -19,8 +19,7 @@
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
-| Intro | [**Welcome to the Field Team**](https://user-images.githubusercontent.com/91155826/176690713-be245cdf-4a4c-4220-93ac-9cf8e76e88a6.mp4
-)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) |
+| Intro | [**Welcome to the Field Team**](https://user-images.githubusercontent.com/91155826/176690713-be245cdf-4a4c-4220-93ac-9cf8e76e88a6.mp4)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) |
 | Tech Resource | [**Public github and solutions wiki**](https://user-images.githubusercontent.com/91155826/176689638-8f15347a-af79-4403-8949-bd108aaaf805.mp4) | Mike Whitney | [Main Github wiki](https://github.com/IBM/intelligence-suite/wiki)<br>[Tutorials](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)<br>[Gallery](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Gallery) |
 | Feature | [**Work queue and resolution builders**](https://user-images.githubusercontent.com/91155826/176690904-80de5573-f254-46fe-9974-dcc624ff5438.mp4) | Janet Wall | [Work queue builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions) |
 | General | [**Activaton kit & Demo access**](https://user-images.githubusercontent.com/91155826/176690769-92cc9397-3c9f-49e1-b56b-ff2231224ca5.mp4) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences) |
