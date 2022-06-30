@@ -10,7 +10,7 @@
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
-| Intro | [Overview](https://user-images.githubusercontent.com/91155826/176693033-94bc8077-6105-491f-88f8-3e02cc392295.mp4) | Lori Brofford | n/a |
+| Intro | [**Overview**](https://user-images.githubusercontent.com/91155826/176693033-94bc8077-6105-491f-88f8-3e02cc392295.mp4) | Lori Brofford | n/a |
 | Tech Resource | [**Reference Architecture**](https://user-images.githubusercontent.com/91155826/176693099-71ed3c39-89a4-4878-80c5-02bb3982e239.mp4) | Mike Whitney | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) 
 | Experience | [**TWC Severe weather & dashboard**](https://user-images.githubusercontent.com/91155826/176693065-8695c576-7210-4756-8eaa-508a21c36387.mp4) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
 | Feature | [**Dashboard builder**](https://user-images.githubusercontent.com/91155826/176693134-55db7384-347d-4f16-af82-1a67521eda94.mp4) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) |
