@@ -9,7 +9,7 @@
 - This is the JWT required for all subsequent data or UI API calls used when developing solutions in SCIS
 
 ### What happened and when?
-- IBM API Connect changed security policy several days ago
+- IBMID LDAP services was migrated to IBM cloud around June 23. The new LDAP service deprecated basic auth support for federated IDs.
 
 ### What do I need to do?
 - All internal IBM users of SCIS APIs must change to IAM authentication in your scripts, postman collections, etc.
