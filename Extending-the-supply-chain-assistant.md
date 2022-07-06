@@ -108,7 +108,7 @@ Provide the following information:
 ## Related Topics
 
    - [Extending the suite](https://github.com/IBM/intelligence-suite/wiki#extending-the-intelligence-suite)
-   - [Supply Chain Business Assistant protocols](https://github.com/IBM/intelligence-suite/wiki/Supply-chain-assistant-protocols)
+   - [Supply Chain Business Assistant skill protocols](https://github.com/IBM/intelligence-suite/wiki/Supply-chain-assistant-protocols)
    - [Named Entity Recognition](https://github.com/IBM/intelligence-suite/wiki/Named-entity-recognition)
 
 
