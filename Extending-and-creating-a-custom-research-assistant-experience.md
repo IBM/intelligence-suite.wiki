@@ -196,9 +196,13 @@ Assume you made a new work queue called "inventory above upper threshold." You w
     }
     ```
 
-8. Greetings. If your skill is chosen by the system to return bookmarks, then your skill is providing a text response to the user that indicates it found helpful research. For example, your skill responds with "Review the details in each option to select a suitable resolution for this work item.<br/>Need help? Ask me a question.". However, consider one nuance: the work item research context. Your skill's response also serves as the first message in the chat history, and, it is a common protocol in all chat experiences to provide an initial greeting to the user. Your skill can detect whether it supplies a greeting by conditioning on the context variable `$supportsCustomGreeting`. This variable is called "custom greeting" because in all other situations that your system supplies a standard greeting. If you detect that `$supportsCustomGreeting` is true, then you might want to append a greeting to your skill's response. This greeting can even refer to the user's "given username" by referring to another context variable `$user_name`. Capturing the `$user_name` in your greeting makes it more personal, so consider following this protocol. [See here](https://github.com/IBM/supply-chain-assistant-work-queue-research/blob/dab59f0be1a7ef2729fd301a6f46897320e0f173/src/skill.json#L701) for an example.
+8. Greetings. If your skill is chosen by the system to return bookmarks, then your skill is providing a text response to the user that indicates it found helpful research. For example, your skill responds with, 
 
 
+      "Review the details in each option to select a suitable resolution for this work item. Need help? Ask me a question.". 
+
+
+      However, consider one nuance: the work item research context. Your skill's response also serves as the first message in the chat history, and, it is a common protocol in all chat experiences to provide an initial greeting to the user. Your skill can detect whether it supplies a greeting by conditioning on the context variable $supportsCustomGreeting. This variable is called "custom greeting" because in all other situations that your system supplies a standard greeting. If you detect that $supportsCustomGreeting is true, then you might want to append a greeting to your skill's response. This greeting can even refer to the user's "given username" by referring to another context variable $user_name. Capturing the $user_name in your greeting makes it more personal, so consider following this protocol. [See here](https://github.com/IBM/supply-chain-assistant-work-queue-research/blob/dab59f0be1a7ef2729fd301a6f46897320e0f173/src/skill.json#L701) for an example.
 
 ### Summary
 In this tutorial you created a dialog skill that returns bookmarks response type and uses automatic-slot-filling to fill missing context variables in the Research assistant. In addition, you supported this skill in the Supply Chain Assistant by adding conditional responses to substitute _bookmarks_ through _Option_ response type and automatic-slot-filling through default Watson assistant slots. If you choose to support your skill in the Research assistant rather than both assistants, disregard steps 7 and 9. 
@@ -222,7 +226,6 @@ There are two types of resolutions: best practice recommendations and actionable
 
 ## Parent topic:
 [Extending and creating custom work queues](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)
-[Solution guide home](https://github.com/IBM/intelligence-suite/wiki/)
 
 
 ***
