@@ -62,30 +62,30 @@ _Layout templates_
 
 The assistant is ready to respond with a specification of the layout templates that detail which UIHub layout and respective parameters it should take in order to provide a useful data visualizations to users. Here is where the Supply Chain Business Assistant expects your skill to follow a certain specification. Watson Assistant supports multiple native response types, e.g. text, image, options, where all of these are placed under `output.generic`. In this case, we want to use the `user_defined` response type that follows our specification of `sterling_layout_template_response`. This is an example from our sample skill. See below for more information on the user_defined response types which the Supply Chain Business Assistant supports.
 
-   {
-      "user_defined": {
-         "sterling_layout_template_response": {
-            "status": "OK",
-            "uihub_layout_templates": [
-            {
-               "id": "INVENTORY_FOR_SKU_AT_LOCATION_LAYOUT_TEMPLATE",
-               "size": "small",
-               "parameters": {
-                  "category": "<? $category_name.value ?>"
-               }
-            },
-            {
-               "id": "INVENTORY_FOR_SKU_AT_LOCATION_VIEW_ALL_LAYOUT_TEMPLATE",
-               "size": "large",
-               "parameters": {
-                  "category": "<? $category_name.value ?>"
-               }
-            }
+        {
+          "user_defined": {
+            "sterling_layout_template_response": {
+              "status": "OK",
+              "uihub_layout_templates": [
+                {
+                  "id": "INVENTORY_FOR_SKU_AT_LOCATION_LAYOUT_TEMPLATE",
+                  "size": "small",
+                  "parameters": {
+                    "category": " $category_name.value ?>"
+                  }
+                },
+                {
+                  "id": "INVENTORY_FOR_SKU_AT_LOCATION_VIEW_ALL_LAYOUT_TEMPLATE",
+                  "size": "large",
+                  "parameters": {
+                     "category": " $category_name.value ?>"
+                }
+              }
             ]
          }
       },
       "response_type": "user_defined"
-      }
+    }
 
 With these few steps, you have successfully built a custom skill that integrates with the Supply Chain Business Assistant. Your custom skill recognizes novel natural language phrases to provide useful information to your business users. You may have noticed that, with the exception of the `sterling_layout_template_response`, everything else in this guide comes right out of Watson Assistant itself. This means that, as long as you are familiar with the underlying Watson Assistant technology, it should be straight forward to build new skills on top of our platform.
 
