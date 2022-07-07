@@ -137,7 +137,7 @@ As part of the response structures above, you may have noticed a field named `st
 | Status |  Description |
 | ----------- | ----------- |
 | OK | indicates that the skill completed the user's goal. |
-| CONTINUE_WITH_GOAL | indicates that the skill knows the user's goal but needs more information to complete it. Skill wants to proceed toward completing the known goal. Note that this is automatically inferred in the case of slot-filling. |
-| CONTINUE | indicates that the skill does not know the user's goal but has some contextual knowledge (like entities). Skill wants to proceed toward discovering the user's goal. |
+| CONTINUE_WITH_GOAL | indicates that the skill knows the user's goal but needs more information to complete it. Skill wants to continue toward completing the known goal. Note that this is automatically inferred in the case of slot-filling. |
+| CONTINUE | indicates that the skill does not know the user's goal but has some contextual knowledge (like entities). Skill wants to continue toward discovering the user's goal. |
 | NOT_UNDERSTOOD | indicates that the skill did not understand anything related to the user's input. |
 | INTERNAL_ERROR | indicates that error occured, e.g. a 401 webhook error. |
