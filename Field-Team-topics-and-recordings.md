@@ -1,4 +1,4 @@
-## Meeting 4 - 2002-07-07
+## Meeting 4 - 2022-07-07
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
@@ -7,7 +7,7 @@
 | Feature | **User management** | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
 
 
-## Meeting 3 - 2002-06-30
+## Meeting 3 - 2022-06-30
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
@@ -15,7 +15,7 @@
 | Experience | **WBCSD and Product Carbon Footprint** | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint)
 | Tech resource | **API authentication update** | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
 
-## Meeting 2 - 2002-06-23
+## Meeting 2 - 2022-06-23
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
@@ -24,7 +24,7 @@
 | Experience | [**TWC Severe weather & dashboard**](https://user-images.githubusercontent.com/91155826/176693065-8695c576-7210-4756-8eaa-508a21c36387.mp4) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
 | Feature | [**Dashboard builder**](https://user-images.githubusercontent.com/91155826/176693134-55db7384-347d-4f16-af82-1a67521eda94.mp4) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) |
 
-## Meeting 1 - 2002-06-16
+## Meeting 1 - 2022-06-16
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
