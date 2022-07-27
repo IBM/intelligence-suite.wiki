@@ -22,7 +22,7 @@ Example:
 
 ### 2.1 Download the default schema definitions for your business objects(s)
 
-https://github.ibm.com/SC-Shared-Services/dshub-lib-datatype-transformers/tree/main/src/main/resources/events/metadata
+[CSV schema directory](https://github.com/IBM/intelligence-suite-data-import-export/tree/main/csv_schemas)
 
 ### 2.2 Modify the schema files
 
