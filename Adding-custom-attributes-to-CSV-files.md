@@ -76,8 +76,8 @@ The completed schema file should look like this Order example:
 Take note of the folder/prefix, you will need it in the next step.  For example:
 
 ```
-mySchemaFolder/My_Custom_Order_Schema.metadata
-mySchemaFolder/My_Custom_Shipment_Schema.metadata
+csvImport/mySchemaFolder/My_Custom_Order_Schema.metadata
+csvImport/mySchemaFolder/My_Custom_Shipment_Schema.metadata
 ```
 
 ### 2.4 Add the associated `objectType` label to each schema file.  
@@ -90,7 +90,7 @@ Modify the import rule using the instructions in [loading data by using CSV file
 
 ```
 "transform": {
-  "schema": "mySchemaFolder",
+  "schema": "csvImport/mySchemaFolder",
   "deleteTransformFileAfterRoutedToDestination": "true",
   "transformedFilePrefixName": "csvTransform",
   "sourceFormat": "csv"
