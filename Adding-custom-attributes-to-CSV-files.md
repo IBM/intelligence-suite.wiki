@@ -24,7 +24,9 @@ Example:
 
 https://github.ibm.com/SC-Shared-Services/dshub-lib-datatype-transformers/tree/main/src/main/resources/events/metadata
 
-### 2.2 Modify the schema files.  Add attributes to the schema list using this convention:
+### 2.2 Modify the schema files
+
+Add attributes to the schema list using this convention:
 ```
 <column name="extension.myAttribute01String" type="String"/>
 ```
@@ -78,9 +80,9 @@ mySchemaFolder/My_Custom_Order_Schema.metadata
 mySchemaFolder/My_Custom_Shipment_Schema.metadata
 ```
 
-### 2.4 Add the associated `objectType` label to each schema file.  Similar to the required `objectType` on each uploaded CSV, each schema file must have a matching label so the correct schema is used for each loaded CSV.  If no custom schema file is present, the default schema is used.
+### 2.4 Add the associated `objectType` label to each schema file.  
 
-Example:  `objectType` = `Order`
+Similar to the required `objectType` on each uploaded CSV, each schema file must have a matching label so the correct schema is used for each loaded CSV.  If no custom schema file is present, the default schema is used.  Example:  `objectType` = `Order`
 
 ## Step 3 - Create or modify the import rule with the new schema
 
