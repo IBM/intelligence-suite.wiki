@@ -5,8 +5,8 @@ SCIS supports creating custom attributes extending the business object definitio
 
 ###Pre-requisites###
 
-1. Custom attributes are defined on the business object using the standard metadata APIs.  See [Extending the data model and creating custom attributes](Extending the data model and creating custom attributes).
-2. Ensure you are familiar with [loading data by using CSV files](Loading data by using CSV files)
+1. Custom attributes are defined on the business object using the standard metadata APIs.  See [Extending the data model and creating custom attributes](Extending-the-data-model-and-creating-custom-attributes).
+2. Ensure you are familiar with [loading data by using CSV files](Loading-data-by-using-CSV-files)
 
 Once the custom attributes are defined on the business object model, these attributes can now be imported through CSV data ingest. Let's assume, a new custom attribute is defined like below
 
