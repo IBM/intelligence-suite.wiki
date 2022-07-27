@@ -1,10 +1,10 @@
 SCIS supports creating custom attributes extending the business object definitions. This section describes how custom attributes can be ingested through CSV data files 
 
-### Prerequisites
+## Prerequisites
 
 Ensure you are familiar with [loading data by using CSV files](Loading-data-by-using-CSV-files)
 
-### Step 1 - Define custom attributes in your tenant
+## Step 1 - Define custom attributes in your tenant
 
 Custom attributes are defined on the business object using the standard metadata APIs.  See [Extending the data model and creating custom attributes](Extending-the-data-model-and-creating-custom-attributes).
 
@@ -18,12 +18,13 @@ Example:
 }
 ```
 
-### Step 2 - Create a custom schema file and load to COS
+## Step 2 - Create a custom schema file and load to COS
 
-1. Download the default schema definitions for your business objects(s)
+### 2.1 Download the default schema definitions for your business objects(s)
+
 https://github.ibm.com/SC-Shared-Services/dshub-lib-datatype-transformers/tree/main/src/main/resources/events/metadata
 
-2. Modify the schema files.  Add attributes to the schema list using this convention:
+### 2.2 Modify the schema files.  Add attributes to the schema list using this convention:
 ```
 <column name="extension.myAttribute01String" type="String"/>
 ```
@@ -68,7 +69,7 @@ The completed schema file should look like this Order example:
 </metadata>
 ```
 
-3. Load the updated schema files into a COS folder/prefix
+### 2.3 Load the updated schema files into a COS folder/prefix
 
 Take note of the folder/prefix, you will need it in the next step.  For example:
 
@@ -77,11 +78,11 @@ mySchemaFolder/My_Custom_Order_Schema.metadata
 mySchemaFolder/My_Custom_Shipment_Schema.metadata
 ```
 
-4. Add the associated `objectType` label to each schema file.  Similar to the required `objectType` on each uploaded CSV, each schema file must have a matching label so the correct schema is used for each loaded CSV.  If no custom schema file is present, the default schema is used.
+### 2.4 Add the associated `objectType` label to each schema file.  Similar to the required `objectType` on each uploaded CSV, each schema file must have a matching label so the correct schema is used for each loaded CSV.  If no custom schema file is present, the default schema is used.
 
 Example:  `objectType` = `Order`
 
-### Step 3 - Create or modify the import rule with the new schema
+## Step 3 - Create or modify the import rule with the new schema
 
 Modify the import rule using the instructions in [loading data by using CSV files](Loading-data-by-using-CSV-files) by changing the `schema` from `USE_DEFAULT` to the prefix path containing the schema files.  From the example above, the schema prefix is **mySchemaFolder**
 
@@ -94,7 +95,7 @@ Modify the import rule using the instructions in [loading data by using CSV file
 }
 ```
 
-### Step 4 - Prepare the CSV file with custom attributes
+## Step 4 - Prepare the CSV file with custom attributes
 
 Custom attribute columns can be added to your CSV using the prefix `extension_ ` in the header. Any header attribute prefixed with `extension_` is assumed to be a custom attribute on the standard business object model. The rest of the label after `extension_` is ignored.
 
