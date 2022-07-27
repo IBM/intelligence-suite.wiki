@@ -109,6 +109,6 @@ orderIdentifier,orderType,vendor.organizationIdentifier,buyer.organizationIdenti
 1000567264,INBOUND,Ripley,LightTree,Ripley - Trenton,LT-1,Placed,2021-07-15T00:00:00,2021-07-22T00:00:00,2021-07-26T00:00:00,,,44,EA,15400.00,USD,1,,,http://lighttree.com/1000567264,myAttribute01Value2
 ```
 
-### Step 5 - Load files to COS
+## Step 5 - Load files to COS
 
 Once the rule is defined, you can now start uploading the data files as defined in the tutorial above. The transform and ingest services will pick the above data file (with custom attributes) and transform to the business object model, with custom attributes present in the transformed payload. 
