@@ -3,13 +3,15 @@
 
 SCIS supports creating custom attributes extending the business object definitions. This section describes how custom attributes can be ingested through CSV data files 
 
-### Pre-requisites
+### Prerequisites
 
-1. Custom attributes are defined on the business object using the standard metadata APIs.  See [Extending the data model and creating custom attributes](Extending-the-data-model-and-creating-custom-attributes).
-2. Ensure you are familiar with [loading data by using CSV files](Loading-data-by-using-CSV-files)
+Ensure you are familiar with [loading data by using CSV files](Loading-data-by-using-CSV-files)
 
-Once the custom attributes are defined on the business object model, these attributes can now be imported through CSV data ingest. Let's assume, a new custom attribute is defined like below
+### Step 1 - Define custom attributes in your tenant
 
+Custom attributes are defined on the business object using the standard metadata APIs.  See [Extending the data model and creating custom attributes](Extending-the-data-model-and-creating-custom-attributes).
+
+Example:
 ```
 {
     "tenantId": "<>",
@@ -17,25 +19,19 @@ Once the custom attributes are defined on the business object model, these attri
     "scalarType": "STRING",
     "businessObjectType": "Order"
 }
-
-```
-As per the above definition, a new attribute `myAttribute01String` is defined with dataType as `STRING` for the objectType `Order`.  The custom attribute can now be added to the CSV file header 
-
-```
-orderIdentifier,orderType,vendor.organizationIdentifier,buyer.organizationIdentifier,shipFromInstructionLocation.locationIdentifier,shipToLocation.locationIdentifier,orderStatus,createdDate,requestedShipDate,requestedDeliveryDate,plannedShipDate,plannedDeliveryDate,quantity,quantityUnits,totalValue,orderValueCurrency,lineCount,totalShippedQuantity,exclude,sourceLink,extension.myAttribute01String
-1000567251,INBOUND,SilverOptics,LightTree,SilverOptics - Dover,LT-1,Placed,2021-07-15T00:00:00,2021-07-22T00:00:00,2021-07-26T00:00:00,,,44,EA,4752.00,USD,1,,,http://lighttree.com/1000567251,myAttribute01Value1
-1000567264,INBOUND,Ripley,LightTree,Ripley - Trenton,LT-1,Placed,2021-07-15T00:00:00,2021-07-22T00:00:00,2021-07-26T00:00:00,,,44,EA,15400.00,USD,1,,,http://lighttree.com/1000567264,myAttribute01Value2
-
 ```
 
-In the above example, we have added the custom attribute, prefixed with the keyword `extension.` The value of the attribute is also defined in the right column order for each row ( in our example `myAttribute01Value1` and `myAttribute01Value2`)
+### Step 2 - Create a custom schema file and load to COS
 
-The next step requires that the CSV schema definitions be associated with the corresponding CSV. Before uploading the data CSV to your IBM COS account, the schema file also needs to be uploaded. 
-
-Download the default schema definitions to ensure that you are able to add the custom attributes to the schema 
+1. Download the default schema definitions for your business objects(s)
 https://github.ibm.com/SC-Shared-Services/dshub-lib-datatype-transformers/tree/main/src/main/resources/events/metadata
 
-In this example of Order, the schema will change to add the custom attribute in the specified order
+2. Modify the schema files.  Add attributes to the schema list using this convention:
+```
+<column name="extension.myAttribute01String" type="String"/>
+```
+
+The completed schema file should look like this Order example:
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -73,53 +69,46 @@ In this example of Order, the schema will change to add the custom attribute in 
         <column name="extension.myAttribute01String" type="String"/>
     </columns>
 </metadata>
-
-
 ```
 
-The custom columns should be defined with the prefix `extension_ `. Any header attribute prefixed with `extension_` is assumed to be a custom attribute on the standard business object model. The supported data types for the custom attributes
-- String
-- long
-- double
-- date
-- datetime
+3. Load the updated schema files into a COS folder/prefix
 
-The next step is to ensure that the schema file is uploaded to COS. Please take a note of the prefix where the schema file is uploaded. Once the schema file is defined and uploaded, follow the standard procedure of creating a data import rule can ( as defined in the tutorial above) but this time specifying the schema in the rule definition. In our example, we uploaded the schema to `transform/schema` and associated the path in the data import rule.
-
-NOTE: Similar to the data CSV's, associate objectType tag to the schema file as well. In this example, associate the tag on the schema file `objectType=Order`
+Take note of the folder/prefix, you will need it in the next step.  For example:
 
 ```
-{
-    "instructions": {
-        "routeTo": {
-            "streamingIngest": {
-                "priority": "1"
-            },
-            "destinationType": "streamingIngest"
-        },
-        "transform": {
-            "sourceFormat": "csv",
-            "schema": "transform/schema",
-            "transformedFilePrefixName": "aixchange-output",
-            "deleteTransformFileAfterRoutedToDestination": "false"
-        },
-        "source": {
-            "sourceType": "COS",
-            "COS": {
-                "bucketRegion": "us-east",
-                "bucketName": "aihub-ih-prod-int-batch-ingest",
-                "endpoint": "https://s3.private.us-east.cloud-object-storage.appdomain.cloud",
-                "secretName": "IH_INT_TEST",
-                "instanceId": "<your_instance_id>",
-                "prefixName": "transform/input/"
-            }
-        }
-    },
-    "name": "2021-08-12 Integration Transform and Import Rule",
-    "tenantId": "<your_tenant_id>"
+mySchemaFolder/My_Custom_Order_Schema.metadata
+mySchemaFolder/My_Custom_Shipment_Schema.metadata
+```
+
+4. Add the associated `objectType` label to each schema file.  Similar to the required `objectType` on each uploaded CSV, each schema file must have a matching label so the correct schema is used for each loaded CSV.  If no custom schema file is present, the default schema is used.
+
+Example:  `objectType` = `Order`
+
+### Step 3 - Create or modify the import rule with the new schema
+
+Modify the import rule using the instructions in [loading data by using CSV files](Loading-data-by-using-CSV-files) by changing the `schema` from `USE_DEFAULT` to the prefix path containing the schema files.  From the example above, the schema prefix is **mySchemaFolder**
+
+```
+"transform": {
+  "schema": "mySchemaFolder",
+  "deleteTransformFileAfterRoutedToDestination": "true",
+  "transformedFilePrefixName": "csvTransform",
+  "sourceFormat": "csv"
 }
 ```
 
-Once the rule is defined, you can now start uploading the data files as defined in the tutorial above. The transform and ingest services will pick the above data file ( with custom attributes) and transform to the InfoHub business object model, with custom attributes present in the transformed payload. 
+### Step 4 - Prepare the CSV file with custom attributes
 
-To troubleshoot and triage the data transform and digest, you can continue with the regular steps as defined in the tutorial above.  
+Custom attribute columns can be added to your CSV using the prefix `extension_ ` in the header. Any header attribute prefixed with `extension_` is assumed to be a custom attribute on the standard business object model. The rest of the label after `extension_` is ignored.
+
+From the example above, the new attribute `myAttribute01String` can be added to the CSV file header as shown below
+
+```
+orderIdentifier,orderType,vendor.organizationIdentifier,buyer.organizationIdentifier,shipFromInstructionLocation.locationIdentifier,shipToLocation.locationIdentifier,orderStatus,createdDate,requestedShipDate,requestedDeliveryDate,plannedShipDate,plannedDeliveryDate,quantity,quantityUnits,totalValue,orderValueCurrency,lineCount,totalShippedQuantity,exclude,sourceLink,extension.myAttribute01String
+1000567251,INBOUND,SilverOptics,LightTree,SilverOptics - Dover,LT-1,Placed,2021-07-15T00:00:00,2021-07-22T00:00:00,2021-07-26T00:00:00,,,44,EA,4752.00,USD,1,,,http://lighttree.com/1000567251,myAttribute01Value1
+1000567264,INBOUND,Ripley,LightTree,Ripley - Trenton,LT-1,Placed,2021-07-15T00:00:00,2021-07-22T00:00:00,2021-07-26T00:00:00,,,44,EA,15400.00,USD,1,,,http://lighttree.com/1000567264,myAttribute01Value2
+```
+
+### Step 5 - Load files to COS
+
+Once the rule is defined, you can now start uploading the data files as defined in the tutorial above. The transform and ingest services will pick the above data file (with custom attributes) and transform to the business object model, with custom attributes present in the transformed payload. 
