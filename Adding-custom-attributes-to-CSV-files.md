@@ -1,6 +1,3 @@
-
-#### Custom Attributes support in CSV Data Import
-
 SCIS supports creating custom attributes extending the business object definitions. This section describes how custom attributes can be ingested through CSV data files 
 
 ### Prerequisites
