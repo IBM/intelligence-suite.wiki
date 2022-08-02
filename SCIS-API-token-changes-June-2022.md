@@ -38,7 +38,7 @@ curl --location --request POST 'https://iam.cloud.ibm.com/identity/token' \
 
 - Modify authentication on saascore JWT calls to use this token instead of BASIC auth
 ```
-curl --location --request GET 'https://api.ibm.com/saascore/bluerun/authentication-retrieve?orgId=<<YOUR_ORGID>>\
+curl --location --request GET 'https://api.ibm.com/saascore/run/authentication-retrieve?orgId=<<YOUR_ORGID>>\
 --header 'X-IBM-Client-Id: saascore-<<YOUR_TENANTID>>' \
 --header 'Authorization: Bearer <<YOUR_IAM_TOKEN>>'
 ```
