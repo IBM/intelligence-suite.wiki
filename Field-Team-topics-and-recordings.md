@@ -1,3 +1,16 @@
+## Meeting 6 - 2022-08-04
+
+| Topic | Video | Speaker |  Resources |
+| ------------- | ------------- | ------------- | ------------- |
+| Experience | **Planning analytics** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics
+| Feature | **KPI builder** | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst) |
+
+## Meeting 6 - 2022-07-28
+
+| Topic | Video | Speaker |  Resources |
+| ------------- | ------------- | ------------- | ------------- |
+| General | **Voice of the Field** | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1)
+
 ## Meeting 5 - 2022-07-14
 
 | Topic | Video | Speaker |  Resources |
