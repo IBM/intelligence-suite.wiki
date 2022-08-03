@@ -1,3 +1,11 @@
+## Meeting 5 - 2022-07-14
+
+| Topic | Video | Speaker |  Resources |
+| ------------- | ------------- | ------------- | ------------- |
+| Experience | **Weather affecting inventory** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Inventory-at-risk-due-to-fire-and-flood)
+| Tech resource | **API Hub for SCIS** | Steve Kenna | [Direct link](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/) |
+| Feature | **Settings page** | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) |
+
 ## Meeting 4 - 2022-07-07
 
 | Topic | Video | Speaker |  Resources |
