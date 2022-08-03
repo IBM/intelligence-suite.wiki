@@ -2,7 +2,7 @@
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
-| Experience | **Planning analytics** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics
+| Experience | **Planning analytics** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics)
 | Feature | **KPI builder** | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst) |
 
 ## Meeting 6 - 2022-07-28
