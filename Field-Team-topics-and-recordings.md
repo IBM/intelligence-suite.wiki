@@ -24,7 +24,7 @@
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
 | Experience | **Renewable energy management** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Renewable-energy-management)
-| Feature | **Job manager** | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence) |
+| Feature | **Job manager** | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) |
 | Feature | **User management** | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
 
 
