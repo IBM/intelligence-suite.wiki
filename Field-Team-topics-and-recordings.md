@@ -1,3 +1,5 @@
+_Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
+
 ## Meeting 7 - 2022-08-04
 
 | Topic | Video | Speaker |  Resources |
