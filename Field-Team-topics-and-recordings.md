@@ -6,8 +6,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | ------------- | ------------- | ------------- | ------------- |
 | General | **OMS control tower workshop** | Janet Wall | Mural link 
 | Experience | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
-| Tech resource | **Customize data explorer** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Data-explorer-extensibility)
-| Tech resource | **Subscription overrides** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
+| Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
 
 ## Meeting 7 - 2022-08-04
 
