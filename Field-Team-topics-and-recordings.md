@@ -1,11 +1,20 @@
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
+## Meeting 8 - 2022-08-10
+
+| Topic | Video | Speaker |  Resources |
+| ------------- | ------------- | ------------- | ------------- |
+| General | **OMS control tower workshop** | Janet Wall | Mural link 
+| Experience | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
+| Tech resource | **Customize data explorer** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Data-explorer-extensibility)
+| Tech resource | **Subscription overrides** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
+
 ## Meeting 7 - 2022-08-04
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
 | Experience | **Planning analytics** | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics)
-| Feature | **KPI builder** | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst) |
+| Feature | **KPI builder** | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst)
 
 ## Meeting 6 - 2022-07-28
 
