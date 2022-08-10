@@ -20,7 +20,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
-| General | **Voice of the Field** | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1)
+| General | **Product enhancement requests** | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1)
 
 ## Meeting 5 - 2022-07-14
 
