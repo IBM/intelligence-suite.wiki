@@ -4,7 +4,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Topic | Video | Speaker |  Resources |
 | ------------- | ------------- | ------------- | ------------- |
-| ## Meeting 8 - 2022-08-11
+| **Meeting 8 - 2022-08-11**
 | General | **OMS control tower workshop** | Janet Wall | Mural link 
 | Experience | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
 | Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
