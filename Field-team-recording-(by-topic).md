@@ -1,7 +1,6 @@
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
-### General
-
+## General
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
 | **OMS control tower workshop** | Janet Wall | Mural link | 2022-08-11
@@ -10,7 +9,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences)  | **2022-06-16** 
 | [**Welcome to the Field Team**](https://ibm.seismic.com/Link/Content/DC6dgjHJP4V7WGcT27QG64fC36Fd)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) | **2022-06-16** 
 
-### Use case "Experiences"
+## Use case "Experiences"
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
@@ -21,7 +20,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**WBCSD and Product Carbon Footprint**](https://ibm.seismic.com/Link/Content/DCMpm7m2XH7pB8TGqWGVgQ44Qc2B) | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint) | **2022-06-30**
 | [**TWC Severe weather & dashboard**](https://ibm.seismic.com/Link/Content/DCcWXDTTV36FVG9DpJ2m3hTP7HWV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events) | **2022-06-23**
 
-### Product features
+## Product features
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
@@ -32,7 +31,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Dashboard builder**](https://ibm.seismic.com/Link/Content/DCgGG6c2mFV9BGTJCgqbCDVqWcGP) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) || **2022-06-23**
 | [**Work queue and resolution builders**](https://ibm.seismic.com/Link/Content/DCG7Q6GRM8m2XGWJJG86RB9CbHV3) | Janet Wall | [Work queue builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions)  | **2022-06-16** 
 
-### Technical resources
+## Technical resources
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
