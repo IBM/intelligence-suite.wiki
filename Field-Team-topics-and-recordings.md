@@ -35,7 +35,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | ------------- | ------------- | ------------- | ------------- |
 | Experience | [**Renewable energy management**](https://ibm.seismic.com/Link/Content/DCHmqHXFBfVH6GCGcTqDJjVHG9TG) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Renewable-energy-management)
 | Feature | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) |
-| Feature | (**User management**)(https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
+| Feature | [**User management**](https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
 
 
 ## Meeting 3 - 2022-06-30
