@@ -13,7 +13,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection) | 2022-08-11
+| **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection) | **2022-08-11**
 | [**Planning analytics**](https://ibm.seismic.com/Link/Content/DCRpHhCCW2QmCGhDgjPGgQX229hV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics) | **2022-08-04**
 | [**Weather affecting inventory**](https://ibm.seismic.com/Link/Content/DCVbfqbm3bPpQGMQ6jDg3WpR9VH3) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Inventory-at-risk-due-to-fire-and-flood) | **2022-07-14**
 | [**Renewable energy management**](https://ibm.seismic.com/Link/Content/DCHmqHXFBfVH6GCGcTqDJjVHG9TG) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Renewable-energy-management) | **2022-07-07**
@@ -28,7 +28,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) | **2022-07-14**
 | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) | **2022-07-07**
 | [**User management**](https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) | **2022-07-07**
-| [**Dashboard builder**](https://ibm.seismic.com/Link/Content/DCgGG6c2mFV9BGTJCgqbCDVqWcGP) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) || **2022-06-23**
+| [**Dashboard builder**](https://ibm.seismic.com/Link/Content/DCgGG6c2mFV9BGTJCgqbCDVqWcGP) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) | **2022-06-23**
 | [**Work queue and resolution builders**](https://ibm.seismic.com/Link/Content/DCG7Q6GRM8m2XGWJJG86RB9CbHV3) | Janet Wall | [Work queue builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions)  | **2022-06-16** 
 
 ## Technical resources
