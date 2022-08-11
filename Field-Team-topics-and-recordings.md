@@ -1,11 +1,11 @@
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
-| Topic | Video | Speaker |  Resources |
-| ------------- | ------------- | ------------- | ------------- |
-| | **Meeting 8 - 2022-08-11**
-| General | **OMS control tower workshop** | Janet Wall | Mural link 
-| Experience | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
-| Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
+| Date | Topic | Video | Speaker |  Resources |
+| --------- | ------------- | ------------- | ------------- | ------------- |
+
+| 2022-08-11 | General | **OMS control tower workshop** | Janet Wall | Mural link 
+| | Experience | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
+| | Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
 | | **Meeting 7 - 2022-08-04**
 | Experience | [**Planning analytics**](https://ibm.seismic.com/Link/Content/DCRpHhCCW2QmCGhDgjPGgQX229hV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics)
 | Feature | [**KPI builder**](https://ibm.seismic.com/Link/Content/DCqXJPJDP47THGcQggPjfJXWTQ78) | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst)
