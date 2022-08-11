@@ -3,9 +3,9 @@ _Note: All video links point to Seismic which are only available to IBM employee
 ## General
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| **OMS control tower workshop** | Janet Wall | Mural link | 2022-08-11
+| **OMS control tower workshop** | Janet Wall | Mural link | **2022-08-11**
 | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1) | **2022-07-28**
-| [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | | **2022-06-30**
+| [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | **2022-06-30**
 | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences)  | **2022-06-16** 
 | [**Welcome to the Field Team**](https://ibm.seismic.com/Link/Content/DC6dgjHJP4V7WGcT27QG64fC36Fd)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) | **2022-06-16** 
 
@@ -24,7 +24,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| [**KPI builder**](https://ibm.seismic.com/Link/Content/DCqXJPJDP47THGcQggPjfJXWTQ78) | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst)
+| [**KPI builder**](https://ibm.seismic.com/Link/Content/DCqXJPJDP47THGcQggPjfJXWTQ78) | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst) | **2022-08-04 |
 | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) | **2022-07-14**
 | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) | **2022-07-07**
 | [**User management**](https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) | **2022-07-07**
