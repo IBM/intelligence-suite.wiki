@@ -3,7 +3,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 ### General
 
 | Subject (click for video) | Speaker | Resource | Date |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | **OMS control tower workshop** | Janet Wall | Mural link | 2022-08-11
 | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1) | **2022-07-28**
 | [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | | **2022-06-30**
@@ -13,7 +13,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 ### Use case "Experiences"
 
 | Subject (click for video) | Speaker | Resource | Date |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection) | 2022-08-11
 | [**Planning analytics**](https://ibm.seismic.com/Link/Content/DCRpHhCCW2QmCGhDgjPGgQX229hV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics) | **2022-08-04**
 | [**Weather affecting inventory**](https://ibm.seismic.com/Link/Content/DCVbfqbm3bPpQGMQ6jDg3WpR9VH3) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Inventory-at-risk-due-to-fire-and-flood) | **2022-07-14**
@@ -24,7 +24,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 ### Product features
 
 | Subject (click for video) | Speaker | Resource | Date |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | [**KPI builder**](https://ibm.seismic.com/Link/Content/DCqXJPJDP47THGcQggPjfJXWTQ78) | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst)
 | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) | **2022-07-14**
 | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) | **2022-07-07**
@@ -35,7 +35,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 ### Technical resources
 
 | Subject (click for video) | Speaker | Resource | Date |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets) | 2022-08-11
 | [**API Hub for SCIS**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Steve Kenna | [Direct link](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/) | **2022-07-14**
 | [**API authentication update**](https://ibm.seismic.com/Link/Content/DC8Vd3b8pmb6dGCD2pCJCV4hB8BP) | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022) | **2022-06-30**
