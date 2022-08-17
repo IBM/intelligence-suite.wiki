@@ -11,6 +11,8 @@ There are three main approaches to exports:
 
 You can also mix and match one time exports with streaming exports to allow you to first get an initial export and then keep that export up to date with changes as they stream in.
 
+Exports can use the default json format or can optionally add a transform step to change the format to CSV.
+
 ## Tutorials
 Below are various tutorials to help guide you in setting up export rules:
 
