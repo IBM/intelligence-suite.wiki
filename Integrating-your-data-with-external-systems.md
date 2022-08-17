@@ -26,6 +26,9 @@ Below are various tutorials to help guide you in setting up export rules:
 
       Create a rule that both exports a subset of historical object data as well as exports future data to a COS bucket of your choosing.
 
+ - [Data Export 104](https://github.com/IBM/intelligence-suite-data-platform/wiki/Tutorial-Data-Export-104)
+
+      Create a rule that transforms the data from json to CSV format during the export process.
 
 ## Related Topics
 
