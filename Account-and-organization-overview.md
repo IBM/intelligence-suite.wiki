@@ -13,13 +13,13 @@ Organization administrators can invite colleagues inside or outside of their org
 
 **Account administrators**
 
-Users in this access group can manage organizations, applications, add-ons, tools, and connectors in the account. This access group is assigned to a main contact from your company when your account is created and cannot be assigned in the User management feature.
+Users in this access group can manage organizations, applications, add-ons, tools, and connectors in the account. They also can remove users from the account, which also removes the user from all organizations.  This access group is assigned to a main contact from your company when your account is created and cannot be assigned in the User management feature.
 
 **Note**: Inside of an organization, the permissions of Account administrators are based on the other user access groups that they are assigned within it (Organization administrator, Builder user, and General user). Account administrators must also have an Organization administrator role to add and modify users in their organization.
 
 **Organization administrator**
 
-Users in this access group can add, invite, edit, and delete users in their organization. They can also add other organization administrators.
+Users in this access group can add, invite, edit, and delete users in their organization. They can also add other organization administrators to their organizations.  They cannot remove users from the account.  Only an Account administrator can do so.  
 
 **Builder user**
 
