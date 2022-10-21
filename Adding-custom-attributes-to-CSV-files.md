@@ -28,7 +28,7 @@ Example:
 
 Add attributes to the schema list using this convention:
 ```
-<column name="extension.myAttribute01String" type="String"/>
+<column name="extension_myAttribute01String" type="String"/>
 ```
 
 The completed schema file should look like this Order example:
@@ -66,7 +66,7 @@ The completed schema file should look like this Order example:
         <column name="totalShippedQuantity" type="double"/>
         <column name="exclude" type="String"/>
         <column name="sourceLink" type="String"/>
-        <column name="extension.myAttribute01String" type="String"/>
+        <column name="extension_myAttribute01String" type="String"/>
     </columns>
 </metadata>
 ```
