@@ -2,6 +2,17 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Date | Topic | Video | Speaker |  Resources |
 | --------- | ------------- | ------------- | ------------- | ------------- |
+| **2022-10-27** | Enablement | **FDA/FSMA Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
+| | Solution | **Sustainability strategy preview** | Mike Whitney | Coming soon
+| | Feature | **Globalization** | Daisy Tan | Coming soon
+| | Feature | **Location in Data Explorer** | Josie Martin | Coming soon
+| | Feature | **New entities - Product lot and supplier** | Janet Wall | Coming soon
+| **2022-10-20** | Enablement | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon
+| | Solution | **Builder roadmap** | Janet Wall | Coming soon
+| | Feature | **Research Asst - Order Lines** | Jordan Pendleton | Coming soon
+| **2022-10-13** | Enablement | **New L2 sales material** | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
+| | Solution | **Supply chain solutions (preview)** | Mike Whitney | Coming soon
+| **2022-10-06** | Solution | **FDA / FSMA 204** | Daisy Tan | Coming soon 
 | **2022-09-29** | Feature | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
 | | Feature | **New map widget** | Sheng Chen | Coming soon
 | | Builder | **Card builder - Grid view** | Josie Martin | Coming soon 
