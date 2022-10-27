@@ -4,7 +4,8 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | --------- | ------------- | ------------- | ------------- | ------------- |
 | **2022-09-29** | Feature | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
 | | Feature | **New map widget** | Sheng Chen | Coming soon
-| | Builders | **Shelf Life Risk demo** | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
+| | Builder | **Card builder - Grid view** | Josie Martin | Coming soon 
+| | Builder | **Card builder - Line chart** | Josie Martin | Coming soon 
 | **2022-09-22** | General | **SCIS trial update** | Wiggs Civitillo | n/a 
 | | Solution | **Shelf Life Risk demo** | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
 | | Solution | **Data quality work queues** | Wiggs Civitillo | Coming soon 
