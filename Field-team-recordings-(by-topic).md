@@ -9,7 +9,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences)  | **2022-06-16** 
 | [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | **2022-06-30**
 | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1) | **2022-07-28**
-| **Sustainability strategy preview** | Mike Whitney | Coming soon | **2022-10-27**
+| **Sustainable supply chains strategy - preview** | Mike Whitney | Coming soon | **2022-10-27**
 | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon | **2022-10-20** 
 | **OMS control tower workshop** | Janet Wall | Mural link | **2022-08-11**
 | **Cemex demo** | Frank Crnic | Coming soon | **2022-09-22**
