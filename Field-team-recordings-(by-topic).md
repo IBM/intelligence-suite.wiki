@@ -9,7 +9,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences)  | **2022-06-16** 
 | [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | **2022-06-30**
 | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1) | **2022-07-28**
-| **Sustainable supply chains strategy - preview** | Mike Whitney | Coming soon | **2022-10-27**
+| **PREVIEW - Sustainable supply chain strategy** | Mike Whitney | n/a | **2022-10-27**
 | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon | **2022-10-20** 
 | **OMS control tower workshop** | Janet Wall | Mural link | **2022-08-11**
 | **Cemex demo** | Frank Crnic | Coming soon | **2022-09-22**
@@ -19,16 +19,16 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Subject (click for video) | Speaker | Resource | Date |
 | ------------- | ------------- | ------------- | ------------- |
-| **Supply chain solutions (preview)** | Mike Whitney | Coming soon | **2022-10-13** 
+| **PREVIEW - Supply chain solutions** | Mike Whitney | Coming soon | **2022-10-13** 
 | [**TWC Severe weather & dashboard**](https://ibm.seismic.com/Link/Content/DCcWXDTTV36FVG9DpJ2m3hTP7HWV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events) | **2022-06-23**
 | [**Weather affecting inventory**](https://ibm.seismic.com/Link/Content/DCVbfqbm3bPpQGMQ6jDg3WpR9VH3) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Inventory-at-risk-due-to-fire-and-flood) | **2022-07-14**
 | [**Planning analytics**](https://ibm.seismic.com/Link/Content/DCRpHhCCW2QmCGhDgjPGgQX229hV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics) | **2022-08-04**
 | [**Renewable energy management**](https://ibm.seismic.com/Link/Content/DCHmqHXFBfVH6GCGcTqDJjVHG9TG) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Renewable-energy-management) | **2022-07-07**
 | [**WBCSD and Product Carbon Footprint**](https://ibm.seismic.com/Link/Content/DCMpm7m2XH7pB8TGqWGVgQ44Qc2B) | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint) | **2022-06-30**
 | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection) | **2022-08-11**
-| **FDA/FSMA 204 preview** | Daisy Tan | Coming soon | **2022-10-06** 
 | **FDA/FSMA 204 Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242) | **2022-10-27**
-| **Trust your supplier preview** | Stefan Freund | Coming soon | **2022-09-08**
+| **PREVIEW - FDA/FSMA 204** | Daisy Tan | Coming soon | **2022-10-06** 
+| **PREVIEW - Trust your supplier** | Stefan Freund | Coming soon | **2022-09-08**
 
 ## Features
 
