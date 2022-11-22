@@ -27,7 +27,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**WBCSD and Product Carbon Footprint**](https://ibm.seismic.com/Link/Content/DCMpm7m2XH7pB8TGqWGVgQ44Qc2B) | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint) | **2022-06-30**
 | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection) | **2022-08-11**
 | **FDA/FSMA 204 Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242) | **2022-10-27**
-| [**PREVIEW - Product safety - FDA/FSMA 204](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP)**] | Daisy Tan | Coming soon | **2022-10-06** 
+| [**PREVIEW - Product safety - FDA/FSMA 204**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP)] | Daisy Tan | Coming soon | **2022-10-06** 
 | [**PREVIEW - Trust your supplier**](https://ibm.seismic.com/Link/Content/DCm78hWjpPTd982GGGRdHH242g43) | Stefan Freund | Coming soon | **2022-09-08**
 
 ## Features
