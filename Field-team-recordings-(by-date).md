@@ -11,46 +11,46 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | | Customer | **Airbus demo** | Christophe Palaysi | Coming soon
 | | Builder | **Build a work queue on the fly** | Lori Brofford | Coming soon
 | **2022-10-27** | Enablement | **FDA/FSMA Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
-| | Solution | [**Sustainability strategy preview**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | Coming soon
+| | Roadmap & strategy | [**Sustainability strategy preview**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | Coming soon
 | | Feature | [**Globalization**](https://ibm.seismic.com/Link/Content/DC7G8PmTQgC9V8MPM26HpCGPjpBV) | Daisy Tan | Coming soon
-| | Feature | [**Location in Data Explorer**](https://ibm.seismic.com/Link/Content/DCdmJXqp7qQXQGWPg8m9TdHf422j) | Josie Martin | Coming soon
-| | Feature | [**New entities - Product lot and supplier**](https://ibm.seismic.com/Link/Content/DCM4VRbm37DFfGhTJ9j4JdBBq3DP) | Janet Wall | Coming soon
+| | Update | [**Location in Data Explorer**](https://ibm.seismic.com/Link/Content/DCdmJXqp7qQXQGWPg8m9TdHf422j) | Josie Martin | Coming soon
+| | Update | [**New entities - Product lot and supplier**](https://ibm.seismic.com/Link/Content/DCM4VRbm37DFfGhTJ9j4JdBBq3DP) | Janet Wall | Coming soon
 | **2022-10-20** | Enablement | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon
-| | Solution | **Builder roadmap** | Janet Wall | Coming soon
-| | Feature | **Research Asst - Order Lines** | Jordan Pendleton | Coming soon
+| | Roadmap & strategy | **Builder roadmap** | Janet Wall | Coming soon
+| | Update | **Research Asst - Order Lines** | Jordan Pendleton | Coming soon
 | **2022-10-13** | Enablement | [**New L2 sales material**](https://ibm.seismic.com/Link/Content/DC2HB37CX37jfGCGpRdfVGQFqHJB) | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
-| | Solution | [**Supply chain solutions (preview)**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | Coming soon
+| | Roadmap & strategy | [**Supply chain solutions (preview)**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | Coming soon
 | **2022-10-06** | Solution | [**FDA / FSMA 204**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP) | Daisy Tan | Coming soon 
-| **2022-09-29** | Feature | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
-| | Feature | **New map widget** | Sheng Chen | Coming soon
+| **2022-09-29** | Update | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
+| | Update | **New map widget** | Sheng Chen | Coming soon
 | | Builder | **Card builder - Grid view** | Josie Martin | Coming soon 
 | | Builder | **Card builder - Line chart** | Josie Martin | Coming soon 
 | **2022-09-22** | General | **SCIS trial update** | Wiggs Civitillo | n/a 
 | | Solution | **Shelf Life Risk demo** | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
 | | Solution | **Data quality work queues** | Wiggs Civitillo | Coming soon 
-| | Solution | **Cemex demo** | Frank Crnic | Coming soon 
-| **2022-09-08** | Solution | [**Trust your supplier preview**](https://ibm.seismic.com/Link/Content/DCm78hWjpPTd982GGGRdHH242g43) | Stefan Freund | Coming soon 
-| **2022-08-11** | General | **OMS control tower workshop** | Janet Wall | Mural link 
+| | Customer | **Cemex demo** | Frank Crnic | Coming soon 
+| **2022-09-08** | Applications | [**Trust your supplier preview**](https://ibm.seismic.com/Link/Content/DCm78hWjpPTd982GGGRdHH242g43) | Stefan Freund | Coming soon 
+| **2022-08-11** | Enablement | **OMS control tower workshop** | Janet Wall | Mural link 
 | | Solution | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
-| | Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
+| | Update | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
 | **2022-08-04** | Solution | [**Planning analytics**](https://ibm.seismic.com/Link/Content/DCRpHhCCW2QmCGhDgjPGgQX229hV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Planning-analytics)
 | | Builder | [**KPI builder**](https://ibm.seismic.com/Link/Content/DCqXJPJDP47THGcQggPjfJXWTQ78) | Raj Umretiya | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/data-explorer?cuiURL=%2Fbuilders%2Fcards%3FtabIndex%3Dfirst)
-| **2022-07-28** | General | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1)
+| **2022-07-28** | Enablement | [**Product enhancement requests**](https://ibm.seismic.com/Link/Content/DCDQCMfcJ993G8FQgcCH46TMcT93) | Klaus Roder | [Aha link](https://ibm-supply-chain.ideas.aha.io/?project=CT1)
 | **2022-07-14** | Solution | [**Weather affecting inventory**](https://ibm.seismic.com/Link/Content/DCVbfqbm3bPpQGMQ6jDg3WpR9VH3) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Inventory-at-risk-due-to-fire-and-flood)
-| | Tech resource | [**API Hub for SCIS**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Steve Kenna | [Direct link](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/) |
-| | Feature | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) |
+| | Developer | [**API Hub for SCIS**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Steve Kenna | [Direct link](https://developer.ibm.com/apis/catalog/scintellsuite--supply-chain-intelligence-suite/) |
+| | Update | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Finformation) |
 | **2022-07-07** | Solution | [**Renewable energy management**](https://ibm.seismic.com/Link/Content/DCHmqHXFBfVH6GCGcTqDJjVHG9TG) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Renewable-energy-management)
-| | Feature | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) |
-| | Feature | [**User management**](https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
+| | Tools | [**Job manager**](https://ibm.seismic.com/Link/Content/DC32p3Vc7hTDq84PC64HTFg8Tgp3) | Vijay Ranganathan | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/datamanager/jobmanager/list) |
+| | Tools | [**User management**](https://ibm.seismic.com/Link/Content/DCqVVmjWRG2PhGhDRD8VWbfGpbjV) | Manik Verma | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=static%2Fsettings%2Fuser-management) |
 | **2022-06-30** | General | [**Roadmap Update**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) |
-| | Solution | [**WBCSD and Product Carbon Footprint**](https://ibm.seismic.com/Link/Content/DCMpm7m2XH7pB8TGqWGVgQ44Qc2B) | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint)
-| | Tech resource | [**API authentication update**](https://ibm.seismic.com/Link/Content/DC8Vd3b8pmb6dGCD2pCJCV4hB8BP) | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
+| | Solution | [**Product Carbon Footprint**](https://ibm.seismic.com/Link/Content/DCMpm7m2XH7pB8TGqWGVgQ44Qc2B) | Nathan Barry | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Product-carbon-footprint)
+| | Update | [**API authentication update**](https://ibm.seismic.com/Link/Content/DC8Vd3b8pmb6dGCD2pCJCV4hB8BP) | Mike Whitney | [Git wiki](https://github.com/IBM/intelligence-suite/wiki/SCIS-API-token-changes-June-2022)
 | **2022-06-23** | Intro | [**Overview**](https://ibm.seismic.com/Link/Content/DCdRMP8JWQ6dq8MWBTdV2gJqg268) | Lori Brofford | n/a |
 | | Tech Resource | [**Reference Architecture**](https://ibm.seismic.com/Link/Content/DC74W28jQ3qMhGCWq6dCbDDJRfQ8) | Mike Whitney | [Tech Zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) 
-| | Solution | [**TWC Severe weather & dashboard**](https://ibm.seismic.com/Link/Content/DCcWXDTTV36FVG9DpJ2m3hTP7HWV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
+| | Connector | [**TWC Severe weather events**](https://ibm.seismic.com/Link/Content/DCcWXDTTV36FVG9DpJ2m3hTP7HWV) | Mike Whitney | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Severe-weather-events)
 | | Builder | [**Dashboard builder**](https://ibm.seismic.com/Link/Content/DCgGG6c2mFV9BGTJCgqbCDVqWcGP) | Manik Verma<br>Paresh Mathur | [Direct link](https://www.supply-chain.ibm.com/supply-chain-intelligence/dashboard?cuiURL=%2Fstatic%2Fdashboard-builder) (dark launched) |
 | **2022-06-16** | Intro | [**Welcome to the Field Team**](https://ibm.seismic.com/Link/Content/DC6dgjHJP4V7WGcT27QG64fC36Fd)  | Lori Brofford | [PPT](https://ibm.ent.box.com/s/li3th9jnxx15w7to79nmj4ug8blqppre) |
-| | Tech Resource | [**Public github and solutions wiki**](https://ibm.seismic.com/Link/Content/DCBc6JC93j2bC82X6G6QQJH2TGWP) | Mike Whitney | [Main Github wiki](https://github.com/IBM/intelligence-suite/wiki)<br>[Tutorials](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)<br>[Gallery](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Gallery) |
+| | Developer | [**Solution center**](https://ibm.seismic.com/Link/Content/DCBc6JC93j2bC82X6G6QQJH2TGWP) | Mike Whitney | [Main Github wiki](https://github.com/IBM/intelligence-suite/wiki)<br>[Tutorials](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki)<br>[Gallery](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Gallery) |
 | | Builder | [**Work queue and resolution builders**](https://ibm.seismic.com/Link/Content/DCG7Q6GRM8m2XGWJJG86RB9CbHV3) | Janet Wall | [Work queue builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-work-queues)<br>[Resolution builder](https://github.com/IBM/intelligence-suite/wiki/Extending-and-creating-custom-resolutions) |
-| | General | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences) |
+| | Enablement | [**Activaton kit & Demo access**](https://ibm.seismic.com/Link/Content/DCj7VQc4Vf7TbGWH8Rp2d7cP3pMG) | Rogerio Alameida | [Tech Zone](https://techzone.ibm.com/experiences) |
 
