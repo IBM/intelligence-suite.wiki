@@ -1,18 +1,22 @@
+
+
+
+
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
 | Date | Topic | Video | Speaker |  Resources |
 | --------- | ------------- | ------------- | ------------- | ------------- |
 | **2022-10-27** | Enablement | **FDA/FSMA Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
-| | Solution | **Sustainability strategy preview** | Mike Whitney | Coming soon
-| | Feature | **Globalization** | Daisy Tan | Coming soon
-| | Feature | **Location in Data Explorer** | Josie Martin | Coming soon
-| | Feature | **New entities - Product lot and supplier** | Janet Wall | Coming soon
+| | Solution | [**Sustainability strategy preview**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | Coming soon
+| | Feature | [**Globalization**](https://ibm.seismic.com/Link/Content/DC7G8PmTQgC9V8MPM26HpCGPjpBV) | Daisy Tan | Coming soon
+| | Feature | [**Location in Data Explorer**](https://ibm.seismic.com/Link/Content/DCdmJXqp7qQXQGWPg8m9TdHf422j) | Josie Martin | Coming soon
+| | Feature | [**New entities - Product lot and supplier**](https://ibm.seismic.com/Link/Content/DCM4VRbm37DFfGhTJ9j4JdBBq3DP) | Janet Wall | Coming soon
 | **2022-10-20** | Enablement | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon
 | | Solution | **Builder roadmap** | Janet Wall | Coming soon
 | | Feature | **Research Asst - Order Lines** | Jordan Pendleton | Coming soon
-| **2022-10-13** | Enablement | **New L2 sales material** | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
-| | Solution | **Supply chain solutions (preview)** | Mike Whitney | Coming soon
-| **2022-10-06** | Solution | **FDA / FSMA 204** | Daisy Tan | Coming soon 
+| **2022-10-13** | Enablement | [**New L2 sales material**](https://ibm.seismic.com/Link/Content/DC2HB37CX37jfGCGpRdfVGQFqHJB) | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
+| | Solution | [**Supply chain solutions (preview)**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | Coming soon
+| **2022-10-06** | Solution | [**FDA / FSMA 204**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP) | Daisy Tan | Coming soon 
 | **2022-09-29** | Feature | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
 | | Feature | **New map widget** | Sheng Chen | Coming soon
 | | Builder | **Card builder - Grid view** | Josie Martin | Coming soon 
@@ -21,7 +25,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | | Solution | **Shelf Life Risk demo** | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
 | | Solution | **Data quality work queues** | Wiggs Civitillo | Coming soon 
 | | Solution | **Cemex demo** | Frank Crnic | Coming soon 
-| **2022-09-08** | Solution | **Trust your supplier preview** | Stefan Freund | Coming soon 
+| **2022-09-08** | Solution | [**Trust your supplier preview**](https://ibm.seismic.com/Link/Content/DCm78hWjpPTd982GGGRdHH242g43) | Stefan Freund | Coming soon 
 | **2022-08-11** | General | **OMS control tower workshop** | Janet Wall | Mural link 
 | | Solution | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
 | | Tech resource | **Advanced UI customization** | Carla Aravena | [Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets)
