@@ -15,9 +15,10 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | | Feature | [**Globalization**](https://ibm.seismic.com/Link/Content/DC7G8PmTQgC9V8MPM26HpCGPjpBV) | Daisy Tan | Coming soon
 | | Update | [**Location in Data Explorer**](https://ibm.seismic.com/Link/Content/DCdmJXqp7qQXQGWPg8m9TdHf422j) | Josie Martin | Coming soon
 | | Update | [**New entities - Product lot and supplier**](https://ibm.seismic.com/Link/Content/DCM4VRbm37DFfGhTJ9j4JdBBq3DP) | Janet Wall | Coming soon
-| **2022-10-20** | Enablement | **Qvidian RFI/RFP process** | Kelcey Gosserand | Coming soon
-| | Roadmap & strategy | **Builder roadmap** | Janet Wall | Coming soon
-| | Update | **Research Asst - Order Lines** | Jordan Pendleton | Coming soon
+| **2022-10-20** | Enablement | [**Qvidian RFI/RFP process**](https://ibm.seismic.com/Link/Content/DCR4GGb8982dmGMFf2PjhcbVMqPd) | Kelcey Gosserand | Coming soon
+| | Customer | [**Telstra update**](https://ibm.seismic.com/Link/Content/DCXpqcXd8CCTM8qV8qpJq6FJp8DG) | Mike Whitney | Coming soon
+| | Update | [**Research Asst - Order Lines**](https://ibm.seismic.com/Link/Content/DC7G6qT2PV4pC8fW827gbHPRFB9B) | Jordan Pendleton | Coming soon
+| | Roadmap & strategy | [**Builder roadmap**](https://ibm.seismic.com/Link/Content/DC3GXJqMV2g2MGfFVBXBDmPHGC8P) | Janet Wall | Coming soon
 | **2022-10-13** | Enablement | [**New L2 sales material**](https://ibm.seismic.com/Link/Content/DC2HB37CX37jfGCGpRdfVGQFqHJB) | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
 | | Roadmap & strategy | [**Supply chain solutions (preview)**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | Coming soon
 | **2022-10-06** | Solution | [**FDA / FSMA 204**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP) | Daisy Tan | Coming soon 
