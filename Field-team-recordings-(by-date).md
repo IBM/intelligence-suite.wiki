@@ -1,11 +1,15 @@
-
-
-
-
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
 | Date | Topic | Video | Speaker |  Resources |
 | --------- | ------------- | ------------- | ------------- | ------------- |
+| **2022-11-17** | Enablement | **SCIS for OMS** | Janet Wall | Coming soon
+| | Customer | **Arauco demo** | Mateo Canarte-Toro | Coming soon
+| | Feature | **File upload** | Rogerio Almeida | Coming soon
+| **2022-11-10** | Enablement | **TS pricing update** | Wiggs Civitillo | Coming soon
+| **2022-11-03** | Enablement | **New demo intro slide** | Lori Brofford | Coming soon
+| | Customer | **Home Depot feedback** | Mike Whitney | Coming soon
+| | Customer | **Airbus demo** | Christophe Palaysi | Coming soon
+| | Builder | **Build a work queue on the fly** | Lori Brofford | Coming soon
 | **2022-10-27** | Enablement | **FDA/FSMA Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
 | | Solution | [**Sustainability strategy preview**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | Coming soon
 | | Feature | [**Globalization**](https://ibm.seismic.com/Link/Content/DC7G8PmTQgC9V8MPM26HpCGPjpBV) | Daisy Tan | Coming soon
