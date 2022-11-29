@@ -10,7 +10,7 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | | Customer | **Home Depot feedback** | Mike Whitney | Coming soon
 | | Customer | **Airbus demo** | Christophe Palaysi | Coming soon
 | | Builder | **Build a work queue on the fly** | Lori Brofford | Coming soon
-| **2022-10-27** | Enablement | **FDA/FSMA Rapid Labs** | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
+| **2022-10-27** | Enablement | [**FDA/FSMA Rapid Labs**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP) | Wiggs Civitillo | [Your learning](https://ec.yourlearning.ibm.com/w3/event/10311242)
 | | Roadmap & strategy | [**Sustainability strategy preview**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | Coming soon
 | | Feature | [**Globalization**](https://ibm.seismic.com/Link/Content/DC7G8PmTQgC9V8MPM26HpCGPjpBV) | Daisy Tan | Coming soon
 | | Update | [**Location in Data Explorer**](https://ibm.seismic.com/Link/Content/DCdmJXqp7qQXQGWPg8m9TdHf422j) | Josie Martin | Coming soon
