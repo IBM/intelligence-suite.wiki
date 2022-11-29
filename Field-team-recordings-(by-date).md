@@ -2,9 +2,9 @@ _Note: All video links point to Seismic which are only available to IBM employee
 
 | Date | Topic | Video | Speaker |  Resources |
 | --------- | ------------- | ------------- | ------------- | ------------- |
-| **2022-11-17** | Enablement | **SCIS for OMS** | Janet Wall | Coming soon
-| | Customer | **Arauco demo** | Mateo Canarte-Toro | Coming soon
-| | Feature | **File upload** | Rogerio Almeida | Coming soon
+| **2022-11-17** | Enablement | [**SCIS for OMS**](https://ibm.seismic.com/Link/Content/DCfRm3THj9dXcGfJcqM7QXgWp2CP) | Janet Wall | Coming soon
+| | Customer | [**Arauco demo**](https://ibm.seismic.com/Link/Content/DCG8F7q2C4QHM8CVBG68MWTGDDJB) | Mateo Canarte-Toro | Coming soon
+| | Feature | [**File upload**](https://ibm.seismic.com/Link/Content/DCHPVT2fCHRqTG2XJW3cRGbjhgW8) | Rogerio Almeida | Coming soon
 | **2022-11-10** | Enablement | **TS pricing update** | Wiggs Civitillo | Coming soon
 | **2022-11-03** | Enablement | **New demo intro slide** | Lori Brofford | Coming soon
 | | Customer | **Home Depot feedback** | Mike Whitney | Coming soon
