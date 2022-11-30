@@ -22,14 +22,15 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | **2022-10-13** | Enablement | [**New L2 sales material**](https://ibm.seismic.com/Link/Content/DC2HB37CX37jfGCGpRdfVGQFqHJB) | Lori Brofford | [Your learning](https://yourlearning.ibm.com/activity/PLAN-6A8052C6C3F8)
 | | Roadmap & strategy | [**Supply chain solutions (preview)**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | Coming soon
 | **2022-10-06** | Solution | [**FDA / FSMA 204**](https://ibm.seismic.com/Link/Content/DC6mR7Vc4qdWG8CBmqgfm8DVghhP) | Daisy Tan | Coming soon 
-| **2022-09-29** | Update | **TS onboarding walkme** | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
-| | Update | **New map widget** | Sheng Chen | Coming soon
-| | Builder | **Card builder - Grid view** | Josie Martin | Coming soon 
-| | Builder | **Card builder - Line chart** | Josie Martin | Coming soon 
-| **2022-09-22** | General | **SCIS trial update** | Wiggs Civitillo | n/a 
-| | Solution | **Shelf Life Risk demo** | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
-| | Solution | **Data quality work queues** | Wiggs Civitillo | Coming soon 
-| | Customer | **Cemex demo** | Frank Crnic | Coming soon 
+| **2022-09-29** | Update | [**TS onboarding walkme**](https://ibm.seismic.com/Link/Content/DCQ497QT22WWD89GRh68fCHBhMc3) | Jordan Pendleton | [See in app](https://supply-chain.ibm.com)
+| | Update | [**New map widget**](https://ibm.seismic.com/Link/Content/DCQQBQj64T4hBGWVR427bj62bPhB) | Sheng Chen | Coming soon
+| | Builder | [**Card builder - Grid view**](https://ibm.seismic.com/Link/Content/DCCX8CR9MT8XC8MQhTbXfRBTfHM3) | Josie Martin | Coming soon 
+| | Builder | [**Card builder - Line chart**](https://ibm.seismic.com/Link/Content/DCCX8CR9MT8XC8MQhTbXfRBTfHM3) | Josie Martin | Coming soon 
+| **2022-09-22** | General | [**SCIS trial update**](https://ibm.seismic.com/Link/Content/DC4RWG7DFG4c28WBQDbqjj3hD43d) | Wiggs Civitillo | n/a 
+| | Solution | [**Shelf Life Risk demo**](https://ibm.seismic.com/Link/Content/DCDhMQcW2CPP6G7DWdWDXpDbTF9B) | Wiggs Civitillo | [Click thru demo](https://scisdemo.968d96a4.public.multi-containers.ibm.com/index.html), [Video](https://mediacenter.ibm.com/media/1_xabuji56) 
+| | Solution | [**Data quality work queues**](https://ibm.seismic.com/Link/Content/DCCdX799cJmm289MdJf6TjFhcb7d) | Wiggs Civitillo | Coming soon 
+| | Customer | [**Cemex demo**](https://ibm.seismic.com/Link/Content/DCPpqXjPg3HQMGFDC47dPJBmWWCG) | Frank Crnic | Coming soon 
+| | General | [**Introduction to Walkme**](https://ibm.seismic.com/Link/Content/DCM9DC8BbPVMM82DcXTB4mWB4Rhd) | Wiggs Civitillo | n/a 
 | **2022-09-08** | Applications | [**Trust your supplier preview**](https://ibm.seismic.com/Link/Content/DCm78hWjpPTd982GGGRdHH242g43) | Stefan Freund | Coming soon 
 | **2022-08-11** | Enablement | **OMS control tower workshop** | Janet Wall | Mural link 
 | | Solution | **Produce quality** | Sheela Shetty | [Github tutorial](https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Produce-quality-inspection)
