@@ -1,8 +1,8 @@
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
 ## Roadmap & strategy
-"| Subject (click for video) | Speaker | Resource | Date |
-| ------------- | ------------- | ------------- | ------------- |"
+| Subject (click for video) | Speaker | Resource | Date |
+| ------------- | ------------- | ------------- | ------------- |
 | [**Product roadmap 2Q2022**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | ([Tech zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | **2022-06-30**
 | [**Builder roadmap**](http://https/ibm.seismic.com/Link/Content/DC3GXJqMV2g2MGfFVBXBDmPHGC8P) | Janet Wall | coming soon | **2022-10-20**
 | [**Supply chain solutions**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | coming soon | **2022-10-13**
@@ -34,101 +34,3 @@ _Note: All video links point to Seismic which are only available to IBM employee
 | [**Settings page**](https://ibm.seismic.com/Link/Content/DCGQdF38mF2PF8mDQqXP9gTbmmXB) | Manik Verma | ([SCIS](https://www.supply-chain.ibm.com/) | **2022-07-24**
 | [**TS onboarding walkme**](https://ibm.seismic.com/Link/Content/DCQ497QT22WWD89GRh68fCHBhMc3) | Jordan Pendleton | ([SCIS](https://www.supply-chain.ibm.com/) | **2022-09-29**
 | **Advanced UI customization** | Carla Avarena | ([Github](https://github.com/IBM/intelligence-suite-user-interface/wiki/Overriding-Work-Queue-Widgets) | **2022-08-11**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
