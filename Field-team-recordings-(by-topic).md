@@ -1,15 +1,15 @@
 _Note: All video links point to Seismic which are only available to IBM employees and authorized IBM Business Partners._
 
-"## Roadmap & strategy
+## Roadmap & strategy
  | Subject (click for video) | Speaker | Resource | Date
-| ------------- | ------------- | ------------- | ------------- |"
+| ------------- | ------------- | ------------- | ------------- |
 | [**Product roadmap 2Q2022**](https://ibm.seismic.com/Link/Content/DC9PjcRd36GTX8FDdH4T6VC3T29G) | Wiggs Civitillo | [Tech zone](https://techzone.ibm.com/collection/supply-chain-intelligence-suite-activation-kit) | **2022-06-30**
 | [**Builder roadmap**](http://https/ibm.seismic.com/Link/Content/DC3GXJqMV2g2MGfFVBXBDmPHGC8P) | Janet Wall | coming soon | **2022-10-20**
 | [**Supply chain solutions**](https://ibm.seismic.com/Link/Content/DC7VGfpc6dqHPG4JXb7D3JTMjTgj) | Mike Whitney | coming soon | **2022-10-13**
 | [**Sustainable supply chain strategy**](https://ibm.seismic.com/Link/Content/DCVQ7XQh8qFP48QXpfTXChbhFFh8) | Mike Whitney | coming soon | **2022-10-27**
-"## Enablement
+## Enablement
  | Subject (click for video) | Speaker | Resource | Date
-| ------------- | ------------- | ------------- | ------------- |"
+| ------------- | ------------- | ------------- | ------------- |
 | **TS pricing update** | Wiggs Civitillo | coming soon | **2022-11-10**
 | **New demo intro slide** | Lori Brofford | coming soon | **2022-11-03**
 | **Build a work queue on the fly** | Lori Brofford | coming soon | **2022-11-03**
