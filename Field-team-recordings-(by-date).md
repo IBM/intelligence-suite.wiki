@@ -1,3 +1,3 @@
 Please see content at the new location:
 
-https://github.com/IBM/intelligence-suite-supply-chain-solutions/wiki/Field-team
+https://ibm.seismic.com/Link/Content/DCHcmm9hCj7M28hPXHgMfTGCWQmG
